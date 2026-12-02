@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="kc-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="52%" stop-color="#4338ca" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="kc-hl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#fde047" />
+    </linearGradient>
+  </defs>
+  <!-- Deep Indigo-Cobalt Squircle Base -->
+  <rect width="512" height="512" rx="116" fill="url(#kc-bg)" />
+  <!-- Tilted Background Card Layer (PhotoCard Stack) -->
+  <rect x="120" y="92" width="292" height="240" rx="46" fill="#ffffff" fill-opacity="0.22" transform="rotate(9 266 212)" />
+  <!-- Main Editorial Speech-Card Shape (কথা + চিত্র) -->
+  <path d="M152 110 H360 A46 46 0 0 1 406 156 V304 A46 46 0 0 1 360 350 H210 L128 408 Q106 422 106 396 V156 A46 46 0 0 1 152 110 Z" fill="#ffffff" />
+  <!-- Gold Highlight Pill Accent (*হাইলাইট*) -->
+  <rect x="148" y="156" width="132" height="38" rx="19" fill="url(#kc-hl)" />
+  <!-- Emerald Visual Media Accent Dot -->
+  <circle cx="340" cy="175" r="22" fill="#10b981" />
+  <!-- Editorial Headline & Subtext Bars -->
+  <rect x="148" y="218" width="214" height="32" rx="16" fill="#1e1b4b" />
+  <rect x="148" y="272" width="146" height="28" rx="14" fill="#4f46e5" />
+</svg>
