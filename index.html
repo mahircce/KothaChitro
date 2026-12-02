@@ -7,12 +7,15 @@
   <meta name="description" content="কথাচিত্র (KothaChitro) — ১০০% অফলাইন বাংলা ফটোকার্ড মেকার: নিউজ কার্ড, ব্রেকিং নিউজ, হাইলাইটস, বক্তব্য, কুইজ ও কবিতার HD গ্রাফিক্স সরাসরি ব্রাউজারে।" />
   <meta name="author" content="T H Mahir" />
   <meta name="theme-color" content="#4f46e5" id="themeColorMeta" />
+  <link rel="manifest" href="./manifest.json" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="কথাচিত্র" />
 
-  <!-- Inline SVG Favicon (Zero External Dependencies) -->
+  <!-- Inline SVG Favicon & Apple Touch Icon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%234f46e5'/%3E%3Cstop offset='100%25' stop-color='%23dc2626'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='11' y='16' width='42' height='32' rx='6' fill='none' stroke='%23fff' stroke-width='3.6'/%3E%3Ccircle cx='30' cy='32' r='7.5' fill='none' stroke='%23fff' stroke-width='3.4'/%3E%3Cpath d='M51 9c.5 3.8 2.8 6.1 6.6 6.6-3.8.5-6.1 2.8-6.6 6.6-.5-3.8-2.8-6.1-6.6-6.6 3.8-.5 6.1-2.8 6.6-6.6z' fill='%23facc15'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
 
   <style>
     /* =========================================================================
@@ -1159,6 +1162,15 @@
         </a>
 
         <div class="header-actions">
+          <button id="btn-install-app" type="button" class="btn btn-soft-accent" style="display:none;" title="মোবাইল বা পিসিতে অ্যাপ হিসেবে ইনস্টল করুন">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>অ্যাপ ইনস্টল</span>
+          </button>
+
           <button id="btn-open-save-modal" type="button" class="btn btn-soft-success">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
@@ -1714,7 +1726,7 @@
                     <polyline points="7 10 12 15 17 10"></polyline>
                     <line x1="12" y1="15" x2="12" y2="3"></line>
                   </svg>
-                  <span>ব্যাকআপ (.json)</span>
+                  <span>ব্যাকআপ নিন</span>
                 </button>
                 <label for="inp-restore-json" class="btn btn-soft-success btn-sm" style="cursor:pointer;">
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
@@ -1722,7 +1734,7 @@
                     <polyline points="17 8 12 3 7 8"></polyline>
                     <line x1="12" y1="3" x2="12" y2="15"></line>
                   </svg>
-                  <span>রিস্টোর (.json)</span>
+                  <span>রিস্টোর করুন</span>
                 </label>
                 <input id="inp-restore-json" type="file" accept=".json,application/json" style="display:none;" />
               </div>
@@ -3762,7 +3774,7 @@
           a.click();
           document.body.removeChild(a);
           setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
-          showToast('ব্যাকআপ (.json) ফাইল ডাউনলোড হয়েছে!', 'success');
+          showToast('ব্যাকআপ ফাইল ডাউনলোড হয়েছে!', 'success');
         } catch (err) {
           showToast('ব্যাকআপ তৈরি ব্যর্থ হয়েছে: ' + err.message, 'error');
         }
@@ -3775,7 +3787,7 @@
           try {
             const parsed = JSON.parse(ev.target.result);
             if (!parsed || parsed.app !== 'BanglaPhotoCardStudio') {
-              showToast('সঠিক Bangla PhotoCard Studio ব্যাকআপ ফাইল নির্বাচন করুন।', 'error');
+              showToast('সঠিক কথাচিত্র ব্যাকআপ ফাইল নির্বাচন করুন।', 'error');
               return;
             }
             if (Array.isArray(parsed.brandProfiles)) {
@@ -3795,7 +3807,7 @@
             await refreshSavedDesignsUI();
             showToast('ব্যাকআপ সফলভাবে রিস্টোর হয়েছে!', 'success');
           } catch (_) {
-            showToast('JSON ফাইলটি পড়া যায়নি।', 'error');
+            showToast('ব্যাকআপ ফাইলটি পড়া যায়নি।', 'error');
           }
         };
         reader.readAsText(file);
@@ -4433,8 +4445,57 @@
       }
 
       /* -----------------------------------------------------------------------
-       * 11. APP INITIALIZATION
+       * 11. PWA SERVICE WORKER, INSTALL PROMPT & APP INITIALIZATION
        * ----------------------------------------------------------------------- */
+      function initPWA() {
+        // Register Service Worker for full offline capability on HTTPS / localhost
+        if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+          navigator.serviceWorker.register('./sw.js').catch(function (err) {
+            console.warn('[KothaChitro] Service Worker skipped:', err);
+          });
+        }
+
+        const installBtn = document.getElementById('btn-install-app');
+        const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+        const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+        let deferredPrompt = null;
+
+        if (!installBtn || isStandalone) return;
+
+        // Show install guide button on iOS Safari
+        if (isIOS) {
+          installBtn.style.display = 'inline-flex';
+        }
+
+        // Capture native install prompt on Android Chrome / Edge / Desktop
+        window.addEventListener('beforeinstallprompt', function (e) {
+          e.preventDefault();
+          deferredPrompt = e;
+          installBtn.style.display = 'inline-flex';
+        });
+
+        installBtn.addEventListener('click', function () {
+          if (deferredPrompt) {
+            deferredPrompt.prompt();
+            deferredPrompt.userChoice.then(function (choice) {
+              if (choice.outcome === 'accepted') {
+                installBtn.style.display = 'none';
+                showToast('কথাচিত্র অ্যাপটি ইনস্টল হচ্ছে...', 'success');
+              }
+              deferredPrompt = null;
+            });
+          } else if (isIOS) {
+            showToast('iPhone-এ ইনস্টল করতে Safari-র Share বাটনে ট্যাপ করে "Add to Home Screen" দিন।', 'info');
+          }
+        });
+
+        window.addEventListener('appinstalled', function () {
+          installBtn.style.display = 'none';
+          deferredPrompt = null;
+          showToast('কথাচিত্র অ্যাপ হিসেবে ইনস্টল হয়েছে!', 'success');
+        });
+      }
+
       async function initApp() {
         try {
           await storage.init();
@@ -4459,6 +4520,8 @@
           if (document.fonts && document.fonts.ready) {
             document.fonts.ready.then(function () { scheduleRender(); });
           }
+
+          initPWA();
         } catch (err) {
           console.error('[Bangla PhotoCard Studio] Init error:', err);
           showToast('অ্যাপ লোড করতে সমস্যা হয়েছে: ' + (err.message || err), 'error');
