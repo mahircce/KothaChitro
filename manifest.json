@@ -1,0 +1,12 @@
+{
+"name": "কথাচিত্র",
+"short_name": "কথাচিত্র",
+"description": "১০০% অফলাইন বাংলা ফটোকার্ড মেকার — নিউজ, ব্রেকিং, হাইলাইটস, বক্তব্য, কুইজ ও কবিতা",
+"start_url": "./",
+"scope": "./",
+"display": "standalone",
+"orientation": "portrait-primary",
+"background_color": "#f1f5f9",
+"theme_color": "#4f46e5",
+"icons": $$ { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" }, { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }, { "src": "./logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" } $$
+}
