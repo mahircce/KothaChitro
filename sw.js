@@ -1,5 +1,5 @@
 // কথাচিত্র (KothaChitro) — Offline Service Worker
-const CACHE_NAME = 'kothachitro-v3';
+const CACHE_NAME = 'kothachitro-v4';
 const ASSETS = [
   './',
   './index.html',
