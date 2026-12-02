@@ -328,3 +328,4268 @@
       background: var(--danger-soft);
       border-color: var(--danger-border);
       color: var(--danger-text);
+    }
+    .btn-soft-danger:hover { filter: brightness(0.95); }
+
+    .btn-sm { padding: 5px 10px; font-size: 11.5px; border-radius: 7px; }
+    .btn-xs { padding: 4px 8px; font-size: 11px; border-radius: 6px; }
+    .btn-icon { padding: 7px; width: 34px; height: 34px; }
+
+    .control-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 12px 13px;
+      margin-bottom: 12px;
+    }
+    .control-card:last-child { margin-bottom: 0; }
+
+    .control-card-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: var(--text-muted);
+      margin: 0 0 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .field-group { margin-bottom: 11px; }
+    .field-group:last-child { margin-bottom: 0; }
+    .field-label-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .field-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+    }
+    .field-label-row .field-label { margin-bottom: 0; }
+
+    .field-hint {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+    .field-hint code {
+      font-family: var(--font-mono);
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+
+    .text-input, .textarea-input, .select-input {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-input);
+      color: var(--text-primary);
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .text-input:focus, .textarea-input:focus, .select-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+    .textarea-input { resize: vertical; min-height: 76px; line-height: 1.5; }
+
+    .input-with-btn { display: flex; gap: 6px; align-items: stretch; }
+    .input-with-btn .text-input { flex: 1; min-width: 0; }
+
+    .two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+
+    .slider-row { display: flex; flex-direction: column; gap: 3px; margin-bottom: 10px; }
+    .slider-row:last-child { margin-bottom: 0; }
+    .slider-val {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent-text);
+      background: var(--accent-soft);
+      padding: 1px 7px;
+      border-radius: 5px;
+    }
+    input[type="range"] { width: 100%; accent-color: var(--accent); cursor: pointer; margin: 2px 0; }
+
+    /* =========================================================================
+       5. LEFT PANE TABS, 8 TEMPLATES, PRESETS, SWATCHES, SAVED ITEMS
+       ========================================================================= */
+    .editor-tabs {
+      flex-shrink: 0;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-color);
+      padding: 6px 6px 0;
+      gap: 4px;
+    }
+
+    .editor-tab-btn {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      padding: 7px 4px 8px;
+      border: none;
+      border-bottom: 2.5px solid transparent;
+      border-radius: 9px 9px 0 0;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 700;
+      text-align: center;
+      line-height: 1.2;
+      transition: all 0.15s ease;
+    }
+    .editor-tab-btn:hover { color: var(--text-primary); background: var(--bg-muted); }
+    .editor-tab-btn.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+      background: var(--bg-surface);
+    }
+
+    .tab-badge {
+      position: absolute;
+      top: 4px;
+      right: 6px;
+      min-width: 17px;
+      height: 17px;
+      padding: 0 5px;
+      border-radius: var(--radius-full);
+      background: var(--accent);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .editor-body {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      overflow-x: hidden;
+      padding: 13px;
+    }
+    .editor-panel { display: none; }
+    .editor-panel.active { display: block; }
+
+    /* Quick Sample Presets */
+    .samples-strip {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+    .sample-chip {
+      padding: 4px 9px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-color);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 11px;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+    .sample-chip:hover, .sample-chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent-text);
+    }
+
+    /* 8 Template Grid (4x2) */
+    .template-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+    }
+    .template-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 8px 4px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 10.5px;
+      font-weight: 700;
+      text-align: center;
+      line-height: 1.2;
+      transition: all 0.15s ease;
+    }
+    .template-card:hover {
+      border-color: var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent-text);
+    }
+    .template-card.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.15);
+    }
+    .template-card.urgent.active {
+      border-color: #dc2626;
+      background: var(--danger-soft);
+      color: var(--danger-text);
+      box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.16);
+    }
+
+    .tpl-ico {
+      width: 28px;
+      height: 22px;
+      border-radius: 5px;
+      border: 1.4px solid currentColor;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0.92;
+    }
+
+    /* Conditional Template Boxes (Highlights / Quiz / Ticker) */
+    .cond-box { display: none; margin-bottom: 11px; }
+    .cond-box.visible { display: block; }
+
+    .quiz-opt-row { display: flex; align-items: center; gap: 7px; margin-bottom: 6px; }
+    .quiz-opt-row:last-child { margin-bottom: 0; }
+    .quiz-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      border: 1px solid var(--accent-border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Upload Dropzone */
+    .upload-dropzone {
+      display: block;
+      border: 2px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      padding: 15px 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .upload-dropzone:hover, .upload-dropzone.dragover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .upload-title { font-size: 12.5px; font-weight: 700; margin: 5px 0 2px; color: var(--text-primary); }
+    .upload-sub { font-size: 11px; margin: 0; color: var(--text-muted); }
+
+    .uploaded-bar {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 10px;
+      margin-top: 8px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+    }
+    .uploaded-bar.visible { display: flex; }
+    .uploaded-thumb {
+      width: 38px;
+      height: 38px;
+      border-radius: 6px;
+      object-fit: cover;
+      border: 1px solid var(--border-color);
+      flex-shrink: 0;
+    }
+
+    /* 10 Curated Gradient Themes */
+    .theme-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 7px;
+      margin-bottom: 10px;
+    }
+    .theme-swatch {
+      height: 40px;
+      border-radius: var(--radius-sm);
+      border: 2px solid var(--border-color);
+      padding: 4px 7px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      overflow: hidden;
+      transition: transform 0.12s ease, border-color 0.15s ease;
+    }
+    .theme-swatch:hover { transform: translateY(-1px); }
+    .theme-swatch.active {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.24);
+    }
+    .theme-swatch span {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: rgba(15, 23, 42, 0.65);
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Segmented Controls */
+    .segmented-group {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: 1fr;
+      background: var(--bg-muted);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 3px;
+      gap: 3px;
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      padding: 6px 6px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      transition: all 0.15s ease;
+    }
+    .seg-btn.active {
+      background: var(--bg-surface);
+      color: var(--accent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Color Pickers & Dots */
+    .color-row { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .color-input-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 8px 3px 4px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+    }
+    input[type="color"] {
+      width: 24px;
+      height: 24px;
+      border: none;
+      border-radius: 5px;
+      padding: 0;
+      background: transparent;
+      cursor: pointer;
+    }
+    .swatch-dots { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+    .swatch-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: var(--radius-full);
+      border: 2px solid var(--bg-surface);
+      box-shadow: 0 0 0 1px var(--border-strong);
+      transition: transform 0.12s ease;
+    }
+    .swatch-dot:hover { transform: scale(1.12); }
+    .swatch-dot.active { box-shadow: 0 0 0 2px var(--accent); }
+
+    /* Toggle Items */
+    .toggle-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 7px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+      margin-bottom: 6px;
+    }
+    .toggle-item:last-child { margin-bottom: 0; }
+    .toggle-item input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--accent); cursor: pointer; }
+
+    /* Saved Brand Profiles List */
+    .profile-list { display: flex; flex-direction: column; gap: 7px; margin-top: 8px; }
+    .profile-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 9px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-color);
+      transition: border-color 0.15s ease;
+    }
+    .profile-item.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .profile-meta { display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1; }
+    .profile-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 13px;
+      border: 1px solid var(--border-color);
+    }
+    .profile-text { min-width: 0; }
+    .profile-name {
+      font-size: 12.5px;
+      font-weight: 800;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .profile-sub {
+      font-size: 10.5px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .profile-actions { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+
+    /* Saved Designs Cards Grid */
+    .saved-designs-list { display: flex; flex-direction: column; gap: 10px; }
+    .saved-card {
+      display: flex;
+      gap: 10px;
+      padding: 9px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .saved-card:hover { border-color: var(--accent-border); box-shadow: var(--shadow-sm); }
+    .saved-thumb {
+      width: 74px;
+      height: 74px;
+      border-radius: 8px;
+      object-fit: cover;
+      background: #0f172a;
+      border: 1px solid var(--border-color);
+      flex-shrink: 0;
+    }
+    .saved-info { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 5px; }
+    .saved-title {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .saved-meta-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .saved-tpl-pill {
+      padding: 1px 7px;
+      border-radius: var(--radius-full);
+      font-size: 10px;
+      font-weight: 700;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      border: 1px solid var(--accent-border);
+    }
+    .saved-time { font-size: 10.5px; color: var(--text-muted); }
+    .saved-actions { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+
+    .empty-state {
+      text-align: center;
+      padding: 24px 14px;
+      color: var(--text-muted);
+      font-size: 12px;
+      border: 1.5px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+    }
+
+    /* =========================================================================
+       6. RIGHT PANE: RATIO BAR, PREVIEW ZOOM, CANVAS STAGE & EXPORTS
+       ========================================================================= */
+    .preview-toolbar {
+      flex-shrink: 0;
+      padding: 8px 14px;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .ratio-pills { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+    .ratio-btn {
+      padding: 5px 9px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-color);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 11.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: all 0.15s ease;
+    }
+    .ratio-btn span.dim { font-family: var(--font-mono); font-size: 10px; opacity: 0.72; }
+    .ratio-btn:hover { border-color: var(--accent-border); color: var(--accent-text); }
+    .ratio-btn.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+    .ratio-btn.active span.dim { opacity: 0.9; }
+
+    .preview-right-tools { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+    .zoom-group {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      background: var(--bg-surface);
+    }
+    .zoom-btn {
+      border: none;
+      background: transparent;
+      padding: 5px 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .zoom-btn:hover { background: var(--bg-muted); }
+    .zoom-btn + .zoom-btn { border-left: 1px solid var(--border-color); }
+    .zoom-btn.mono { font-family: var(--font-mono); min-width: 44px; }
+
+    .canvas-stage {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+      padding: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: auto;
+      background-color: var(--bg-stage);
+      background-image: radial-gradient(var(--dot-stage) 1.15px, transparent 1.15px);
+      background-size: 18px 18px;
+    }
+
+    .canvas-frame {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 0;
+      min-width: 0;
+    }
+
+    #photocard-canvas {
+      display: block;
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 10px;
+      box-shadow: var(--shadow-canvas);
+      background: #0f172a;
+      transform-origin: center center;
+      transition: transform 0.16s ease;
+    }
+
+    .stage-drop-overlay {
+      position: absolute;
+      inset: 14px;
+      border-radius: var(--radius-lg);
+      border: 2.5px dashed var(--accent);
+      background: rgba(79, 70, 229, 0.14);
+      backdrop-filter: blur(3px);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--text-primary);
+      font-size: 15px;
+      font-weight: 800;
+      z-index: 15;
+      pointer-events: none;
+    }
+    .stage-drop-overlay.visible { display: flex; }
+
+    .stage-meta-badge {
+      position: absolute;
+      bottom: 12px;
+      right: 14px;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    /* =========================================================================
+       7. COMPACT FOOTER & CUSTOM SAVE MODAL & TOASTS
+       ========================================================================= */
+    .app-footer {
+      flex-shrink: 0;
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-color);
+      padding: 9px 18px;
+    }
+    .footer-inner {
+      max-width: 1740px;
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .footer-about {
+      margin: 0;
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .footer-brand-logo {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      display: inline-block;
+      border-radius: 5px;
+      box-shadow: 0 1px 4px rgba(67, 56, 202, 0.25);
+    }
+    .footer-credits-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+    .footer-credits-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .footer-author {
+      font-weight: 800;
+      color: var(--text-primary);
+      text-decoration: none;
+      border-bottom: 1px dashed var(--accent-border);
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+    .footer-author:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+    .footer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 9px;
+      border-radius: var(--radius-full);
+      font-size: 11.5px;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--text-secondary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .footer-pill:hover {
+      color: var(--accent-text);
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+    }
+    .gemini-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 10px;
+      border-radius: var(--radius-full);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent-text);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      white-space: nowrap;
+    }
+    .footer-disclaimer {
+      margin: 0;
+      font-size: 11px;
+      line-height: 1.42;
+      color: var(--text-muted);
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+    }
+
+    /* Custom Save Design Modal (Zero native prompt/alert) */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: rgba(15, 23, 42, 0.56);
+      backdrop-filter: blur(3px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.visible { display: flex; }
+
+    .modal-box {
+      width: 100%;
+      max-width: 420px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .modal-header-row {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 6px;
+    }
+    .modal-title { margin: 0; font-size: 16px; font-weight: 800; }
+    .modal-desc { margin: 0 0 12px; font-size: 12px; color: var(--text-muted); }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+
+    #toast-container {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      z-index: 100;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      pointer-events: none;
+      max-width: calc(100vw - 36px);
+    }
+    .toast {
+      pointer-events: auto;
+      padding: 10px 15px;
+      border-radius: var(--radius-md);
+      font-size: 12.5px;
+      font-weight: 700;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    .toast-success { background: #059669; color: #ffffff; }
+    .toast-error { background: #dc2626; color: #ffffff; }
+    .toast-info { background: #1e293b; color: #ffffff; }
+
+    /* =========================================================================
+       8. RESPONSIVE BREAKPOINTS (<= 980px: ZERO HORIZONTAL OVERFLOW)
+       ========================================================================= */
+    @media (max-width: 980px) {
+      html, body { height: auto; max-width: 100%; overflow-x: hidden; }
+      #app-shell { height: auto; min-height: 100vh; width: 100%; overflow-y: auto; overflow-x: hidden; }
+      .brand-link { max-width: 100%; }
+      .brand-subtitle { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.35; }
+      .workspace {
+        grid-template-columns: minmax(0, 1fr);
+        flex: none;
+        width: 100%;
+        overflow: visible;
+        padding: 10px;
+      }
+      .pane-preview { order: -1; }
+      .pane { height: auto; min-width: 0; width: 100%; max-width: 100%; overflow: hidden; }
+      .editor-body { overflow-y: visible; }
+      .canvas-stage { min-height: 290px; max-height: 440px; padding: 12px; }
+      #photocard-canvas { max-height: 390px; }
+      .app-footer { padding: 12px 14px; }
+    }
+
+    @media (max-width: 560px) {
+      .header-inner { padding: 8px 12px; }
+      .template-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .two-col { grid-template-columns: 1fr; }
+      .ratio-btn span.dim { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Shared Brand Logo Symbol (Reused consistently across Header, Footer & Modals) -->
+  <svg width="0" height="0" style="position:absolute; width:0; height:0; overflow:hidden;" aria-hidden="true">
+    <defs>
+      <linearGradient id="kc-logo-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#1e1b4b" />
+        <stop offset="52%" stop-color="#4338ca" />
+        <stop offset="100%" stop-color="#0284c7" />
+      </linearGradient>
+      <linearGradient id="kc-logo-hl" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#f59e0b" />
+        <stop offset="100%" stop-color="#fde047" />
+      </linearGradient>
+      <symbol id="kothachitro-logo" viewBox="0 0 512 512">
+        <rect width="512" height="512" rx="116" fill="url(#kc-logo-bg)" />
+        <rect x="120" y="92" width="292" height="240" rx="46" fill="#ffffff" fill-opacity="0.22" transform="rotate(9 266 212)" />
+        <path d="M152 110 H360 A46 46 0 0 1 406 156 V304 A46 46 0 0 1 360 350 H210 L128 408 Q106 422 106 396 V156 A46 46 0 0 1 152 110 Z" fill="#ffffff" />
+        <rect x="148" y="156" width="132" height="38" rx="19" fill="url(#kc-logo-hl)" />
+        <circle cx="340" cy="175" r="22" fill="#10b981" />
+        <rect x="148" y="218" width="214" height="32" rx="16" fill="#1e1b4b" />
+        <rect x="148" y="272" width="146" height="28" rx="14" fill="#4f46e5" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <div id="app-shell">
+    <!-- Top Header -->
+    <header class="app-header">
+      <div class="header-inner">
+        <a href="./" id="brand-refresh" class="brand-link" title="রিলোড করতে ক্লিক করুন">
+          <div class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 512 512" width="40" height="40"><use href="#kothachitro-logo"></use></svg>
+          </div>
+          <div class="brand-text">
+            <div class="brand-title-row">
+              <h1 class="brand-title">কথাচিত্র</h1>
+              <span class="offline-pill"><span class="offline-dot"></span>১০০% অফলাইন</span>
+            </div>
+            <p class="brand-subtitle">KothaChitro • নিউজ, ব্রেকিং, হাইলাইটস, বক্তব্য, কুইজ ও কবিতার HD ফটোকার্ড মেকার</p>
+          </div>
+        </a>
+
+        <div class="header-actions">
+          <button id="btn-install-app" type="button" class="btn btn-soft-accent" style="display:none;" title="মোবাইল বা পিসিতে অ্যাপ হিসেবে ইনস্টল করুন">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>অ্যাপ ইনস্টল</span>
+          </button>
+
+          <button id="btn-open-save-modal" type="button" class="btn btn-soft-success">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+              <polyline points="17 21 17 13 7 13 7 21"></polyline>
+              <polyline points="7 3 7 8 15 8"></polyline>
+            </svg>
+            <span>ডিজাইন সেভ করুন</span>
+          </button>
+
+          <button id="btn-theme-toggle" type="button" class="btn btn-icon" aria-label="লাইট / ডার্ক মোড" title="লাইট / ডার্ক মোড">
+            <svg id="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <svg id="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Split Workspace -->
+    <main class="workspace">
+      <!-- LEFT PANE: 4 Sub-Tabs -->
+      <section class="pane pane-editor" aria-label="ফটোকার্ড কন্ট্রোল প্যানেল">
+        <div class="editor-tabs" role="tablist">
+          <button type="button" role="tab" class="editor-tab-btn active" data-etab="content">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              <line x1="7" y1="8" x2="17" y2="8"></line>
+              <line x1="7" y1="12" x2="17" y2="12"></line>
+              <line x1="7" y1="16" x2="13" y2="16"></line>
+            </svg>
+            <span>কনটেন্ট</span>
+          </button>
+
+          <button type="button" role="tab" class="editor-tab-btn" data-etab="photo">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <polyline points="21 15 16 10 5 21"></polyline>
+            </svg>
+            <span>ছবি ও থিম</span>
+          </button>
+
+          <button type="button" role="tab" class="editor-tab-btn" data-etab="brand">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+            </svg>
+            <span>ব্র্যান্ড ও ফন্ট</span>
+          </button>
+
+          <button type="button" role="tab" class="editor-tab-btn" data-etab="saved">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+              <polyline points="17 21 17 13 7 13 7 21"></polyline>
+            </svg>
+            <span>সেভ করা</span>
+            <span id="saved-count-badge" class="tab-badge" style="display:none;">0</span>
+          </button>
+        </div>
+
+        <div class="editor-body">
+          <!-- ==================== TAB 1: কনটেন্ট ==================== -->
+          <div id="etab-content" class="editor-panel active">
+            <!-- Quick Bangla Sample Presets -->
+            <div class="control-card">
+              <div class="control-card-title"><span>কুইক বাংলা স্যাম্পল প্রিসেট</span></div>
+              <div class="samples-strip">
+                <button type="button" class="sample-chip active" data-sample="breaking">ব্রেকিং নিউজ</button>
+                <button type="button" class="sample-chip" data-sample="highlights">হাইলাইটস</button>
+                <button type="button" class="sample-chip" data-sample="statement">বক্তব্য কার্ড</button>
+                <button type="button" class="sample-chip" data-sample="news">নিউজ</button>
+                <button type="button" class="sample-chip" data-sample="stat">খবর স্ট্যাট</button>
+                <button type="button" class="sample-chip" data-sample="fact">জানেন কি?</button>
+                <button type="button" class="sample-chip" data-sample="quiz">IQ কুইজ</button>
+                <button type="button" class="sample-chip" data-sample="poetry">কবিতা</button>
+              </div>
+            </div>
+
+            <!-- 8 Visual Photocard Templates -->
+            <div class="control-card">
+              <div class="control-card-title"><span>টেমপ্লেট বেছে নিন (৮টি)</span></div>
+              <div class="template-grid">
+                <button type="button" class="template-card" data-template="classic-news">
+                  <div class="tpl-ico">
+                    <svg width="16" height="14" viewBox="0 0 16 14" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <rect x="1" y="1" width="14" height="5.5" rx="1"></rect>
+                      <line x1="1" y1="9.5" x2="14" y2="9.5"></line>
+                      <line x1="1" y1="12.5" x2="10" y2="12.5"></line>
+                    </svg>
+                  </div>
+                  <span>নিউজ কার্ড</span>
+                </button>
+
+                <button type="button" class="template-card urgent active" data-template="breaking-news">
+                  <div class="tpl-ico">
+                    <svg width="16" height="14" viewBox="0 0 16 14" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <polygon points="9 1.5 4.8 7.5 8 7.5 7 12.5 11.4 6.2 8.2 6.2" fill="currentColor" stroke="none"></polygon>
+                    </svg>
+                  </div>
+                  <span>ব্রেকিং নিউজ</span>
+                </button>
+
+                <button type="button" class="template-card" data-template="highlights">
+                  <div class="tpl-ico">
+                    <svg width="16" height="14" viewBox="0 0 16 14" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <circle cx="3" cy="3.5" r="1.1" fill="currentColor"></circle>
+                      <line x1="6" y1="3.5" x2="14" y2="3.5"></line>
+                      <circle cx="3" cy="7.2" r="1.1" fill="currentColor"></circle>
+                      <line x1="6" y1="7.2" x2="14" y2="7.2"></line>
+                      <circle cx="3" cy="11" r="1.1" fill="currentColor"></circle>
+                      <line x1="6" y1="11" x2="12" y2="11"></line>
+                    </svg>
+                  </div>
+                  <span>হাইলাইটস</span>
+                </button>
+
+                <button type="button" class="template-card" data-template="statement-quote">
+                  <div class="tpl-ico">
+                    <svg width="16" height="14" viewBox="0 0 16 14" fill="none" stroke="currentColor" stroke-width="1.4">
+                      <circle cx="4.5" cy="6.5" r="2.8"></circle>
+                      <line x1="9" y1="4.5" x2="14.5" y2="4.5"></line>
+                      <line x1="9" y1="7.5" x2="14.5" y2="7.5"></line>
+                      <line x1="9" y1="10.5" x2="12.5" y2="10.5"></line>
+                    </svg>
+                  </div>
+                  <span>বক্তব্য / উক্তি</span>
+                </button>
+
+                <button type="button" class="template-card" data-template="stat-update">
+                  <div class="tpl-ico">
+                    <svg width="16" height="14" viewBox="0 0 16 14" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <rect x="2" y="2" width="12" height="5" rx="2.5"></rect>
+                      <line x1="2.5" y1="10.5" x2="13.5" y2="10.5"></line>
+                    </svg>
+                  </div>
+                  <span>খবর স্ট্যাট</span>
+                </button>
+
+                <button type="button" class="template-card" data-template="fact">
+                  <div class="tpl-ico">
+                    <svg width="16" height="14" viewBox="0 0 16 14" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <circle cx="8" cy="5.5" r="3"></circle>
+                      <line x1="6.5" y1="11" x2="9.5" y2="11"></line>
+                    </svg>
+                  </div>
+                  <span>জানেন কি?</span>
+                </button>
+
+                <button type="button" class="template-card" data-template="quiz">
+                  <div class="tpl-ico">
+                    <svg width="16" height="14" viewBox="0 0 16 14" fill="none" stroke="currentColor" stroke-width="1.3">
+                      <rect x="1.5" y="2" width="5.5" height="4" rx="1"></rect>
+                      <rect x="9" y="2" width="5.5" height="4" rx="1"></rect>
+                      <rect x="1.5" y="8" width="5.5" height="4" rx="1"></rect>
+                      <rect x="9" y="8" width="5.5" height="4" rx="1"></rect>
+                    </svg>
+                  </div>
+                  <span>IQ কুইজ</span>
+                </button>
+
+                <button type="button" class="template-card" data-template="poetry">
+                  <div class="tpl-ico">
+                    <svg width="16" height="14" viewBox="0 0 16 14" fill="none" stroke="currentColor" stroke-width="1.3">
+                      <rect x="1.5" y="1.5" width="13" height="11" rx="1.5"></rect>
+                      <line x1="4" y1="5.5" x2="12" y2="5.5"></line>
+                      <line x1="5" y1="8.5" x2="11" y2="8.5"></line>
+                    </svg>
+                  </div>
+                  <span>কবিতা / হাইকু</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Main Text Fields -->
+            <div class="control-card">
+              <div class="field-group">
+                <label for="inp-badge" id="lbl-badge-text" class="field-label">ক্যাটাগরি / ব্যাজ / স্ট্যাট</label>
+                <input id="inp-badge" type="text" class="text-input" placeholder="যেমন: ব্রেকিং নিউজ / ৯৫% বৃদ্ধি / ৩-১ জয়" />
+              </div>
+
+              <div class="field-group">
+                <label for="inp-headline" class="field-label">মূল শিরোনাম / বক্তব্য / কবিতা</label>
+                <textarea id="inp-headline" class="textarea-input" rows="3" placeholder="শিরোনাম লিখুন..."></textarea>
+                <div class="field-hint">
+                  যেকোনো শব্দ হাইলাইট করতে দুই পাশে তারকা দিন: <code>*গুরুত্বপূর্ণ শব্দ*</code>। নতুন লাইনের জন্য Enter চাপুন।
+                </div>
+              </div>
+
+              <!-- Highlights Points Textarea (Visible when Highlights template is active) -->
+              <div id="box-highlights" class="cond-box">
+                <label for="inp-points" class="field-label">হাইলাইটস পয়েন্টস (প্রতি লাইনে ১টি পয়েন্ট — ২ থেকে ৫টি)</label>
+                <textarea id="inp-points" class="textarea-input" rows="5" placeholder="প্রথম পয়েন্ট লিখুন&#10;দ্বিতীয় পয়েন্ট লিখুন&#10;তৃতীয় পয়েন্ট লিখুন"></textarea>
+                <div class="field-hint">পয়েন্টের ভেতরেও <code>*শব্দ*</code> লিখে হাইলাইট করা যাবে।</div>
+              </div>
+
+              <!-- Quiz 4 Options (Visible when Quiz template is active) -->
+              <div id="box-quiz" class="cond-box">
+                <label class="field-label">কুইজের ৪টি অপশন (ক, খ, গ, ঘ)</label>
+                <div class="quiz-opt-row"><span class="quiz-letter">ক</span><input id="inp-opt-a" type="text" class="text-input" /></div>
+                <div class="quiz-opt-row"><span class="quiz-letter">খ</span><input id="inp-opt-b" type="text" class="text-input" /></div>
+                <div class="quiz-opt-row"><span class="quiz-letter">গ</span><input id="inp-opt-c" type="text" class="text-input" /></div>
+                <div class="quiz-opt-row"><span class="quiz-letter">ঘ</span><input id="inp-opt-d" type="text" class="text-input" /></div>
+              </div>
+
+              <!-- Breaking Ticker Strip (Visible when Breaking News template is active) -->
+              <div id="box-ticker" class="cond-box">
+                <label for="inp-ticker" class="field-label">ব্রেকিং নিউজ টিকার স্ট্রিপ (নিচের লাল বার)</label>
+                <input id="inp-ticker" type="text" class="text-input" placeholder="বিস্তারিত আসছে... সরাসরি আপডেট পেতে পেজটি ফলো রাখুন" />
+              </div>
+
+              <div class="field-group">
+                <label for="inp-subtext" id="lbl-subtext-text" class="field-label">সাব-হেডলাইন / বক্তার নাম ও পদবি / সূত্র</label>
+                <input id="inp-subtext" type="text" class="text-input" placeholder="সংক্ষিপ্ত বিবরণ বা বক্তার নাম" />
+              </div>
+
+              <div class="two-col">
+                <div class="field-group" style="margin-bottom:0;">
+                  <label for="inp-cta" class="field-label">ফুটার CTA / ট্যাগ</label>
+                  <input id="inp-cta" type="text" class="text-input" placeholder="বিস্তারিত কমেন্টে" />
+                </div>
+                <div class="field-group" style="margin-bottom:0;">
+                  <label for="inp-date" class="field-label">তারিখ / সময়</label>
+                  <div class="input-with-btn">
+                    <input id="inp-date" type="text" class="text-input" />
+                    <button id="btn-today-date" type="button" class="btn btn-soft-accent btn-sm">আজ</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ==================== TAB 2: ছবি ও থিম ==================== -->
+          <div id="etab-photo" class="editor-panel">
+            <!-- Photo Upload -->
+            <div class="control-card">
+              <div class="control-card-title"><span>ছবি আপলোড (ব্যাকগ্রাউন্ড / পোর্ট্রেট)</span></div>
+              <label for="inp-bg-photo" id="photo-dropzone" class="upload-dropzone">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="17 8 12 3 7 8"></polyline>
+                  <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+                <p class="upload-title">ছবি আপলোড করুন বা ড্র্যাগ করে ছাড়ুন</p>
+                <p class="upload-sub">JPG, PNG, WebP — ছবি আপনার ডিভাইসেই থাকে</p>
+              </label>
+              <input id="inp-bg-photo" type="file" accept="image/*" style="display:none;" />
+
+              <div id="photo-preview-bar" class="uploaded-bar">
+                <div style="display:flex; align-items:center; gap:9px; min-width:0;">
+                  <img id="photo-thumb" class="uploaded-thumb" alt="Photo Preview" />
+                  <span id="photo-filename" style="font-size:12px; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">photo.jpg</span>
+                </div>
+                <button id="btn-remove-photo" type="button" class="btn btn-soft-danger btn-sm">ছবি মুছুন</button>
+              </div>
+
+              <!-- Speaker Portrait Shape (for Statement Quote) -->
+              <div id="box-portrait-shape" class="cond-box" style="margin-top:10px; margin-bottom:0;">
+                <label class="field-label">বক্তার ছবির ফ্রেম (বক্তব্য কার্ড)</label>
+                <div class="segmented-group" id="portrait-shape-group">
+                  <button type="button" class="seg-btn active" data-pshape="circle">বৃত্তাকার</button>
+                  <button type="button" class="seg-btn" data-pshape="rounded">রাউন্ডেড বর্গাকার</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Photo Sliders -->
+            <div class="control-card">
+              <div class="control-card-title">
+                <span>ছবি অ্যাডজাস্টমেন্ট</span>
+                <button id="btn-reset-photo-adj" type="button" class="btn btn-xs">রিসেট</button>
+              </div>
+
+              <div class="slider-row">
+                <div class="field-label-row">
+                  <label for="rng-zoom" class="field-label">জুম (Zoom)</label>
+                  <span id="val-zoom" class="slider-val">100%</span>
+                </div>
+                <input id="rng-zoom" type="range" min="50" max="220" value="100" />
+              </div>
+
+              <div class="two-col">
+                <div class="slider-row">
+                  <div class="field-label-row">
+                    <label for="rng-posx" class="field-label">অবস্থান X</label>
+                    <span id="val-posx" class="slider-val">0</span>
+                  </div>
+                  <input id="rng-posx" type="range" min="-100" max="100" value="0" />
+                </div>
+                <div class="slider-row">
+                  <div class="field-label-row">
+                    <label for="rng-posy" class="field-label">অবস্থান Y</label>
+                    <span id="val-posy" class="slider-val">0</span>
+                  </div>
+                  <input id="rng-posy" type="range" min="-100" max="100" value="0" />
+                </div>
+              </div>
+
+              <div class="slider-row">
+                <div class="field-label-row">
+                  <label for="rng-overlay" class="field-label">ডার্ক ওভারলে (Overlay)</label>
+                  <span id="val-overlay" class="slider-val">60%</span>
+                </div>
+                <input id="rng-overlay" type="range" min="0" max="90" value="60" />
+              </div>
+
+              <div class="slider-row">
+                <div class="field-label-row">
+                  <label for="rng-blur" class="field-label">ব্লার (Photo Blur)</label>
+                  <span id="val-blur" class="slider-val">0px</span>
+                </div>
+                <input id="rng-blur" type="range" min="0" max="15" value="0" />
+              </div>
+            </div>
+
+            <!-- 10 Built-in Offline Themes -->
+            <div class="control-card">
+              <div class="control-card-title"><span>ব্যাকগ্রাউন্ড থিম (১০টি অফলাইন প্রিসেট)</span></div>
+              <div id="theme-grid" class="theme-grid"></div>
+
+              <div class="two-col">
+                <div>
+                  <label class="field-label">প্রাথমিক রঙ</label>
+                  <label class="color-input-wrap" style="width:100%;">
+                    <input id="clr-bg1" type="color" value="#7f1d1d" />
+                    <span id="hex-bg1">#7f1d1d</span>
+                  </label>
+                </div>
+                <div>
+                  <label class="field-label">দ্বিতীয় রঙ</label>
+                  <label class="color-input-wrap" style="width:100%;">
+                    <input id="clr-bg2" type="color" value="#120408" />
+                    <span id="hex-bg2">#120408</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ==================== TAB 3: ব্র্যান্ড ও ফন্ট ==================== -->
+          <div id="etab-brand" class="editor-panel">
+            <!-- Brand Kit Setup & Multi-Profile Switcher -->
+            <div class="control-card">
+              <div class="control-card-title">
+                <span>ব্র্যান্ড সেটআপ (পেজের নাম ও লোগো)</span>
+              </div>
+
+              <div class="field-group">
+                <label for="inp-brand-name" class="field-label">পেজের নাম</label>
+                <input id="inp-brand-name" type="text" class="text-input" placeholder="যেমন: দৈনিক সংবাদ / বৃত্তের বাইরে" />
+              </div>
+
+              <div class="field-group">
+                <label for="inp-brand-handle" class="field-label">হ্যান্ডেল / ওয়েবসাইট</label>
+                <input id="inp-brand-handle" type="text" class="text-input" placeholder="fb.com/yourpage • example.com" />
+              </div>
+
+              <div class="field-group">
+                <label class="field-label">পেজ লোগো (PNG / JPG / SVG)</label>
+                <div style="display:flex; gap:7px;">
+                  <label for="inp-brand-logo" class="btn btn-soft-accent btn-sm" style="flex:1;">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <polyline points="17 8 12 3 7 8"></polyline>
+                      <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <span>লোগো আপলোড</span>
+                  </label>
+                  <input id="inp-brand-logo" type="file" accept="image/*" style="display:none;" />
+                  <button id="btn-remove-logo" type="button" class="btn btn-soft-danger btn-sm" style="display:none;">মুছুন</button>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label">লোগোর অবস্থান (Logo Position)</label>
+                <div class="segmented-group" id="logopos-group">
+                  <button type="button" class="seg-btn" data-logopos="top-left">উপরে-বামে</button>
+                  <button type="button" class="seg-btn" data-logopos="top-right">উপরে-ডানে</button>
+                  <button type="button" class="seg-btn active" data-logopos="bottom-left">নিচে-বামে</button>
+                  <button type="button" class="seg-btn" data-logopos="bottom-right">নিচে-ডানে</button>
+                </div>
+              </div>
+
+              <div class="slider-row">
+                <div class="field-label-row">
+                  <label for="rng-logosize" class="field-label">লোগোর সাইজ</label>
+                  <span id="val-logosize" class="slider-val">64px</span>
+                </div>
+                <input id="rng-logosize" type="range" min="38" max="115" value="64" />
+              </div>
+
+              <label class="toggle-item" style="margin-top:8px;">
+                <span>কার্ডে তারিখ দেখান</span>
+                <input id="chk-date" type="checkbox" checked />
+              </label>
+
+              <div style="display:flex; gap:7px; margin-top:10px;">
+                <button id="btn-save-brand" type="button" class="btn btn-primary btn-sm" style="flex:1;">ব্র্যান্ড সেভ করুন</button>
+                <button id="btn-new-brand" type="button" class="btn btn-soft-accent btn-sm" title="নতুন পেজ প্রোফাইল হিসেবে সেভ করুন">+ নতুন পেজ</button>
+              </div>
+              <div class="field-hint">একাধিক ফেসবুক পেজের লোগো ও রঙ সেভ করে ১ ক্লিকে সুইচ করুন।</div>
+
+              <!-- Saved Brand Profiles List -->
+              <div id="brand-profiles-list" class="profile-list"></div>
+            </div>
+
+            <!-- Typography & Local Font Uploader -->
+            <div class="control-card">
+              <div class="control-card-title"><span>বাংলা ফন্ট ও টাইপোগ্রাফি</span></div>
+
+              <div class="field-group">
+                <label for="sel-font" class="field-label">ফন্ট স্টাইল</label>
+                <select id="sel-font" class="select-input">
+                  <option value="'Noto Sans Bengali', 'Nirmala UI', 'Hind Siliguri', system-ui, sans-serif">মডার্ন বাংলা (Noto Sans / Nirmala)</option>
+                  <option value="'Kalpurush', 'SolaimanLipi', 'Siyam Rupali', 'Nirmala UI', serif">এডিটোরিয়াল ক্লাসিক (Kalpurush / SolaimanLipi)</option>
+                  <option value="'Hind Siliguri', 'Noto Sans Bengali', 'Segoe UI', system-ui, sans-serif">বোল্ড হেডলাইন (Hind Siliguri)</option>
+                  <option value="'Noto Serif Bengali', 'Kalpurush', Georgia, serif">সাহিত্য / কবিতা (Serif Literary)</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="inp-local-font" class="btn btn-soft-accent btn-sm" style="width:100%;">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="17 8 12 3 7 8"></polyline>
+                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                  </svg>
+                  <span>লোকাল বাংলা ফন্ট লোড করুন (.ttf / .otf / .woff2)</span>
+                </label>
+                <input id="inp-local-font" type="file" accept=".ttf,.otf,.woff,.woff2" style="display:none;" />
+                <p id="custom-font-status" class="field-hint">Kalpurush, SolaimanLipi বা Li Ador Noirrit ফন্ট অফলাইনে সরাসরি ব্যবহার করুন।</p>
+              </div>
+
+              <div class="slider-row">
+                <div class="field-label-row">
+                  <label for="rng-fontsize" class="field-label">ফন্ট সাইজ</label>
+                  <span id="val-fontsize" class="slider-val">62px</span>
+                </div>
+                <input id="rng-fontsize" type="range" min="34" max="108" value="62" />
+              </div>
+
+              <div class="slider-row">
+                <div class="field-label-row">
+                  <label for="rng-lineheight" class="field-label">লাইন হাইট</label>
+                  <span id="val-lineheight" class="slider-val">1.35</span>
+                </div>
+                <input id="rng-lineheight" type="range" min="115" max="180" value="135" />
+              </div>
+
+              <div class="field-group" style="margin-top:8px;">
+                <label class="field-label">টেক্সট অ্যালাইনমেন্ট</label>
+                <div class="segmented-group" id="align-group">
+                  <button type="button" class="seg-btn active" data-align="left">বামে</button>
+                  <button type="button" class="seg-btn" data-align="center">মাঝে</button>
+                  <button type="button" class="seg-btn" data-align="right">ডানে</button>
+                </div>
+              </div>
+
+              <div class="field-group" style="margin-bottom:0;">
+                <label class="field-label">*হাইলাইট* স্টাইল</label>
+                <div class="segmented-group" id="hlstyle-group">
+                  <button type="button" class="seg-btn active" data-hlstyle="text">রঙিন টেক্সট</button>
+                  <button type="button" class="seg-btn" data-hlstyle="pill">হাইলাইটার বক্স</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Brand & Text Colors -->
+            <div class="control-card">
+              <div class="control-card-title"><span>রঙ কাস্টমাইজেশন</span></div>
+
+              <div class="field-group">
+                <label class="field-label">প্রাইমারি ব্র্যান্ড / ব্যাজ রঙ</label>
+                <div class="color-row">
+                  <label class="color-input-wrap">
+                    <input id="clr-brand" type="color" value="#dc2626" />
+                    <span id="hex-brand">#dc2626</span>
+                  </label>
+                  <div class="swatch-dots">
+                    <button type="button" class="swatch-dot" data-target="brandColor" data-color="#dc2626" style="background:#dc2626;"></button>
+                    <button type="button" class="swatch-dot" data-target="brandColor" data-color="#4f46e5" style="background:#4f46e5;"></button>
+                    <button type="button" class="swatch-dot" data-target="brandColor" data-color="#059669" style="background:#059669;"></button>
+                    <button type="button" class="swatch-dot" data-target="brandColor" data-color="#d97706" style="background:#d97706;"></button>
+                    <button type="button" class="swatch-dot" data-target="brandColor" data-color="#0284c7" style="background:#0284c7;"></button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label">হাইলাইট রঙ (*শব্দ*)</label>
+                <div class="color-row">
+                  <label class="color-input-wrap">
+                    <input id="clr-hl" type="color" value="#facc15" />
+                    <span id="hex-hl">#facc15</span>
+                  </label>
+                  <div class="swatch-dots">
+                    <button type="button" class="swatch-dot" data-target="highlightColor" data-color="#facc15" style="background:#facc15;"></button>
+                    <button type="button" class="swatch-dot" data-target="highlightColor" data-color="#38bdf8" style="background:#38bdf8;"></button>
+                    <button type="button" class="swatch-dot" data-target="highlightColor" data-color="#34d399" style="background:#34d399;"></button>
+                    <button type="button" class="swatch-dot" data-target="highlightColor" data-color="#fb7185" style="background:#fb7185;"></button>
+                    <button type="button" class="swatch-dot" data-target="highlightColor" data-color="#fb923c" style="background:#fb923c;"></button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="field-group" style="margin-bottom:0;">
+                <label class="field-label">মূল টেক্সটের রঙ</label>
+                <div class="color-row">
+                  <label class="color-input-wrap">
+                    <input id="clr-text" type="color" value="#ffffff" />
+                    <span id="hex-text">#ffffff</span>
+                  </label>
+                  <div class="swatch-dots">
+                    <button type="button" class="swatch-dot" data-target="textColor" data-color="#ffffff" style="background:#ffffff;"></button>
+                    <button type="button" class="swatch-dot" data-target="textColor" data-color="#fef3c7" style="background:#fef3c7;"></button>
+                    <button type="button" class="swatch-dot" data-target="textColor" data-color="#1e293b" style="background:#1e293b;"></button>
+                    <button type="button" class="swatch-dot" data-target="textColor" data-color="#0f172a" style="background:#0f172a;"></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ==================== TAB 4: সেভ করা ==================== -->
+          <div id="etab-saved" class="editor-panel">
+            <!-- Save & JSON Backup/Restore Controls -->
+            <div class="control-card">
+              <div class="control-card-title">
+                <span>ডিজাইন সেভ ও ব্যাকআপ (অফলাইন IndexedDB)</span>
+              </div>
+
+              <button id="btn-save-design-tab" type="button" class="btn btn-primary" style="width:100%; margin-bottom:9px;">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+                  <polyline points="17 21 17 13 7 13 7 21"></polyline>
+                </svg>
+                <span>বর্তমান ডিজাইন সেভ করুন</span>
+              </button>
+
+              <div class="two-col">
+                <button id="btn-backup-json" type="button" class="btn btn-soft-accent btn-sm">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                  </svg>
+                  <span>ব্যাকআপ নিন</span>
+                </button>
+                <label for="inp-restore-json" class="btn btn-soft-success btn-sm" style="cursor:pointer;">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="17 8 12 3 7 8"></polyline>
+                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                  </svg>
+                  <span>রিস্টোর করুন</span>
+                </label>
+                <input id="inp-restore-json" type="file" accept=".json,application/json" style="display:none;" />
+              </div>
+              <p class="field-hint">সব সেভ করা ডিজাইন ও ব্র্যান্ড প্রোফাইল ব্যাকআপ ফাইলে ডাউনলোড করে অন্য ফোন বা পিসিতে রিস্টোর করতে পারবেন।</p>
+            </div>
+
+            <!-- Saved Designs Cards List -->
+            <div class="control-card">
+              <div class="control-card-title">
+                <span>সেভ করা ডিজাইন সমূহ</span>
+                <span id="saved-total-label" style="font-family:var(--font-mono); color:var(--accent-text);">০টি</span>
+              </div>
+              <div id="saved-designs-list" class="saved-designs-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT PANE: Sticky Live Canvas Preview & Export Bar -->
+      <section class="pane pane-preview" aria-label="লাইভ ফটোকার্ড প্রিভিউ">
+        <div class="preview-toolbar">
+          <div class="ratio-pills" role="group" aria-label="Aspect Ratio">
+            <button type="button" class="ratio-btn active" data-ratio="1:1">1:1 <span class="dim">1080×1080</span></button>
+            <button type="button" class="ratio-btn" data-ratio="4:5">4:5 <span class="dim">1080×1350</span></button>
+            <button type="button" class="ratio-btn" data-ratio="9:16">9:16 <span class="dim">1080×1920</span></button>
+            <button type="button" class="ratio-btn" data-ratio="16:9">16:9 <span class="dim">1280×720</span></button>
+          </div>
+
+          <div class="preview-right-tools">
+            <div class="zoom-group" title="প্রিভিউ জুম">
+              <button id="btn-pv-out" type="button" class="zoom-btn" title="জুম আউট">&minus;</button>
+              <button id="btn-pv-fit" type="button" class="zoom-btn mono" title="ফিট">Fit</button>
+              <button id="btn-pv-in" type="button" class="zoom-btn" title="জুম ইন">+</button>
+            </div>
+
+            <button id="btn-copy-img" type="button" class="btn btn-sm" title="ক্লিপবোর্ডে ছবি কপি করুন">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>কপি</span>
+            </button>
+
+            <button id="btn-export-png" type="button" class="btn btn-primary btn-sm">PNG (HD)</button>
+            <button id="btn-export-jpg" type="button" class="btn btn-soft-accent btn-sm">JPG</button>
+            <button id="btn-export-webp" type="button" class="btn btn-soft-success btn-sm">WebP</button>
+          </div>
+        </div>
+
+        <div id="canvas-stage" class="canvas-stage">
+          <div class="canvas-frame">
+            <canvas id="photocard-canvas" width="1080" height="1080" aria-label="ফটোকার্ড ক্যানভাস প্রিভিউ"></canvas>
+          </div>
+
+          <div id="stage-drop-overlay" class="stage-drop-overlay">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+            <span>ছবিটি এখানে ছেড়ে দিন</span>
+          </div>
+
+          <div id="stage-meta-badge" class="stage-meta-badge">1080 × 1080 px • HD</div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Structured Footer (About, Credits, Links & Privacy Disclaimer) -->
+    <footer class="app-footer" aria-label="পরিচিতি, ক্রেডিট ও ব্যবহারবিধি">
+      <div class="footer-inner">
+        <p class="footer-about">
+          <svg class="footer-brand-logo" viewBox="0 0 512 512" aria-hidden="true"><use href="#kothachitro-logo"></use></svg>
+          <span><strong>কথাচিত্র (KothaChitro)</strong> — নিউজ কার্ড, ব্রেকিং নিউজ, হাইলাইটস, বক্তব্য, কুইজ ও কবিতার HD ফটোকার্ড তৈরির ১০০% অফলাইন ক্লায়েন্ট-সাইড ওয়েব অ্যাপ।</span>
+        </p>
+
+        <div class="footer-credits-row">
+          <div class="footer-credits-left">
+            <span>
+              তৈরি করেছেন <a href="https://bio.link/thmahir" target="_blank" rel="noopener noreferrer" class="footer-author">T H Mahir</a>
+            </span>
+
+            <a href="https://github.com/mahircce" target="_blank" rel="noopener noreferrer" class="footer-pill" title="GitHub Profile">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a href="https://bio.link/thmahir" target="_blank" rel="noopener noreferrer" class="footer-pill" title="Bio Link">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+              <span>bio.link/thmahir</span>
+            </a>
+          </div>
+
+          <span class="gemini-badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10z"></path>
+            </svg>
+            <span>Co-built with Gemini AI</span>
+          </span>
+        </div>
+
+        <p class="footer-disclaimer">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; margin-top:2px;" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="16" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+          </svg>
+          <span>প্রাইভেসি ও ব্যবহারবিধি: সব ছবি, বাংলা ফন্ট ও ডিজাইন আপনার ডিভাইসেই (১০০% অফলাইনে) প্রসেস ও সেভ হয়—কোনো সার্ভারে আপলোড হয় না। তৈরি করা নিউজ বা ফটোকার্ডের তথ্যগত সত্যতা ও ছবির কপিরাইটের দায়ভার সম্পূর্ণ ব্যবহারকারীর।</span>
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Custom Save Design Modal (No native alert/prompt) -->
+  <div id="save-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="save-modal-title">
+    <div class="modal-box">
+      <div class="modal-header-row">
+        <svg width="24" height="24" viewBox="0 0 512 512" style="flex-shrink:0;" aria-hidden="true"><use href="#kothachitro-logo"></use></svg>
+        <h2 id="save-modal-title" class="modal-title">ডিজাইন সেভ করুন</h2>
+      </div>
+      <p class="modal-desc">ডিজাইনটির একটি নাম দিন — ছবি, টেক্সট, রঙ ও ব্র্যান্ডসহ অফলাইনে সেভ হয়ে থাকবে।</p>
+      <input id="inp-save-title" type="text" class="text-input" placeholder="যেমন: ব্রেকিং নিউজ — আজকের আপডেট" />
+      <div class="modal-actions">
+        <button id="btn-cancel-save" type="button" class="btn btn-sm">বাতিল</button>
+        <button id="btn-confirm-save" type="button" class="btn btn-primary btn-sm">সেভ করুন</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" aria-live="polite"></div>
+
+  <!-- =========================================================================
+       APPLICATION ENGINE (100% Pure Vanilla JS, Zero External Libraries)
+       ========================================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* -----------------------------------------------------------------------
+       * 1. CONSTANTS: ASPECT RATIOS, 10 THEMES, TEMPLATE LABELS, SAMPLES
+       * ----------------------------------------------------------------------- */
+      const RATIOS = {
+        '1:1': { w: 1080, h: 1080 },
+        '4:5': { w: 1080, h: 1350 },
+        '9:16': { w: 1080, h: 1920 },
+        '16:9': { w: 1280, h: 720 }
+      };
+
+      const TEMPLATE_LABELS = {
+        'classic-news': 'নিউজ কার্ড',
+        'breaking-news': 'ব্রেকিং নিউজ',
+        'highlights': 'হাইলাইটস',
+        'statement-quote': 'বক্তব্য / উক্তি',
+        'stat-update': 'খবর স্ট্যাট',
+        'fact': 'জানেন কি?',
+        'quiz': 'IQ কুইজ',
+        'poetry': 'কবিতা / হাইকু'
+      };
+
+      // 10 Curated Built-in Offline Themes
+      const THEMES = [
+        { id: 'news-navy', name: 'Deep News Navy', c1: '#0f172a', c2: '#1e3a5f', light: false, text: '#ffffff', hl: '#facc15', brand: '#2563eb' },
+        { id: 'breaking-crimson', name: 'Breaking Crimson', c1: '#7f1d1d', c2: '#120408', light: false, text: '#ffffff', hl: '#fde047', brand: '#dc2626' },
+        { id: 'emerald-ed', name: 'Emerald Editorial', c1: '#064e3b', c2: '#041c17', light: false, text: '#ffffff', hl: '#6ee7b7', brand: '#10b981' },
+        { id: 'midnight-violet', name: 'Midnight Violet', c1: '#2e1065', c2: '#0f172a', light: false, text: '#ffffff', hl: '#facc15', brand: '#6366f1' },
+        { id: 'warm-paper', name: 'Warm Paper Cream', c1: '#fdf6e7', c2: '#efe1c4', light: true, text: '#1e293b', hl: '#b45309', brand: '#7c2d12' },
+        { id: 'charcoal-gold', name: 'Charcoal Gold', c1: '#18181b', c2: '#09090b', light: false, text: '#fafafa', hl: '#fbbf24', brand: '#d97706' },
+        { id: 'ocean-slate', name: 'Ocean Slate', c1: '#0c4a6e', c2: '#082032', light: false, text: '#ffffff', hl: '#38bdf8', brand: '#0284c7' },
+        { id: 'sunset-amber', name: 'Sunset Amber', c1: '#9a3412', c2: '#230b04', light: false, text: '#ffffff', hl: '#fde047', brand: '#f97316' },
+        { id: 'pure-white', name: 'Pure White Clean', c1: '#ffffff', c2: '#f1f5f9', light: true, text: '#0f172a', hl: '#dc2626', brand: '#2563eb' },
+        { id: 'forest-dark', name: 'Forest Dark', c1: '#14532d', c2: '#052e16', light: false, text: '#ffffff', hl: '#bef264', brand: '#16a34a' }
+      ];
+
+      function toBnDigits(val) {
+        const d = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+        return String(val).replace(/\d/g, function (c) { return d[Number(c)]; });
+      }
+
+      function getTodayBanglaDate() {
+        const months = ['জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর'];
+        const now = new Date();
+        return toBnDigits(now.getDate()) + ' ' + months[now.getMonth()] + ' ' + toBnDigits(now.getFullYear());
+      }
+
+      const SAMPLES = {
+        breaking: {
+          template: 'breaking-news',
+          badge: 'ব্রেকিং নিউজ',
+          headline: 'ইন্টারনেট ছাড়াই ব্রাউজারে এখন তৈরি হবে *প্রফেশনাল নিউজ ফটোকার্ড*',
+          subtext: 'কোনো অ্যাপ বা লগইন ছাড়াই ১ ক্লিকেই HD ডিজাইন ডাউনলোড ও সেভ করার সুবিধা',
+          ticker: 'বিস্তারিত আসছে... সরাসরি আপডেট পেতে পেজটি ফলো রাখুন • ১০০% অফলাইন ফটোকার্ড স্টুডিও',
+          cta: 'বিস্তারিত কমেন্টে',
+          theme: 'breaking-crimson',
+          align: 'left',
+          fontSize: 64,
+          lineHeight: 1.32,
+          highlightStyle: 'text'
+        },
+        highlights: {
+          template: 'highlights',
+          badge: 'মূল হাইলাইটস',
+          headline: 'নতুন ডিজিটাল শিক্ষানীতির *প্রধান ৪টি সিদ্ধান্ত*',
+          points: 'সকল বিশ্ববিদ্যালয়ে *১০০% ডিজিটাল ল্যাব* চালু হচ্ছে\nশিক্ষার্থীদের জন্য বিনামূল্যে *রিসার্চ গ্রান্ট* বৃদ্ধি\nপ্রতিটি জেলায় আধুনিক আইটি ইনকিউবেশন সেন্টার স্থাপন\nসফটওয়্যার ও এআই শিক্ষাকে মূল সিলেবাসে যুক্তকরণ',
+          subtext: 'সংবাদ ডেস্ক • বিশেষ প্রতিবেদন',
+          cta: 'সব পয়েন্ট পড়ুন',
+          theme: 'news-navy',
+          align: 'left',
+          fontSize: 52,
+          lineHeight: 1.32,
+          highlightStyle: 'text'
+        },
+        statement: {
+          template: 'statement-quote',
+          badge: 'বিশেষ বক্তব্য',
+          headline: 'সৃজনশীলতা আর প্রযুক্তির সমন্বয়ই আগামীর *নতুন বাংলাদেশ* গড়ে তুলবে।',
+          subtext: 'ড. আনিসুর রহমান • প্রধান গবেষক, প্রযুক্তি ইনস্টিটিউট',
+          cta: 'আপনার মতামত জানান',
+          theme: 'charcoal-gold',
+          align: 'left',
+          fontSize: 56,
+          lineHeight: 1.38,
+          highlightStyle: 'text'
+        },
+        news: {
+          template: 'classic-news',
+          badge: 'জাতীয় সংবাদ',
+          headline: 'চট্টগ্রাম ও ঢাকায় *স্মার্ট ট্রাফিক সিস্টেম* পরীক্ষামূলকভাবে চালু হলো',
+          subtext: 'প্রথম ধাপে গুরুত্বপূর্ণ ২০টি মোড়ে স্বয়ংক্রিয় সিগন্যাল ও এআই ক্যামেরা বসানো হয়েছে।',
+          cta: 'বিস্তারিত কমেন্টে',
+          theme: 'news-navy',
+          align: 'left',
+          fontSize: 58,
+          lineHeight: 1.35,
+          highlightStyle: 'text'
+        },
+        stat: {
+          template: 'stat-update',
+          badge: '৯৫% বৃদ্ধি',
+          headline: 'গত এক বছরে দেশে *ফ্রিল্যান্সিং ও সফটওয়্যার রপ্তানি* নতুন রেকর্ড গড়েছে',
+          subtext: 'তথ্যপ্রযুক্তি খাতে তরুণদের অংশগ্রহণ বেড়েছে দ্বিগুণেরও বেশি',
+          cta: 'সূত্র: আইসিটি রিপোর্ট',
+          theme: 'emerald-ed',
+          align: 'center',
+          fontSize: 58,
+          lineHeight: 1.35,
+          highlightStyle: 'pill'
+        },
+        fact: {
+          template: 'fact',
+          badge: 'জানেন কি?',
+          headline: 'মানুষের মস্তিষ্ক প্রতিদিন প্রায় *৭০,০০০টি* আলাদা চিন্তা প্রক্রিয়াকরণ করতে পারে!',
+          subtext: 'এবং এর শক্তি উৎপাদন ক্ষমতা প্রায় ২০ ওয়াট — যা একটি ছোট বাল্ব জ্বালানোর জন্য যথেষ্ট।',
+          cta: 'আরও জানতে ফলো করুন',
+          theme: 'ocean-slate',
+          align: 'center',
+          fontSize: 62,
+          lineHeight: 1.36,
+          highlightStyle: 'pill'
+        },
+        quiz: {
+          template: 'quiz',
+          badge: 'আইকিউ কুইজ',
+          headline: 'নিচের ধারার *পরবর্তী সংখ্যা* কোনটি হবে?\n২, ৬, ১২, ২০, ৩০, ?',
+          subtext: 'বুদ্ধি খাটিয়ে ১০ সেকেন্ডে উত্তর দিন!',
+          options: ['৩৮', '৪০', '৪২', '৪৪'],
+          cta: 'উত্তর কমেন্টে লিখুন!',
+          theme: 'midnight-violet',
+          align: 'center',
+          fontSize: 50,
+          lineHeight: 1.34,
+          highlightStyle: 'text'
+        },
+        poetry: {
+          template: 'poetry',
+          badge: 'অণুকবিতা / হাইকু',
+          headline: 'শীতের সকালে\n*কুয়াশার চাদরে*\nরোদের চিঠি।',
+          subtext: '— টি এইচ মাহির',
+          cta: 'পছন্দ হলে শেয়ার করুন',
+          theme: 'warm-paper',
+          align: 'center',
+          fontSize: 68,
+          lineHeight: 1.48,
+          highlightStyle: 'text'
+        }
+      };
+
+      /* -----------------------------------------------------------------------
+       * 2. OFFLINE PERSISTENT STORAGE (IndexedDB + Automatic localStorage Fallback)
+       * ----------------------------------------------------------------------- */
+      const DB_NAME = 'BanglaPhotoCardStudioDB';
+      const DB_VERSION = 1;
+      const LS_FALLBACK_KEY = 'bangla_photocard_studio_fallback_v1';
+
+      const storage = {
+        db: null,
+        useFallback: false,
+
+        init: function () {
+          return new Promise(function (resolve) {
+            if (typeof indexedDB === 'undefined') {
+              storage.useFallback = true;
+              resolve();
+              return;
+            }
+            try {
+              const req = indexedDB.open(DB_NAME, DB_VERSION);
+              req.onupgradeneeded = function (e) {
+                const db = e.target.result;
+                if (!db.objectStoreNames.contains('brandProfiles')) {
+                  db.createObjectStore('brandProfiles', { keyPath: 'id' });
+                }
+                if (!db.objectStoreNames.contains('designs')) {
+                  db.createObjectStore('designs', { keyPath: 'id' });
+                }
+                if (!db.objectStoreNames.contains('meta')) {
+                  db.createObjectStore('meta', { keyPath: 'key' });
+                }
+              };
+              req.onsuccess = function (e) {
+                storage.db = e.target.result;
+                resolve();
+              };
+              req.onerror = function () {
+                storage.useFallback = true;
+                resolve();
+              };
+            } catch (_) {
+              storage.useFallback = true;
+              resolve();
+            }
+          });
+        },
+
+        _readLS: function () {
+          try {
+            const raw = localStorage.getItem(LS_FALLBACK_KEY);
+            return raw ? JSON.parse(raw) : { brandProfiles: [], designs: [], meta: {} };
+          } catch (_) {
+            return { brandProfiles: [], designs: [], meta: {} };
+          }
+        },
+
+        _writeLS: function (data) {
+          try {
+            localStorage.setItem(LS_FALLBACK_KEY, JSON.stringify(data));
+          } catch (err) {
+            console.warn('localStorage write warning:', err);
+          }
+        },
+
+        getAll: function (storeName) {
+          if (storage.useFallback || !storage.db) {
+            const d = storage._readLS();
+            return Promise.resolve(d[storeName] || []);
+          }
+          return new Promise(function (resolve) {
+            try {
+              const tx = storage.db.transaction(storeName, 'readonly');
+              const req = tx.objectStore(storeName).getAll();
+              req.onsuccess = function () { resolve(req.result || []); };
+              req.onerror = function () { resolve([]); };
+            } catch (_) { resolve([]); }
+          });
+        },
+
+        put: function (storeName, obj) {
+          if (storage.useFallback || !storage.db) {
+            const d = storage._readLS();
+            if (storeName === 'meta') {
+              d.meta[obj.key] = obj.value;
+            } else {
+              const list = d[storeName] || [];
+              const idx = list.findIndex(function (x) { return x.id === obj.id; });
+              if (idx >= 0) list[idx] = obj; else list.push(obj);
+              d[storeName] = list;
+            }
+            storage._writeLS(d);
+            return Promise.resolve();
+          }
+          return new Promise(function (resolve, reject) {
+            try {
+              const tx = storage.db.transaction(storeName, 'readwrite');
+              tx.objectStore(storeName).put(obj);
+              tx.oncomplete = function () { resolve(); };
+              tx.onerror = function (e) { reject(e); };
+            } catch (err) { reject(err); }
+          });
+        },
+
+        delete: function (storeName, key) {
+          if (storage.useFallback || !storage.db) {
+            const d = storage._readLS();
+            d[storeName] = (d[storeName] || []).filter(function (x) { return x.id !== key; });
+            storage._writeLS(d);
+            return Promise.resolve();
+          }
+          return new Promise(function (resolve) {
+            try {
+              const tx = storage.db.transaction(storeName, 'readwrite');
+              tx.objectStore(storeName).delete(key);
+              tx.oncomplete = function () { resolve(); };
+              tx.onerror = function () { resolve(); };
+            } catch (_) { resolve(); }
+          });
+        },
+
+        getMeta: function (key) {
+          if (storage.useFallback || !storage.db) {
+            const d = storage._readLS();
+            return Promise.resolve(d.meta ? d.meta[key] : null);
+          }
+          return new Promise(function (resolve) {
+            try {
+              const tx = storage.db.transaction('meta', 'readonly');
+              const req = tx.objectStore('meta').get(key);
+              req.onsuccess = function () { resolve(req.result ? req.result.value : null); };
+              req.onerror = function () { resolve(null); };
+            } catch (_) { resolve(null); }
+          });
+        }
+      };
+
+      /* -----------------------------------------------------------------------
+       * 3. APPLICATION STATE
+       * ----------------------------------------------------------------------- */
+      const state = {
+        ratio: '1:1',
+        previewZoom: 1, // 1 = Fit
+        template: 'breaking-news',
+        badge: SAMPLES.breaking.badge,
+        headline: SAMPLES.breaking.headline,
+        points: SAMPLES.highlights.points,
+        subtext: SAMPLES.breaking.subtext,
+        ticker: SAMPLES.breaking.ticker,
+        options: ['৩৮', '৪০', '৪২', '৪৪'],
+        cta: SAMPLES.breaking.cta,
+        dateText: getTodayBanglaDate(),
+
+        // Photo & Background
+        bgImage: null,
+        bgPhotoDataUrl: '',
+        bgImageName: '',
+        portraitShape: 'circle',
+        zoom: 100,
+        posX: 0,
+        posY: 0,
+        overlay: 60,
+        blur: 0,
+        bgColor1: '#7f1d1d',
+        bgColor2: '#120408',
+        activeThemeId: 'breaking-crimson',
+
+        // Typography & Colors
+        fontFamily: "'Noto Sans Bengali', 'Nirmala UI', 'Hind Siliguri', system-ui, sans-serif",
+        fontSize: 64,
+        lineHeight: 1.32,
+        align: 'left',
+        highlightStyle: 'text',
+        textColor: '#ffffff',
+        highlightColor: '#fde047',
+        brandColor: '#dc2626',
+
+        // Brand Kit
+        activeBrandId: null,
+        brandName: 'দৈনিক সংবাদ',
+        brandHandle: 'fb.com/yourpage',
+        logoImage: null,
+        logoDataUrl: '',
+        logoPosition: 'bottom-left',
+        logoSize: 64,
+        showDate: true
+      };
+
+      let brandProfiles = [];
+      let savedDesigns = [];
+      let renderQueued = false;
+
+      /* -----------------------------------------------------------------------
+       * 4. HELPERS (Toast, Colors, Canvas Rounded Rect, Image Utils)
+       * ----------------------------------------------------------------------- */
+      function showToast(msg, type) {
+        const container = document.getElementById('toast-container');
+        if (!container) return;
+        const el = document.createElement('div');
+        el.className = 'toast toast-' + (type || 'info');
+        el.textContent = msg;
+        container.appendChild(el);
+        requestAnimationFrame(function () { el.classList.add('show'); });
+        setTimeout(function () {
+          el.classList.remove('show');
+          setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 260);
+        }, 2800);
+      }
+
+      function hexToRgb(hex) {
+        const clean = String(hex || '#000000').replace('#', '');
+        const full = clean.length === 3
+          ? clean[0]+clean[0]+clean[1]+clean[1]+clean[2]+clean[2]
+          : clean.padEnd(6, '0').slice(0, 6);
+        const num = parseInt(full, 16);
+        return { r: (num >> 16) & 255, g: (num >> 8) & 255, b: num & 255 };
+      }
+
+      function isColorLight(hex) {
+        const rgb = hexToRgb(hex);
+        return (0.299 * rgb.r + 0.587 * rgb.g + 0.114 * rgb.b) / 255 > 0.62;
+      }
+
+      function rgba(hex, alpha) {
+        const rgb = hexToRgb(hex);
+        return 'rgba(' + rgb.r + ',' + rgb.g + ',' + rgb.b + ',' + alpha + ')';
+      }
+
+      function drawRoundRect(ctx, x, y, w, h, r) {
+        const rad = Math.max(0, Math.min(r, w / 2, h / 2));
+        ctx.beginPath();
+        ctx.moveTo(x + rad, y);
+        ctx.arcTo(x + w, y, x + w, y + h, rad);
+        ctx.arcTo(x + w, y + h, x, y + h, rad);
+        ctx.arcTo(x, y + h, x, y, rad);
+        ctx.arcTo(x, y, x + w, y, rad);
+        ctx.closePath();
+      }
+
+      function loadImageFromDataUrl(dataUrl) {
+        return new Promise(function (resolve) {
+          if (!dataUrl) { resolve(null); return; }
+          const img = new Image();
+          img.onload = function () { resolve(img); };
+          img.onerror = function () { resolve(null); };
+          img.src = dataUrl;
+        });
+      }
+
+      function resizeImageToDataUrl(img, maxDim, mime, quality) {
+        const c = document.createElement('canvas');
+        const ar = img.naturalWidth / (img.naturalHeight || 1);
+        let w = img.naturalWidth, h = img.naturalHeight;
+        if (w > maxDim || h > maxDim) {
+          if (ar > 1) { w = maxDim; h = Math.round(maxDim / ar); }
+          else { h = maxDim; w = Math.round(maxDim * ar); }
+        }
+        c.width = Math.max(1, w);
+        c.height = Math.max(1, h);
+        c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+        return c.toDataURL(mime || 'image/jpeg', quality || 0.86);
+      }
+
+      function formatSavedTime(ts) {
+        try {
+          const d = new Date(ts);
+          return toBnDigits(d.getDate()) + '/' + toBnDigits(d.getMonth() + 1) + ' • ' +
+            toBnDigits(String(d.getHours()).padStart(2, '0')) + ':' + toBnDigits(String(d.getMinutes()).padStart(2, '0'));
+        } catch (_) { return ''; }
+      }
+
+      /* -----------------------------------------------------------------------
+       * 5. INLINE *HIGHLIGHT* ENGINE & BANGLA WORD-BY-WORD WRAPPER
+       *    (Never splits individual characters, preserving all যুক্তাক্ষর)
+       * ----------------------------------------------------------------------- */
+      function parseInlineSegments(paragraph) {
+        const segs = [];
+        const regex = /\*([^*]+)\*/g;
+        let last = 0, m;
+        while ((m = regex.exec(paragraph)) !== null) {
+          if (m.index > last) segs.push({ text: paragraph.slice(last, m.index), hl: false });
+          segs.push({ text: m[1], hl: true });
+          last = regex.lastIndex;
+        }
+        if (last < paragraph.length) segs.push({ text: paragraph.slice(last), hl: false });
+        return segs;
+      }
+
+      function tokenizeWords(paragraph) {
+        const segs = parseInlineSegments(paragraph);
+        const tokens = [];
+        segs.forEach(function (seg) {
+          const parts = seg.text.split(/(\s+)/);
+          parts.forEach(function (part) {
+            if (!part) return;
+            tokens.push({ text: part, isSpace: /^\s+$/.test(part), hl: seg.hl });
+          });
+        });
+        return tokens;
+      }
+
+      function groupLineRuns(tokens) {
+        const runs = [];
+        for (let i = 0; i < tokens.length; i++) {
+          const tok = tokens[i];
+          const last = runs.length ? runs[runs.length - 1] : null;
+          if (last && last.hl === tok.hl) last.text += tok.text;
+          else runs.push({ text: tok.text, hl: tok.hl });
+        }
+        return runs;
+      }
+
+      function exactLineWidth(ctx, tokens, pillPadX) {
+        const runs = groupLineRuns(tokens);
+        let w = 0;
+        for (let i = 0; i < runs.length; i++) {
+          w += ctx.measureText(runs[i].text).width + (runs[i].hl && pillPadX > 0 ? pillPadX * 2 : 0);
+        }
+        return w;
+      }
+
+      function wrapRichText(ctx, text, maxWidth, fontSpec, pillPadX) {
+        ctx.font = fontSpec;
+        const paragraphs = String(text || '').split(/\r?\n/);
+        const lines = [];
+
+        paragraphs.forEach(function (para) {
+          if (!para.trim()) { lines.push({ tokens: [], width: 0 }); return; }
+          const tokens = tokenizeWords(para);
+          let cur = [];
+          let curW = 0;
+
+          function adv(tok, prev) {
+            let w = ctx.measureText(tok.text).width;
+            if (pillPadX > 0 && tok.hl && !tok.isSpace && (!prev || !prev.hl)) w += pillPadX * 2;
+            return w;
+          }
+
+          for (let i = 0; i < tokens.length; i++) {
+            const tok = tokens[i];
+            if (cur.length === 0 && tok.isSpace) continue;
+            const prev = cur.length ? cur[cur.length - 1] : null;
+            const w = adv(tok, prev);
+            if (cur.length > 0 && !tok.isSpace && curW + w > maxWidth) {
+              while (cur.length && cur[cur.length - 1].isSpace) cur.pop();
+              lines.push({ tokens: cur, width: exactLineWidth(ctx, cur, pillPadX) });
+              cur = [tok];
+              curW = adv(tok, null);
+            } else {
+              cur.push(tok);
+              curW += w;
+            }
+          }
+          while (cur.length && cur[cur.length - 1].isSpace) cur.pop();
+          if (cur.length) lines.push({ tokens: cur, width: exactLineWidth(ctx, cur, pillPadX) });
+        });
+        return lines;
+      }
+
+      function fitRichBlock(ctx, text, maxW, maxH, baseSize, lhRatio, weight, family, hlStyle) {
+        let size = baseSize;
+        const minSize = Math.max(20, Math.round(baseSize * 0.48));
+        let lines = [], lhPx = size * lhRatio, spec = '';
+        while (size >= minSize) {
+          spec = weight + ' ' + size + 'px ' + family;
+          const pad = hlStyle === 'pill' ? Math.round(size * 0.22) : 0;
+          lines = wrapRichText(ctx, text, maxW, spec, pad);
+          lhPx = size * lhRatio;
+          if (lines.length * lhPx <= maxH) {
+            return { size: size, fontSpec: spec, lines: lines, lhPx: lhPx, totalH: lines.length * lhPx };
+          }
+          size -= 2;
+        }
+        spec = weight + ' ' + minSize + 'px ' + family;
+        const pad = hlStyle === 'pill' ? Math.round(minSize * 0.22) : 0;
+        lines = wrapRichText(ctx, text, maxW, spec, pad);
+        lhPx = minSize * lhRatio;
+        return { size: minSize, fontSpec: spec, lines: lines, lhPx: lhPx, totalH: lines.length * lhPx };
+      }
+
+      function drawRichLines(ctx, lines, x, startY, maxW, fontSize, lhPx, align, opts) {
+        const hlStyle = opts.highlightStyle;
+        const pillPadX = hlStyle === 'pill' ? Math.round(fontSize * 0.22) : 0;
+        const pillPadY = hlStyle === 'pill' ? Math.round(fontSize * 0.13) : 0;
+        const pillFg = isColorLight(opts.highlightColor) ? '#0f172a' : '#ffffff';
+
+        ctx.textBaseline = 'middle';
+        ctx.textAlign = 'left';
+
+        for (let i = 0; i < lines.length; i++) {
+          const ln = lines[i];
+          const cy = startY + i * lhPx + lhPx / 2;
+          if (!ln.tokens.length) continue;
+
+          let dx = x;
+          if (align === 'center') dx = x + (maxW - ln.width) / 2;
+          else if (align === 'right') dx = x + (maxW - ln.width);
+
+          const runs = groupLineRuns(ln.tokens);
+          for (let r = 0; r < runs.length; r++) {
+            const run = runs[r];
+            const tw = ctx.measureText(run.text).width;
+
+            if (run.hl && hlStyle === 'pill') {
+              const bw = tw + pillPadX * 2;
+              const bh = fontSize + pillPadY * 2;
+              ctx.save();
+              ctx.shadowColor = 'rgba(0,0,0,0.2)';
+              ctx.shadowBlur = 10;
+              ctx.shadowOffsetY = 3;
+              ctx.fillStyle = opts.highlightColor;
+              drawRoundRect(ctx, dx, cy - bh / 2, bw, bh, Math.round(fontSize * 0.2));
+              ctx.fill();
+              ctx.restore();
+
+              ctx.save();
+              ctx.fillStyle = pillFg;
+              ctx.fillText(run.text, dx + pillPadX, cy + fontSize * 0.04);
+              ctx.restore();
+              dx += bw;
+            } else {
+              ctx.save();
+              if (opts.shadow) {
+                ctx.shadowColor = opts.shadowColor || 'rgba(0,0,0,0.48)';
+                ctx.shadowBlur = opts.shadowBlur || 14;
+                ctx.shadowOffsetY = 3;
+              }
+              ctx.fillStyle = run.hl ? opts.highlightColor : opts.textColor;
+              ctx.fillText(run.text, dx, cy + fontSize * 0.04);
+              ctx.restore();
+              dx += tw;
+            }
+          }
+        }
+      }
+
+      /* -----------------------------------------------------------------------
+       * 6. SHARED CANVAS PRIMITIVES (Photo Cover, Gradient, Logo, Footer, Ribbon)
+       * ----------------------------------------------------------------------- */
+      function drawCoverPhoto(ctx, img, x, y, w, h) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(x, y, w, h);
+        ctx.clip();
+
+        const imgR = img.naturalWidth / (img.naturalHeight || 1);
+        const boxR = w / (h || 1);
+        let dw, dh;
+        if (imgR > boxR) { dh = h; dw = h * imgR; }
+        else { dw = w; dh = w / imgR; }
+
+        const z = state.zoom / 100;
+        const blurScale = state.blur > 0 ? 1 + state.blur * 0.015 : 1;
+        dw *= z * blurScale;
+        dh *= z * blurScale;
+
+        const ox = x + (w - dw) / 2 + (state.posX / 100) * w * 0.6;
+        const oy = y + (h - dh) / 2 + (state.posY / 100) * h * 0.6;
+
+        try { if (state.blur > 0) ctx.filter = 'blur(' + state.blur + 'px)'; } catch (_) {}
+        ctx.drawImage(img, ox, oy, dw, dh);
+        ctx.restore();
+      }
+
+      function drawGradientBackdrop(ctx, W, H) {
+        const g = ctx.createLinearGradient(0, 0, W, H);
+        g.addColorStop(0, state.bgColor1);
+        g.addColorStop(1, state.bgColor2);
+        ctx.fillStyle = g;
+        ctx.fillRect(0, 0, W, H);
+
+        // Subtle ambient glow
+        const rg = ctx.createRadialGradient(W * 0.85, H * 0.12, 10, W * 0.85, H * 0.12, Math.max(W, H) * 0.55);
+        rg.addColorStop(0, rgba(state.brandColor, isColorLight(state.bgColor1) ? 0.09 : 0.22));
+        rg.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = rg;
+        ctx.fillRect(0, 0, W, H);
+      }
+
+      function drawLogoGraphic(ctx, x, y, size) {
+        ctx.save();
+        if (state.logoImage) {
+          ctx.beginPath();
+          ctx.arc(x + size / 2, y + size / 2, size / 2, 0, Math.PI * 2);
+          ctx.closePath();
+          ctx.clip();
+          ctx.drawImage(state.logoImage, x, y, size, size);
+          ctx.restore();
+
+          ctx.save();
+          ctx.strokeStyle = 'rgba(255,255,255,0.5)';
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          ctx.arc(x + size / 2, y + size / 2, size / 2, 0, Math.PI * 2);
+          ctx.stroke();
+        } else {
+          ctx.fillStyle = state.brandColor;
+          ctx.beginPath();
+          ctx.arc(x + size / 2, y + size / 2, size / 2, 0, Math.PI * 2);
+          ctx.fill();
+          const ch = (state.brandName.trim() || 'ব').charAt(0);
+          ctx.fillStyle = isColorLight(state.brandColor) ? '#0f172a' : '#ffffff';
+          ctx.font = '800 ' + Math.round(size * 0.52) + 'px ' + state.fontFamily;
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(ch, x + size / 2, y + size / 2 + 2);
+        }
+        ctx.restore();
+      }
+
+      function drawBadgeRibbon(ctx, text, x, y, scale, align, maxW, bgCol, opts) {
+        if (!text || !text.trim()) return 0;
+        const fs = Math.round((opts && opts.big ? 30 : 23) * scale);
+        ctx.save();
+        ctx.font = '800 ' + fs + 'px ' + state.fontFamily;
+        const tw = ctx.measureText(text.trim()).width;
+        const padX = Math.round((opts && opts.big ? 28 : 20) * scale);
+        const dotGap = (opts && opts.liveDot) ? Math.round(22 * scale) : 0;
+        const bw = Math.min(maxW, tw + padX * 2 + dotGap);
+        const bh = Math.round((opts && opts.big ? 58 : 44) * scale);
+
+        let bx = x;
+        if (align === 'center') bx = x + (maxW - bw) / 2;
+        else if (align === 'right') bx = x + maxW - bw;
+
+        const fill = bgCol || state.brandColor;
+        const fg = isColorLight(fill) ? '#0f172a' : '#ffffff';
+
+        ctx.shadowColor = 'rgba(0,0,0,0.25)';
+        ctx.shadowBlur = 12;
+        ctx.shadowOffsetY = 4;
+        ctx.fillStyle = fill;
+        drawRoundRect(ctx, bx, y, bw, bh, (opts && opts.pill) ? bh / 2 : Math.round(8 * scale));
+        ctx.fill();
+        ctx.shadowColor = 'transparent';
+
+        if (opts && opts.liveDot) {
+          ctx.fillStyle = '#fef08a';
+          ctx.beginPath();
+          ctx.arc(bx + padX * 0.85, y + bh / 2, Math.round(6 * scale), 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        ctx.fillStyle = fg;
+        ctx.textAlign = 'left';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(text.trim(), bx + padX + dotGap, y + bh / 2 + 1, bw - padX * 2 - dotGap);
+        ctx.restore();
+        return bh;
+      }
+
+      function drawTopCornerLogo(ctx, W, scale, topOffset) {
+        if (state.logoPosition !== 'top-left' && state.logoPosition !== 'top-right') return;
+        const sz = Math.round(state.logoSize * scale);
+        const pad = Math.round(32 * scale);
+        const lx = state.logoPosition === 'top-left' ? pad : W - pad - sz;
+        const ly = (topOffset || Math.round(28 * scale));
+
+        ctx.save();
+        ctx.shadowColor = 'rgba(0,0,0,0.35)';
+        ctx.shadowBlur = 14;
+        ctx.shadowOffsetY = 4;
+        ctx.fillStyle = 'rgba(15, 23, 42, 0.55)';
+        ctx.beginPath();
+        ctx.arc(lx + sz / 2, ly + sz / 2, sz / 2 + 5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+
+        drawLogoGraphic(ctx, lx, ly, sz);
+      }
+
+      function drawBrandFooter(ctx, W, H, scale, lightCard) {
+        const barH = Math.round(104 * scale);
+        const y = H - barH;
+        const padX = Math.round(46 * scale);
+        const logoInBottomLeft = state.logoPosition === 'bottom-left';
+        const logoInBottomRight = state.logoPosition === 'bottom-right';
+        const logoSz = Math.min(Math.round(state.logoSize * scale), barH - Math.round(22 * scale));
+
+        ctx.save();
+        ctx.fillStyle = lightCard ? 'rgba(255,255,255,0.88)' : 'rgba(6, 10, 22, 0.82)';
+        ctx.fillRect(0, y, W, barH);
+        ctx.fillStyle = state.brandColor;
+        ctx.fillRect(0, y, W, Math.max(3, Math.round(3.5 * scale)));
+
+        const fgMain = lightCard ? '#0f172a' : '#ffffff';
+        const fgSub = lightCard ? '#475569' : '#cbd5e1';
+
+        const metaParts = [];
+        if (state.brandHandle.trim()) metaParts.push(state.brandHandle.trim());
+        if (state.showDate && state.dateText.trim()) metaParts.push(state.dateText.trim());
+        const metaStr = metaParts.join('  •  ');
+
+        const nameFs = Math.round(25 * scale);
+        const metaFs = Math.round(17 * scale);
+
+        if (logoInBottomRight) {
+          // Logo on right, text right-aligned beside it, CTA on left
+          const lx = W - padX - logoSz;
+          drawLogoGraphic(ctx, lx, y + (barH - logoSz) / 2, logoSz);
+
+          const tx = lx - Math.round(15 * scale);
+          ctx.textAlign = 'right';
+          ctx.textBaseline = 'middle';
+          ctx.font = '800 ' + nameFs + 'px ' + state.fontFamily;
+          ctx.fillStyle = fgMain;
+          ctx.fillText(state.brandName.trim() || 'কথাচিত্র', tx, metaStr ? y + barH * 0.37 : y + barH / 2, W * 0.48);
+          if (metaStr) {
+            ctx.font = '600 ' + metaFs + 'px ' + state.fontFamily;
+            ctx.fillStyle = fgSub;
+            ctx.fillText(metaStr, tx, y + barH * 0.69, W * 0.48);
+          }
+          if (state.cta.trim()) {
+            drawCtaPill(ctx, state.cta.trim(), padX, y, barH, scale, lightCard, false, W);
+          }
+        } else {
+          // Default bottom-left (or logo floating on top corners)
+          let tx = padX;
+          if (logoInBottomLeft) {
+            drawLogoGraphic(ctx, padX, y + (barH - logoSz) / 2, logoSz);
+            tx = padX + logoSz + Math.round(15 * scale);
+          }
+
+          ctx.textAlign = 'left';
+          ctx.textBaseline = 'middle';
+          ctx.font = '800 ' + nameFs + 'px ' + state.fontFamily;
+          ctx.fillStyle = fgMain;
+          ctx.fillText(state.brandName.trim() || 'কথাচিত্র', tx, metaStr ? y + barH * 0.37 : y + barH / 2, W * 0.5);
+          if (metaStr) {
+            ctx.font = '600 ' + metaFs + 'px ' + state.fontFamily;
+            ctx.fillStyle = fgSub;
+            ctx.fillText(metaStr, tx, y + barH * 0.69, W * 0.5);
+          }
+          if (state.cta.trim()) {
+            drawCtaPill(ctx, state.cta.trim(), W - padX, y, barH, scale, lightCard, true, W);
+          }
+        }
+
+        ctx.restore();
+        return barH;
+      }
+
+      function drawCtaPill(ctx, text, anchorX, barY, barH, scale, lightCard, alignRight, W) {
+        const fs = Math.round(18 * scale);
+        ctx.font = '700 ' + fs + 'px ' + state.fontFamily;
+        const tw = ctx.measureText(text).width;
+        const px = Math.round(16 * scale);
+        const pw = Math.min(W * 0.33, tw + px * 2);
+        const ph = Math.round(42 * scale);
+        const x = alignRight ? anchorX - pw : anchorX;
+        const y = barY + (barH - ph) / 2;
+
+        ctx.fillStyle = lightCard ? rgba(state.brandColor, 0.12) : rgba(state.brandColor, 0.28);
+        ctx.strokeStyle = rgba(state.brandColor, lightCard ? 0.45 : 0.78);
+        ctx.lineWidth = 2;
+        drawRoundRect(ctx, x, y, pw, ph, ph / 2);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = lightCard ? state.brandColor : '#ffffff';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(text, x + pw / 2, y + ph / 2 + 1, pw - px);
+      }
+
+      /* -----------------------------------------------------------------------
+       * 7. MASTER CANVAS RENDERER — ALL 8 PROFESSIONAL TEMPLATES
+       * ----------------------------------------------------------------------- */
+      function renderCard() {
+        const canvas = document.getElementById('photocard-canvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        const dim = RATIOS[state.ratio] || RATIOS['1:1'];
+        const W = dim.w, H = dim.h;
+
+        if (canvas.width !== W || canvas.height !== H) {
+          canvas.width = W;
+          canvas.height = H;
+        }
+
+        const isWide = (W / H) > 1.4;
+        const isTall = (H / W) > 1.4;
+        const scale = isWide ? 0.72 : (isTall ? 1.02 : 1.0);
+        const lightCard = (!state.bgImage || state.template === 'statement-quote' || state.template === 'classic-news' || state.template === 'highlights') && isColorLight(state.bgColor1);
+
+        ctx.clearRect(0, 0, W, H);
+        drawGradientBackdrop(ctx, W, H);
+
+        const footerH = Math.round(104 * scale);
+        const padX = Math.round((isWide ? 56 : 62) * scale);
+        const contentW = W - padX * 2;
+        const baseFS = Math.round(state.fontSize * (isWide ? 0.76 : (isTall ? 1.06 : 1.0)));
+        const subFS = Math.round(25 * scale);
+        const subCol = lightCard ? '#334155' : 'rgba(241, 245, 249, 0.88)';
+        let topLogoY = Math.round(26 * scale);
+
+        /* ===================================================================
+         * TEMPLATE 1: "নিউজ কার্ড" (classic-news)
+         * =================================================================== */
+        if (state.template === 'classic-news') {
+          const photoH = state.bgImage ? Math.round((H - footerH) * (isWide ? 0.48 : 0.46)) : 0;
+
+          if (state.bgImage) {
+            drawCoverPhoto(ctx, state.bgImage, 0, 0, W, photoH);
+            // Smooth editorial gradient fade into card bottom
+            const fade = ctx.createLinearGradient(0, photoH * 0.42, 0, photoH);
+            fade.addColorStop(0, 'rgba(0,0,0,0)');
+            fade.addColorStop(1, state.bgColor1);
+            ctx.fillStyle = fade;
+            ctx.fillRect(0, 0, W, photoH + 2);
+
+            // Optional dark overlay over photo
+            if (state.overlay > 0) {
+              ctx.fillStyle = 'rgba(0,0,0,' + (state.overlay / 180).toFixed(2) + ')';
+              ctx.fillRect(0, 0, W, photoH);
+            }
+          }
+
+          // Top Date badge if photo present and date enabled
+          if (state.showDate && state.dateText.trim()) {
+            const dFs = Math.round(18 * scale);
+            ctx.save();
+            ctx.font = '700 ' + dFs + 'px ' + state.fontFamily;
+            const dtw = ctx.measureText(state.dateText.trim()).width;
+            const dpx = Math.round(14 * scale);
+            const dw = dtw + dpx * 2;
+            const dh = Math.round(34 * scale);
+            const dx = state.logoPosition === 'top-right' ? padX : (W - padX - dw);
+            const dy = Math.round(26 * scale);
+            ctx.fillStyle = lightCard && !state.bgImage ? rgba('#0f172a', 0.08) : 'rgba(15,23,42,0.68)';
+            drawRoundRect(ctx, dx, dy, dw, dh, dh / 2);
+            ctx.fill();
+            ctx.fillStyle = lightCard && !state.bgImage ? '#0f172a' : '#f8fafc';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(state.dateText.trim(), dx + dw / 2, dy + dh / 2 + 1);
+            ctx.restore();
+          }
+
+          const bodyTop = state.bgImage ? Math.max(photoH - Math.round(30 * scale), Math.round(70 * scale)) : Math.round(68 * scale);
+          const bodyBottom = H - footerH - Math.round(30 * scale);
+          const availH = bodyBottom - bodyTop;
+
+          const badgeH = state.badge.trim() ? Math.round(44 * scale) : 0;
+          const subMaxH = state.subtext.trim() ? Math.round(availH * 0.25) : 0;
+          const headMaxH = Math.max(96, availH - badgeH - subMaxH - Math.round(44 * scale));
+
+          const headFit = fitRichBlock(ctx, state.headline, contentW, headMaxH, baseFS, state.lineHeight, '800', state.fontFamily, state.highlightStyle);
+          const subFit = state.subtext.trim()
+            ? fitRichBlock(ctx, state.subtext, contentW, Math.max(42, subMaxH), subFS, 1.4, '500', state.fontFamily, 'text')
+            : null;
+
+          const blockH = (badgeH ? badgeH + Math.round(20 * scale) : 0) + headFit.totalH + (subFit ? Math.round(18 * scale) + subFit.totalH : 0);
+          let curY = state.bgImage ? bodyTop + Math.max(0, (availH - blockH) * 0.35) : bodyTop + Math.max(0, (availH - blockH) / 2);
+
+          if (state.badge.trim()) {
+            const bh = drawBadgeRibbon(ctx, state.badge, padX, curY, scale, state.align, contentW, state.brandColor, { pill: false });
+            curY += bh + Math.round(20 * scale);
+          }
+
+          // Vertical news editorial accent stripe on left alignment
+          if (state.align === 'left') {
+            ctx.save();
+            ctx.fillStyle = state.brandColor;
+            drawRoundRect(ctx, padX - Math.round(18 * scale), curY + 5, Math.round(6 * scale), Math.max(40, headFit.totalH - 10), 3);
+            ctx.fill();
+            ctx.restore();
+          }
+
+          ctx.font = headFit.fontSpec;
+          drawRichLines(ctx, headFit.lines, padX, curY, contentW, headFit.size, headFit.lhPx, state.align, {
+            textColor: state.textColor,
+            highlightColor: state.highlightColor,
+            highlightStyle: state.highlightStyle,
+            shadow: !lightCard
+          });
+
+          if (subFit) {
+            ctx.font = subFit.fontSpec;
+            drawRichLines(ctx, subFit.lines, padX, curY + headFit.totalH + Math.round(18 * scale), contentW, subFit.size, subFit.lhPx, state.align, {
+              textColor: subCol,
+              highlightColor: state.highlightColor,
+              highlightStyle: 'text',
+              shadow: !lightCard,
+              shadowBlur: 6
+            });
+          }
+
+        /* ===================================================================
+         * TEMPLATE 2: "ব্রেকিং নিউজ" (breaking-news)
+         * =================================================================== */
+        } else if (state.template === 'breaking-news') {
+          if (state.bgImage) {
+            drawCoverPhoto(ctx, state.bgImage, 0, 0, W, H - footerH);
+          }
+          // Dramatic dark crimson/black vignette overlay
+          const ov = state.overlay / 100;
+          const vig = ctx.createLinearGradient(0, 0, 0, H - footerH);
+          vig.addColorStop(0, 'rgba(20, 4, 8, ' + Math.max(0.35, ov * 0.72).toFixed(2) + ')');
+          vig.addColorStop(0.5, 'rgba(12, 4, 10, ' + Math.min(0.92, ov * 0.92).toFixed(2) + ')');
+          vig.addColorStop(1, 'rgba(10, 4, 8, ' + Math.min(0.96, ov + 0.25).toFixed(2) + ')');
+          ctx.fillStyle = vig;
+          ctx.fillRect(0, 0, W, H - footerH);
+
+          // Urgent Red/Crimson Top Ribbon
+          const ribbonH = Math.round(80 * scale);
+          const ribGrad = ctx.createLinearGradient(0, 0, W, 0);
+          ribGrad.addColorStop(0, '#b91c1c');
+          ribGrad.addColorStop(0.55, '#dc2626');
+          ribGrad.addColorStop(1, '#991b1b');
+          ctx.fillStyle = ribGrad;
+          ctx.fillRect(0, 0, W, ribbonH);
+
+          // LIVE dot + "ব্রেকিং নিউজ" text inside top ribbon
+          ctx.save();
+          const dotX = padX + Math.round(10 * scale);
+          const dotY = ribbonH / 2;
+          ctx.fillStyle = 'rgba(254, 240, 138, 0.35)';
+          ctx.beginPath();
+          ctx.arc(dotX, dotY, Math.round(14 * scale), 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = '#fef08a';
+          ctx.beginPath();
+          ctx.arc(dotX, dotY, Math.round(7.5 * scale), 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.fillStyle = '#ffffff';
+          ctx.font = '900 ' + Math.round(31 * scale) + 'px ' + state.fontFamily;
+          ctx.textAlign = 'left';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(state.badge.trim() || 'ব্রেকিং নিউজ', dotX + Math.round(24 * scale), dotY + 2, W * 0.56);
+
+          if (state.showDate && state.dateText.trim()) {
+            ctx.font = '700 ' + Math.round(20 * scale) + 'px ' + state.fontFamily;
+            ctx.fillStyle = '#fef08a';
+            ctx.textAlign = 'right';
+            ctx.fillText(state.dateText.trim(), W - padX, dotY + 1, W * 0.34);
+          }
+          ctx.restore();
+          topLogoY = ribbonH + Math.round(18 * scale);
+
+          // Urgent Bottom News Ticker Strip (just above brand footer)
+          const tickerH = Math.round(52 * scale);
+          const tickerY = H - footerH - tickerH;
+          ctx.save();
+          ctx.fillStyle = '#dc2626';
+          ctx.fillRect(0, tickerY, W, tickerH);
+
+          const tagW = Math.round(122 * scale);
+          ctx.fillStyle = '#facc15';
+          ctx.fillRect(0, tickerY, tagW, tickerH);
+          ctx.fillStyle = '#0f172a';
+          ctx.font = '900 ' + Math.round(19 * scale) + 'px ' + state.fontFamily;
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText('আপডেট', tagW / 2, tickerY + tickerH / 2 + 1);
+
+          ctx.fillStyle = '#ffffff';
+          ctx.font = '700 ' + Math.round(20 * scale) + 'px ' + state.fontFamily;
+          ctx.textAlign = 'left';
+          ctx.fillText(state.ticker.trim() || 'বিস্তারিত আসছে... সরাসরি আপডেট পেতে সাথেই থাকুন', tagW + Math.round(18 * scale), tickerY + tickerH / 2 + 1, W - tagW - Math.round(36 * scale));
+          ctx.restore();
+
+          // Giant High-Impact Headline Area
+          const areaTop = ribbonH + Math.round(34 * scale);
+          const areaBottom = tickerY - Math.round(28 * scale);
+          const availH = areaBottom - areaTop;
+          const subMaxH = state.subtext.trim() ? Math.round(availH * 0.22) : 0;
+          const headMaxH = Math.max(120, availH - subMaxH - Math.round(34 * scale));
+
+          const headFit = fitRichBlock(ctx, state.headline, contentW, headMaxH, Math.round(baseFS * 1.08), state.lineHeight, '900', state.fontFamily, state.highlightStyle);
+          const subFit = state.subtext.trim()
+            ? fitRichBlock(ctx, state.subtext, contentW, Math.max(40, subMaxH), subFS, 1.38, '600', state.fontFamily, 'text')
+            : null;
+
+          const totalH = headFit.totalH + Math.round(18 * scale) + (subFit ? subFit.totalH + Math.round(16 * scale) : 0);
+          let curY = state.bgImage
+            ? Math.max(areaTop, areaBottom - totalH - Math.round(12 * scale))
+            : areaTop + Math.max(0, (availH - totalH) / 2);
+
+          ctx.font = headFit.fontSpec;
+          drawRichLines(ctx, headFit.lines, padX, curY, contentW, headFit.size, headFit.lhPx, state.align, {
+            textColor: state.textColor,
+            highlightColor: state.highlightColor,
+            highlightStyle: state.highlightStyle,
+            shadow: true,
+            shadowColor: 'rgba(0,0,0,0.7)',
+            shadowBlur: 20
+          });
+          curY += headFit.totalH + Math.round(16 * scale);
+
+          // Urgent gold/red bar
+          const ruleW = Math.round(160 * scale);
+          let rx = padX;
+          if (state.align === 'center') rx = padX + (contentW - ruleW) / 2;
+          else if (state.align === 'right') rx = padX + contentW - ruleW;
+          ctx.fillStyle = state.highlightColor;
+          drawRoundRect(ctx, rx, curY, ruleW, Math.round(7 * scale), 4);
+          ctx.fill();
+
+          if (subFit) {
+            ctx.font = subFit.fontSpec;
+            drawRichLines(ctx, subFit.lines, padX, curY + Math.round(20 * scale), contentW, subFit.size, subFit.lhPx, state.align, {
+              textColor: 'rgba(248, 250, 252, 0.92)',
+              highlightColor: state.highlightColor,
+              highlightStyle: 'text',
+              shadow: true,
+              shadowBlur: 10
+            });
+          }
+
+        /* ===================================================================
+         * TEMPLATE 3: "হাইলাইটস" (highlights) — Key Points Card
+         * =================================================================== */
+        } else if (state.template === 'highlights') {
+          const headerH = Math.round((H - footerH) * (isWide ? 0.34 : 0.32));
+          if (state.bgImage) {
+            drawCoverPhoto(ctx, state.bgImage, 0, 0, W, headerH);
+            ctx.fillStyle = 'rgba(8, 12, 24, ' + Math.max(0.45, state.overlay / 100).toFixed(2) + ')';
+            ctx.fillRect(0, 0, W, headerH);
+          } else {
+            const hg = ctx.createLinearGradient(0, 0, W, headerH);
+            hg.addColorStop(0, rgba(state.brandColor, lightCard ? 0.14 : 0.35));
+            hg.addColorStop(1, 'rgba(0,0,0,0)');
+            ctx.fillStyle = hg;
+            ctx.fillRect(0, 0, W, headerH);
+          }
+
+          // Header Badge + Main Title
+          let hY = Math.round(28 * scale);
+          const bh = drawBadgeRibbon(ctx, state.badge.trim() || 'মূল হাইলাইটস', padX, hY, scale * 0.92, state.align, contentW, state.brandColor, { pill: true });
+          hY += bh + Math.round(14 * scale);
+
+          const titleFit = fitRichBlock(ctx, state.headline, contentW, Math.max(54, headerH - hY - Math.round(14 * scale)), Math.round(baseFS * 0.84), 1.28, '800', state.fontFamily, state.highlightStyle);
+          ctx.font = titleFit.fontSpec;
+          drawRichLines(ctx, titleFit.lines, padX, hY, contentW, titleFit.size, titleFit.lhPx, state.align, {
+            textColor: state.bgImage ? '#ffffff' : state.textColor,
+            highlightColor: state.highlightColor,
+            highlightStyle: state.highlightStyle,
+            shadow: state.bgImage || !lightCard
+          });
+
+          // Sleek Body Panel with Numbered/Bulleted Highlight Rows (2 to 5 points)
+          const rawPoints = String(state.points || '').split(/\r?\n/).map(function (s) { return s.trim(); }).filter(Boolean).slice(0, 5);
+          const pts = rawPoints.length ? rawPoints : ['প্রথম গুরুত্বপূর্ণ পয়েন্ট লিখুন', 'দ্বিতীয় পয়েন্ট এখানে দেখাবে'];
+
+          const bodyTop = headerH + Math.round(16 * scale);
+          const bodyBottom = H - footerH - Math.round(22 * scale);
+          const bodyH = bodyBottom - bodyTop;
+          const rowGap = Math.round(12 * scale);
+          const rowH = Math.floor((bodyH - rowGap * (pts.length - 1)) / pts.length);
+
+          pts.forEach(function (pt, idx) {
+            const ry = bodyTop + idx * (rowH + rowGap);
+            ctx.save();
+            ctx.fillStyle = lightCard ? 'rgba(255,255,255,0.88)' : 'rgba(255,255,255,0.08)';
+            ctx.strokeStyle = lightCard ? rgba(state.brandColor, 0.26) : 'rgba(255,255,255,0.16)';
+            ctx.lineWidth = 1.8;
+            drawRoundRect(ctx, padX, ry, contentW, rowH, Math.round(14 * scale));
+            ctx.fill();
+            ctx.stroke();
+
+            // Glowing left accent strip + Bengali number badge
+            ctx.fillStyle = state.brandColor;
+            drawRoundRect(ctx, padX, ry + Math.round(12 * scale), Math.round(6 * scale), Math.max(20, rowH - Math.round(24 * scale)), 3);
+            ctx.fill();
+
+            const numSz = Math.min(Math.round(44 * scale), rowH - Math.round(18 * scale));
+            const nx = padX + Math.round(22 * scale);
+            const ny = ry + (rowH - numSz) / 2;
+
+            ctx.shadowColor = rgba(state.brandColor, 0.55);
+            ctx.shadowBlur = 12;
+            ctx.fillStyle = state.brandColor;
+            drawRoundRect(ctx, nx, ny, numSz, numSz, Math.round(11 * scale));
+            ctx.fill();
+            ctx.shadowColor = 'transparent';
+
+            ctx.fillStyle = isColorLight(state.brandColor) ? '#0f172a' : '#ffffff';
+            ctx.font = '800 ' + Math.round(numSz * 0.54) + 'px ' + state.fontFamily;
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(toBnDigits(idx + 1), nx + numSz / 2, ny + numSz / 2 + 1);
+
+            // Point text with inline *highlight*
+            const tx = nx + numSz + Math.round(18 * scale);
+            const tw = contentW - (tx - padX) - Math.round(18 * scale);
+            const pFit = fitRichBlock(ctx, pt, tw, rowH - Math.round(14 * scale), Math.round(28 * scale), 1.3, '700', state.fontFamily, state.highlightStyle);
+            ctx.font = pFit.fontSpec;
+            drawRichLines(ctx, pFit.lines, tx, ry + (rowH - pFit.totalH) / 2, tw, pFit.size, pFit.lhPx, 'left', {
+              textColor: state.textColor,
+              highlightColor: state.highlightColor,
+              highlightStyle: state.highlightStyle,
+              shadow: false
+            });
+            ctx.restore();
+          });
+
+        /* ===================================================================
+         * TEMPLATE 4: "বক্তব্য / উক্তি" (statement-quote)
+         * =================================================================== */
+        } else if (state.template === 'statement-quote') {
+          // Editorial outer frame
+          const fm = Math.round(30 * scale);
+          ctx.save();
+          ctx.strokeStyle = lightCard ? rgba(state.brandColor, 0.32) : 'rgba(255,255,255,0.2)';
+          ctx.lineWidth = 2.5;
+          drawRoundRect(ctx, fm, fm, W - fm * 2, H - footerH - fm * 2, Math.round(22 * scale));
+          ctx.stroke();
+          ctx.restore();
+
+          const innerPad = fm + Math.round(36 * scale);
+          const innerW = W - innerPad * 2;
+          const innerTop = fm + Math.round(30 * scale);
+          const innerBottom = H - footerH - fm - Math.round(26 * scale);
+          const availH = innerBottom - innerTop;
+
+          if (isWide) {
+            // Left Portrait + Right Quote on 16:9
+            const pSz = Math.min(Math.round(availH * 0.72), Math.round(W * 0.28));
+            const px = innerPad;
+            const py = innerTop + (availH - pSz) / 2;
+            drawPortraitFrame(ctx, px, py, pSz, scale, lightCard);
+
+            const qx = px + pSz + Math.round(36 * scale);
+            const qw = W - innerPad - qx;
+            let qy = innerTop + Math.round(8 * scale);
+
+            if (state.badge.trim()) {
+              const bh = drawBadgeRibbon(ctx, state.badge, qx, qy, scale * 0.85, 'left', qw, state.brandColor, { pill: true });
+              qy += bh + Math.round(14 * scale);
+            }
+
+            const qFit = fitRichBlock(ctx, '“' + state.headline + '”', qw, Math.max(90, innerBottom - qy - Math.round(64 * scale)), Math.round(baseFS * 0.9), state.lineHeight, '800', state.fontFamily, state.highlightStyle);
+            ctx.font = qFit.fontSpec;
+            drawRichLines(ctx, qFit.lines, qx, qy, qw, qFit.size, qFit.lhPx, state.align, {
+              textColor: state.textColor, highlightColor: state.highlightColor, highlightStyle: state.highlightStyle, shadow: !lightCard
+            });
+
+            if (state.subtext.trim()) {
+              const sy = qy + qFit.totalH + Math.round(18 * scale);
+              ctx.fillStyle = state.highlightColor;
+              ctx.fillRect(qx, sy, Math.round(64 * scale), 4);
+              const sFit = fitRichBlock(ctx, state.subtext, qw, Math.round(52 * scale), Math.round(23 * scale), 1.35, '700', state.fontFamily, 'text');
+              ctx.font = sFit.fontSpec;
+              drawRichLines(ctx, sFit.lines, qx, sy + Math.round(12 * scale), qw, sFit.size, sFit.lhPx, state.align, {
+                textColor: subCol, highlightColor: state.highlightColor, highlightStyle: 'text', shadow: false
+              });
+            }
+          } else {
+            // Vertical Editorial Statement Card (1:1, 4:5, 9:16)
+            const pSz = Math.round(Math.min(W, H) * 0.24);
+            const px = (W - pSz) / 2;
+            let curY = innerTop;
+
+            if (state.badge.trim()) {
+              const bh = drawBadgeRibbon(ctx, state.badge, innerPad, curY, scale * 0.88, 'center', innerW, state.brandColor, { pill: true });
+              curY += bh + Math.round(22 * scale);
+            }
+
+            drawPortraitFrame(ctx, px, curY, pSz, scale, lightCard);
+            curY += pSz + Math.round(22 * scale);
+
+            // Big decorative opening quote mark
+            ctx.save();
+            ctx.font = '900 ' + Math.round(86 * scale) + 'px Georgia, serif';
+            ctx.fillStyle = rgba(state.highlightColor, 0.72);
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'top';
+            ctx.fillText('“', W / 2, curY - Math.round(18 * scale));
+            ctx.restore();
+            curY += Math.round(44 * scale);
+
+            const speakerH = state.subtext.trim() ? Math.round(74 * scale) : 0;
+            const headMaxH = Math.max(96, innerBottom - curY - speakerH - Math.round(18 * scale));
+            const qFit = fitRichBlock(ctx, state.headline, innerW, headMaxH, baseFS, state.lineHeight, '800', state.fontFamily, state.highlightStyle);
+            ctx.font = qFit.fontSpec;
+            drawRichLines(ctx, qFit.lines, innerPad, curY, innerW, qFit.size, qFit.lhPx, state.align, {
+              textColor: state.textColor, highlightColor: state.highlightColor, highlightStyle: state.highlightStyle, shadow: !lightCard
+            });
+            curY += qFit.totalH + Math.round(20 * scale);
+
+            if (state.subtext.trim()) {
+              const barW = Math.round(84 * scale);
+              ctx.fillStyle = state.brandColor;
+              drawRoundRect(ctx, W / 2 - barW / 2, curY, barW, 4, 2);
+              ctx.fill();
+
+              const sFit = fitRichBlock(ctx, state.subtext, innerW, Math.round(58 * scale), Math.round(26 * scale), 1.35, '700', state.fontFamily, 'text');
+              ctx.font = sFit.fontSpec;
+              drawRichLines(ctx, sFit.lines, innerPad, curY + Math.round(14 * scale), innerW, sFit.size, sFit.lhPx, 'center', {
+                textColor: subCol, highlightColor: state.highlightColor, highlightStyle: 'text', shadow: false
+              });
+            }
+          }
+
+        /* ===================================================================
+         * TEMPLATE 5: "খবর আপডেট / স্ট্যাট" (stat-update)
+         * =================================================================== */
+        } else if (state.template === 'stat-update') {
+          if (state.bgImage) {
+            drawCoverPhoto(ctx, state.bgImage, 0, 0, W, H - footerH);
+            ctx.fillStyle = 'rgba(8, 12, 22, ' + (state.overlay / 100).toFixed(2) + ')';
+            ctx.fillRect(0, 0, W, H - footerH);
+          }
+
+          const topSafe = Math.round(54 * scale);
+          const botSafe = H - footerH - Math.round(36 * scale);
+          const availH = botSafe - topSafe;
+
+          // Giant Stat / Score Hero Pill
+          const statText = state.badge.trim() || '৯৫% বৃদ্ধি';
+          const statFs = Math.round(78 * scale);
+          ctx.save();
+          ctx.font = '900 ' + statFs + 'px ' + state.fontFamily;
+          const stw = ctx.measureText(statText).width;
+          const stPadX = Math.round(44 * scale);
+          const stBoxW = Math.min(contentW, stw + stPadX * 2);
+          const stBoxH = Math.round(126 * scale);
+
+          const subMaxH = state.subtext.trim() ? Math.round(availH * 0.2) : 0;
+          const headMaxH = Math.max(100, availH - stBoxH - subMaxH - Math.round(64 * scale));
+          const headFit = fitRichBlock(ctx, state.headline, contentW, headMaxH, baseFS, state.lineHeight, '800', state.fontFamily, state.highlightStyle);
+          const subFit = state.subtext.trim()
+            ? fitRichBlock(ctx, state.subtext, contentW, Math.max(40, subMaxH), subFS, 1.4, '500', state.fontFamily, 'text')
+            : null;
+
+          const blockH = stBoxH + Math.round(32 * scale) + headFit.totalH + (subFit ? Math.round(20 * scale) + subFit.totalH : 0);
+          let curY = topSafe + Math.max(0, (availH - blockH) / 2);
+
+          let bx = padX;
+          if (state.align === 'center') bx = padX + (contentW - stBoxW) / 2;
+          else if (state.align === 'right') bx = padX + contentW - stBoxW;
+
+          ctx.shadowColor = rgba(state.brandColor, 0.45);
+          ctx.shadowBlur = 24;
+          ctx.shadowOffsetY = 8;
+          ctx.fillStyle = state.brandColor;
+          drawRoundRect(ctx, bx, curY, stBoxW, stBoxH, Math.round(24 * scale));
+          ctx.fill();
+          ctx.shadowColor = 'transparent';
+
+          ctx.fillStyle = isColorLight(state.brandColor) ? '#0f172a' : '#ffffff';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(statText, bx + stBoxW / 2, curY + stBoxH / 2 + 4, stBoxW - stPadX);
+          ctx.restore();
+
+          curY += stBoxH + Math.round(32 * scale);
+
+          ctx.font = headFit.fontSpec;
+          drawRichLines(ctx, headFit.lines, padX, curY, contentW, headFit.size, headFit.lhPx, state.align, {
+            textColor: state.textColor, highlightColor: state.highlightColor, highlightStyle: state.highlightStyle, shadow: !lightCard || Boolean(state.bgImage)
+          });
+
+          if (subFit) {
+            ctx.font = subFit.fontSpec;
+            drawRichLines(ctx, subFit.lines, padX, curY + headFit.totalH + Math.round(20 * scale), contentW, subFit.size, subFit.lhPx, state.align, {
+              textColor: subCol, highlightColor: state.highlightColor, highlightStyle: 'text', shadow: !lightCard || Boolean(state.bgImage), shadowBlur: 6
+            });
+          }
+
+        /* ===================================================================
+         * TEMPLATE 6: "জানেন কি?" (fact)
+         * =================================================================== */
+        } else if (state.template === 'fact') {
+          const topSafe = Math.round(44 * scale);
+          const botSafe = H - footerH - Math.round(32 * scale);
+          let curY = topSafe;
+
+          if (state.bgImage) {
+            // Framed inset photo at top of Fact card
+            const ph = Math.round((botSafe - topSafe) * (isWide ? 0.36 : 0.38));
+            ctx.save();
+            drawRoundRect(ctx, padX, curY, contentW, ph, Math.round(20 * scale));
+            ctx.clip();
+            drawCoverPhoto(ctx, state.bgImage, padX, curY, contentW, ph);
+            ctx.restore();
+
+            ctx.save();
+            ctx.strokeStyle = rgba(state.highlightColor, 0.65);
+            ctx.lineWidth = 3;
+            drawRoundRect(ctx, padX, curY, contentW, ph, Math.round(20 * scale));
+            ctx.stroke();
+            ctx.restore();
+            curY += ph + Math.round(24 * scale);
+          }
+
+          const availH = botSafe - curY;
+          const badgeH = Math.round(52 * scale);
+          const subMaxH = state.subtext.trim() ? Math.round(availH * 0.26) : 0;
+          const headMaxH = Math.max(96, availH - badgeH - subMaxH - Math.round(54 * scale));
+
+          const headFit = fitRichBlock(ctx, state.headline, contentW, headMaxH, baseFS, state.lineHeight, '800', state.fontFamily, state.highlightStyle);
+          const subFit = state.subtext.trim()
+            ? fitRichBlock(ctx, state.subtext, contentW * 0.94, Math.max(42, subMaxH), subFS, 1.42, '500', state.fontFamily, 'text')
+            : null;
+
+          const blockH = badgeH + Math.round(22 * scale) + headFit.totalH + Math.round(22 * scale) + (subFit ? subFit.totalH + Math.round(16 * scale) : 0);
+          if (!state.bgImage) curY = topSafe + Math.max(0, (availH - blockH) / 2);
+
+          const bh = drawBadgeRibbon(ctx, state.badge.trim() || 'জানেন কি?', padX, curY, scale * 1.05, state.align, contentW, state.highlightColor, { pill: true });
+          curY += bh + Math.round(24 * scale);
+
+          ctx.font = headFit.fontSpec;
+          drawRichLines(ctx, headFit.lines, padX, curY, contentW, headFit.size, headFit.lhPx, state.align, {
+            textColor: state.textColor, highlightColor: state.highlightColor, highlightStyle: state.highlightStyle, shadow: !lightCard
+          });
+          curY += headFit.totalH + Math.round(18 * scale);
+
+          const divW = Math.round(110 * scale);
+          let dx = padX;
+          if (state.align === 'center') dx = padX + (contentW - divW) / 2;
+          else if (state.align === 'right') dx = padX + contentW - divW;
+          ctx.fillStyle = state.brandColor;
+          drawRoundRect(ctx, dx, curY, divW, Math.round(6 * scale), 3);
+          ctx.fill();
+
+          if (subFit) {
+            const sw = contentW * 0.94;
+            const sx = state.align === 'center' ? padX + (contentW - sw) / 2 : (state.align === 'right' ? padX + contentW - sw : padX);
+            ctx.font = subFit.fontSpec;
+            drawRichLines(ctx, subFit.lines, sx, curY + Math.round(20 * scale), sw, subFit.size, subFit.lhPx, state.align, {
+              textColor: subCol, highlightColor: state.highlightColor, highlightStyle: 'text', shadow: false
+            });
+          }
+
+        /* ===================================================================
+         * TEMPLATE 7: "IQ কুইজ" (quiz) — 2x2 Options Grid (ক, খ, গ, ঘ)
+         * =================================================================== */
+        } else if (state.template === 'quiz') {
+          if (state.bgImage) {
+            drawCoverPhoto(ctx, state.bgImage, 0, 0, W, H - footerH);
+            ctx.fillStyle = 'rgba(8, 12, 24, ' + Math.max(0.55, state.overlay / 100).toFixed(2) + ')';
+            ctx.fillRect(0, 0, W, H - footerH);
+          }
+
+          let curY = Math.round(34 * scale);
+          const qBottom = H - footerH - Math.round(24 * scale);
+
+          const bh = drawBadgeRibbon(ctx, state.badge.trim() || 'আইকিউ কুইজ', padX, curY, scale, 'center', contentW, state.brandColor, { pill: true });
+          curY += bh + Math.round(18 * scale);
+
+          const remH = qBottom - curY;
+          const optGap = Math.round((isWide ? 14 : 18) * scale);
+          const optRowH = Math.min(Math.round(104 * scale), Math.max(Math.round(64 * scale), Math.floor(remH * 0.19)));
+          const gridH = optRowH * 2 + optGap;
+          const subH = state.subtext.trim() ? Math.round(38 * scale) : 0;
+          const qCardH = Math.max(Math.round(115 * scale), remH - gridH - subH - Math.round(28 * scale));
+
+          // Question Panel
+          ctx.save();
+          ctx.fillStyle = lightCard && !state.bgImage ? 'rgba(255,255,255,0.9)' : 'rgba(15, 23, 42, 0.65)';
+          ctx.strokeStyle = lightCard && !state.bgImage ? rgba(state.brandColor, 0.35) : 'rgba(255,255,255,0.2)';
+          ctx.lineWidth = 2.2;
+          drawRoundRect(ctx, padX, curY, contentW, qCardH, Math.round(20 * scale));
+          ctx.fill();
+          ctx.stroke();
+
+          ctx.fillStyle = state.brandColor;
+          drawRoundRect(ctx, padX + Math.round(34 * scale), curY, contentW - Math.round(68 * scale), Math.round(6 * scale), 3);
+          ctx.fill();
+          ctx.restore();
+
+          const qPad = Math.round(28 * scale);
+          const qFit = fitRichBlock(ctx, state.headline, contentW - qPad * 2, qCardH - Math.round(36 * scale), Math.round(baseFS * 0.9), state.lineHeight, '800', state.fontFamily, state.highlightStyle);
+          ctx.font = qFit.fontSpec;
+          drawRichLines(ctx, qFit.lines, padX + qPad, curY + (qCardH - qFit.totalH) / 2, contentW - qPad * 2, qFit.size, qFit.lhPx, state.align, {
+            textColor: state.textColor, highlightColor: state.highlightColor, highlightStyle: state.highlightStyle, shadow: !lightCard || Boolean(state.bgImage), shadowBlur: 8
+          });
+
+          curY += qCardH + Math.round(20 * scale);
+
+          // 2x2 Option Grid (ক, খ, গ, ঘ)
+          const letters = ['ক', 'খ', 'গ', 'ঘ'];
+          const optW = (contentW - optGap) / 2;
+          for (let i = 0; i < 4; i++) {
+            const col = i % 2, row = Math.floor(i / 2);
+            const ox = padX + col * (optW + optGap);
+            const oy = curY + row * (optRowH + optGap);
+
+            ctx.save();
+            ctx.fillStyle = lightCard && !state.bgImage ? 'rgba(255,255,255,0.9)' : 'rgba(255,255,255,0.11)';
+            ctx.strokeStyle = lightCard && !state.bgImage ? rgba(state.brandColor, 0.3) : 'rgba(255,255,255,0.24)';
+            ctx.lineWidth = 2;
+            drawRoundRect(ctx, ox, oy, optW, optRowH, Math.round(15 * scale));
+            ctx.fill();
+            ctx.stroke();
+
+            const lSz = Math.min(Math.round(50 * scale), optRowH - Math.round(18 * scale));
+            const lx = ox + Math.round(16 * scale);
+            const ly = oy + (optRowH - lSz) / 2;
+            ctx.fillStyle = state.brandColor;
+            drawRoundRect(ctx, lx, ly, lSz, lSz, Math.round(11 * scale));
+            ctx.fill();
+
+            ctx.fillStyle = isColorLight(state.brandColor) ? '#0f172a' : '#ffffff';
+            ctx.font = '800 ' + Math.round(lSz * 0.56) + 'px ' + state.fontFamily;
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(letters[i], lx + lSz / 2, ly + lSz / 2 + 2);
+
+            const otx = lx + lSz + Math.round(15 * scale);
+            const otw = optW - (otx - ox) - Math.round(14 * scale);
+            const oFit = fitRichBlock(ctx, (state.options[i] || '—').trim(), otw, optRowH - Math.round(14 * scale), Math.round(29 * scale), 1.25, '700', state.fontFamily, 'text');
+            ctx.font = oFit.fontSpec;
+            drawRichLines(ctx, oFit.lines, otx, oy + (optRowH - oFit.totalH) / 2, otw, oFit.size, oFit.lhPx, 'left', {
+              textColor: state.textColor, highlightColor: state.highlightColor, highlightStyle: 'text', shadow: false
+            });
+            ctx.restore();
+          }
+
+          curY += gridH + Math.round(12 * scale);
+          if (state.subtext.trim() && curY + Math.round(22 * scale) <= qBottom + 8) {
+            ctx.save();
+            ctx.font = '600 ' + Math.round(21 * scale) + 'px ' + state.fontFamily;
+            ctx.fillStyle = subCol;
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(state.subtext.trim(), W / 2, curY + Math.round(12 * scale), contentW);
+            ctx.restore();
+          }
+
+        /* ===================================================================
+         * TEMPLATE 8: "কবিতা / হাইকু" (poetry)
+         * =================================================================== */
+        } else if (state.template === 'poetry') {
+          if (state.bgImage) {
+            drawCoverPhoto(ctx, state.bgImage, 0, 0, W, H - footerH);
+            ctx.fillStyle = 'rgba(10, 12, 20, ' + (state.overlay / 100).toFixed(2) + ')';
+            ctx.fillRect(0, 0, W, H - footerH);
+          }
+
+          const fm = Math.round(40 * scale);
+          const cardH = H - footerH - fm * 2;
+          ctx.save();
+          ctx.strokeStyle = lightCard && !state.bgImage ? rgba(state.brandColor, 0.35) : 'rgba(255,255,255,0.24)';
+          ctx.lineWidth = 2.4;
+          drawRoundRect(ctx, fm, fm, W - fm * 2, cardH, Math.round(24 * scale));
+          ctx.stroke();
+
+          const inM = fm + Math.round(10 * scale);
+          ctx.strokeStyle = lightCard && !state.bgImage ? rgba(state.highlightColor, 0.32) : 'rgba(255,255,255,0.12)';
+          ctx.lineWidth = 1.2;
+          drawRoundRect(ctx, inM, inM, W - inM * 2, H - footerH - inM * 2, Math.round(18 * scale));
+          ctx.stroke();
+          ctx.restore();
+
+          const pPad = fm + Math.round(48 * scale);
+          const pW = W - pPad * 2;
+          const pTop = fm + Math.round(36 * scale);
+          const pBot = H - footerH - fm - Math.round(34 * scale);
+          const availH = pBot - pTop;
+
+          const badgeH = state.badge.trim() ? Math.round(42 * scale) : 0;
+          const ornH = Math.round(34 * scale);
+          const sigH = state.subtext.trim() ? Math.round(64 * scale) : 0;
+          const headMaxH = Math.max(100, availH - badgeH - ornH - sigH - Math.round(38 * scale));
+
+          const headFit = fitRichBlock(ctx, state.headline, pW, headMaxH, baseFS, Math.max(1.36, state.lineHeight), '700', state.fontFamily, state.highlightStyle);
+          const totalH = (badgeH ? badgeH + Math.round(18 * scale) : 0) + ornH + headFit.totalH + (sigH ? Math.round(24 * scale) + sigH : 0);
+          let curY = pTop + Math.max(0, (availH - totalH) / 2);
+
+          if (state.badge.trim()) {
+            const bh = drawBadgeRibbon(ctx, state.badge, pPad, curY, scale * 0.85, state.align, pW, state.brandColor, { pill: true });
+            curY += bh + Math.round(18 * scale);
+          }
+
+          // Ornamental literary divider
+          ctx.save();
+          const cx = state.align === 'left' ? pPad + Math.round(60 * scale) : (state.align === 'right' ? pPad + pW - Math.round(60 * scale) : W / 2);
+          ctx.strokeStyle = rgba(state.highlightColor, 0.72);
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(cx - Math.round(52 * scale), curY + Math.round(10 * scale));
+          ctx.lineTo(cx - Math.round(12 * scale), curY + Math.round(10 * scale));
+          ctx.moveTo(cx + Math.round(12 * scale), curY + Math.round(10 * scale));
+          ctx.lineTo(cx + Math.round(52 * scale), curY + Math.round(10 * scale));
+          ctx.stroke();
+          ctx.fillStyle = state.highlightColor;
+          ctx.beginPath();
+          ctx.arc(cx, curY + Math.round(10 * scale), Math.round(4.5 * scale), 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+          curY += ornH;
+
+          ctx.font = headFit.fontSpec;
+          drawRichLines(ctx, headFit.lines, pPad, curY, pW, headFit.size, headFit.lhPx, state.align, {
+            textColor: state.textColor, highlightColor: state.highlightColor, highlightStyle: state.highlightStyle, shadow: !lightCard || Boolean(state.bgImage), shadowBlur: 10
+          });
+          curY += headFit.totalH + Math.round(24 * scale);
+
+          if (state.subtext.trim()) {
+            const sFit = fitRichBlock(ctx, state.subtext, pW, Math.round(54 * scale), Math.round(28 * scale), 1.35, '700', state.fontFamily, 'text');
+            ctx.font = sFit.fontSpec;
+            drawRichLines(ctx, sFit.lines, pPad, curY, pW, sFit.size, sFit.lhPx, state.align, {
+              textColor: subCol, highlightColor: state.highlightColor, highlightStyle: 'text', shadow: false
+            });
+          }
+        }
+
+        // Draw Floating Corner Logo (if top-left or top-right) & Bottom Brand Footer
+        drawTopCornerLogo(ctx, W, scale, topLogoY);
+        drawBrandFooter(ctx, W, H, scale, lightCard && !state.bgImage);
+
+        const meta = document.getElementById('stage-meta-badge');
+        if (meta) meta.textContent = W + ' × ' + H + ' px • HD';
+      }
+
+      function drawPortraitFrame(ctx, x, y, size, scale, lightCard) {
+        const isCircle = state.portraitShape === 'circle';
+        const rad = isCircle ? size / 2 : Math.round(size * 0.16);
+
+        ctx.save();
+        ctx.shadowColor = 'rgba(0,0,0,0.32)';
+        ctx.shadowBlur = 18;
+        ctx.shadowOffsetY = 6;
+        ctx.fillStyle = lightCard ? '#e2e8f0' : '#1e293b';
+        drawRoundRect(ctx, x, y, size, size, rad);
+        ctx.fill();
+        ctx.restore();
+
+        ctx.save();
+        drawRoundRect(ctx, x, y, size, size, rad);
+        ctx.clip();
+        if (state.bgImage) {
+          drawCoverPhoto(ctx, state.bgImage, x, y, size, size);
+        } else {
+          // Minimalist editorial speaker silhouette placeholder
+          ctx.fillStyle = lightCard ? '#cbd5e1' : '#334155';
+          ctx.fillRect(x, y, size, size);
+          ctx.fillStyle = lightCard ? '#64748b' : '#94a3b8';
+          ctx.beginPath();
+          ctx.arc(x + size / 2, y + size * 0.38, size * 0.19, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.beginPath();
+          ctx.arc(x + size / 2, y + size * 0.96, size * 0.38, Math.PI, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+
+        ctx.save();
+        ctx.strokeStyle = state.highlightColor;
+        ctx.lineWidth = Math.max(4, Math.round(5 * scale));
+        drawRoundRect(ctx, x, y, size, size, rad);
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      function scheduleRender() {
+        if (renderQueued) return;
+        renderQueued = true;
+        requestAnimationFrame(function () {
+          renderQueued = false;
+          try { renderCard(); } catch (err) { console.error('[Bangla PhotoCard Studio] Render error:', err); }
+        });
+      }
+
+      /* -----------------------------------------------------------------------
+       * 8. BRAND KITS (MULTIPLE SAVED PROFILES) & SAVED DESIGNS + BACKUP/RESTORE
+       * ----------------------------------------------------------------------- */
+      function serializeCurrentDesign() {
+        return {
+          ratio: state.ratio,
+          template: state.template,
+          badge: state.badge,
+          headline: state.headline,
+          points: state.points,
+          subtext: state.subtext,
+          ticker: state.ticker,
+          options: state.options.slice(),
+          cta: state.cta,
+          dateText: state.dateText,
+          bgPhotoDataUrl: state.bgPhotoDataUrl,
+          bgImageName: state.bgImageName,
+          portraitShape: state.portraitShape,
+          zoom: state.zoom,
+          posX: state.posX,
+          posY: state.posY,
+          overlay: state.overlay,
+          blur: state.blur,
+          bgColor1: state.bgColor1,
+          bgColor2: state.bgColor2,
+          activeThemeId: state.activeThemeId,
+          fontFamily: state.fontFamily,
+          fontSize: state.fontSize,
+          lineHeight: state.lineHeight,
+          align: state.align,
+          highlightStyle: state.highlightStyle,
+          textColor: state.textColor,
+          highlightColor: state.highlightColor,
+          brandColor: state.brandColor,
+          brandName: state.brandName,
+          brandHandle: state.brandHandle,
+          logoDataUrl: state.logoDataUrl,
+          logoPosition: state.logoPosition,
+          logoSize: state.logoSize,
+          showDate: state.showDate
+        };
+      }
+
+      function generateCanvasThumbnail() {
+        const src = document.getElementById('photocard-canvas');
+        if (!src) return '';
+        const maxSide = 260;
+        const ar = src.width / (src.height || 1);
+        let w = maxSide, h = maxSide;
+        if (ar > 1) h = Math.round(maxSide / ar);
+        else w = Math.round(maxSide * ar);
+        const c = document.createElement('canvas');
+        c.width = Math.max(1, w);
+        c.height = Math.max(1, h);
+        c.getContext('2d').drawImage(src, 0, 0, c.width, c.height);
+        return c.toDataURL('image/jpeg', 0.75);
+      }
+
+      async function saveBrandProfile(createNew) {
+        const name = state.brandName.trim() || 'আমার পেজ';
+        const id = (!createNew && state.activeBrandId) ? state.activeBrandId : ('brand_' + Date.now());
+        const profile = {
+          id: id,
+          name: name,
+          handle: state.brandHandle.trim(),
+          logoDataUrl: state.logoDataUrl || '',
+          brandColor: state.brandColor,
+          highlightColor: state.highlightColor,
+          logoPosition: state.logoPosition,
+          logoSize: state.logoSize,
+          showDate: state.showDate,
+          updatedAt: Date.now()
+        };
+
+        try {
+          await storage.put('brandProfiles', profile);
+          await storage.put('meta', { key: 'activeBrandId', value: id });
+          state.activeBrandId = id;
+          await refreshBrandProfilesUI();
+          showToast(createNew ? 'নতুন পেজ প্রোফাইল সেভ হয়েছে!' : 'ব্র্যান্ড সেটআপ সেভ হয়েছে!', 'success');
+        } catch (err) {
+          showToast('ব্র্যান্ড সেভ করা যায়নি: ' + err.message, 'error');
+        }
+      }
+
+      async function applyBrandProfile(profile, silent) {
+        if (!profile) return;
+        state.activeBrandId = profile.id;
+        state.brandName = profile.name || '';
+        state.brandHandle = profile.handle || '';
+        state.brandColor = profile.brandColor || state.brandColor;
+        state.highlightColor = profile.highlightColor || state.highlightColor;
+        state.logoPosition = profile.logoPosition || 'bottom-left';
+        state.logoSize = Number(profile.logoSize) || 64;
+        state.showDate = typeof profile.showDate === 'boolean' ? profile.showDate : true;
+        state.logoDataUrl = profile.logoDataUrl || '';
+        state.logoImage = await loadImageFromDataUrl(state.logoDataUrl);
+
+        document.getElementById('btn-remove-logo').style.display = state.logoImage ? 'inline-flex' : 'none';
+        await storage.put('meta', { key: 'activeBrandId', value: profile.id });
+        syncControlsFromState();
+        renderBrandProfilesList();
+        scheduleRender();
+        if (!silent) showToast('"' + profile.name + '" ব্র্যান্ড লোড হয়েছে!', 'info');
+      }
+
+      async function deleteBrandProfile(id) {
+        await storage.delete('brandProfiles', id);
+        if (state.activeBrandId === id) {
+          state.activeBrandId = null;
+          await storage.put('meta', { key: 'activeBrandId', value: null });
+        }
+        await refreshBrandProfilesUI();
+        showToast('ব্র্যান্ড প্রোফাইল মুছে ফেলা হয়েছে।', 'info');
+      }
+
+      async function refreshBrandProfilesUI() {
+        brandProfiles = await storage.getAll('brandProfiles');
+        brandProfiles.sort(function (a, b) { return (b.updatedAt || 0) - (a.updatedAt || 0); });
+        renderBrandProfilesList();
+      }
+
+      function renderBrandProfilesList() {
+        const wrap = document.getElementById('brand-profiles-list');
+        if (!wrap) return;
+        if (!brandProfiles.length) {
+          wrap.innerHTML = '';
+          return;
+        }
+        wrap.innerHTML = '';
+        brandProfiles.forEach(function (p) {
+          const item = document.createElement('div');
+          item.className = 'profile-item' + (state.activeBrandId === p.id ? ' active' : '');
+
+          const avatarHtml = p.logoDataUrl
+            ? '<img src="' + p.logoDataUrl + '" class="profile-avatar" alt="" />'
+            : '<div class="profile-avatar" style="background:' + (p.brandColor || '#4f46e5') + ';">' + escHtml((p.name || 'ব').charAt(0)) + '</div>';
+
+          item.innerHTML =
+            '<div class="profile-meta">' +
+              avatarHtml +
+              '<div class="profile-text">' +
+                '<div class="profile-name">' + escHtml(p.name) + '</div>' +
+                '<div class="profile-sub">' + escHtml(p.handle || 'কোনো হ্যান্ডেল নেই') + '</div>' +
+              '</div>' +
+            '</div>' +
+            '<div class="profile-actions">' +
+              '<button type="button" class="btn btn-soft-accent btn-xs" data-use-brand="' + p.id + '">ব্যবহার</button>' +
+              '<button type="button" class="btn btn-soft-danger btn-xs" data-del-brand="' + p.id + '">মুছুন</button>' +
+            '</div>';
+
+          item.querySelector('[data-use-brand]').addEventListener('click', function () {
+            applyBrandProfile(p, false);
+          });
+          item.querySelector('[data-del-brand]').addEventListener('click', function () {
+            deleteBrandProfile(p.id);
+          });
+          wrap.appendChild(item);
+        });
+      }
+
+      async function saveCurrentDesign(title) {
+        const cleanTitle = (title || '').trim() || (state.headline.replace(/\*/g, '').split('\n')[0].slice(0, 36) || 'নতুন ফটোকার্ড');
+        renderCard();
+        const record = {
+          id: 'design_' + Date.now() + '_' + Math.floor(Math.random() * 999),
+          title: cleanTitle,
+          template: state.template,
+          templateLabel: TEMPLATE_LABELS[state.template] || state.template,
+          ratio: state.ratio,
+          thumbnailDataUrl: generateCanvasThumbnail(),
+          savedAt: Date.now(),
+          payload: serializeCurrentDesign()
+        };
+
+        try {
+          await storage.put('designs', record);
+          await refreshSavedDesignsUI();
+          showToast('"' + cleanTitle + '" ডিজাইন সেভ হয়েছে!', 'success');
+        } catch (err) {
+          showToast('ডিজাইন সেভ করা যায়নি: ' + err.message, 'error');
+        }
+      }
+
+      async function loadDesignRecord(record) {
+        if (!record || !record.payload) return;
+        const p = record.payload;
+        Object.keys(p).forEach(function (k) {
+          if (k === 'options' && Array.isArray(p.options)) state.options = p.options.slice();
+          else if (k in state) state[k] = p[k];
+        });
+
+        state.bgImage = await loadImageFromDataUrl(state.bgPhotoDataUrl);
+        state.logoImage = await loadImageFromDataUrl(state.logoDataUrl);
+
+        const photoBar = document.getElementById('photo-preview-bar');
+        if (state.bgImage) {
+          document.getElementById('photo-thumb').src = state.bgPhotoDataUrl;
+          document.getElementById('photo-filename').textContent = state.bgImageName || 'saved-photo.jpg';
+          photoBar.classList.add('visible');
+        } else {
+          photoBar.classList.remove('visible');
+        }
+        document.getElementById('btn-remove-logo').style.display = state.logoImage ? 'inline-flex' : 'none';
+
+        syncControlsFromState();
+        scheduleRender();
+        showToast('"' + record.title + '" লোড হয়েছে!', 'success');
+      }
+
+      async function duplicateDesignRecord(record) {
+        const copy = JSON.parse(JSON.stringify(record));
+        copy.id = 'design_' + Date.now() + '_' + Math.floor(Math.random() * 999);
+        copy.title = record.title + ' (কপি)';
+        copy.savedAt = Date.now();
+        await storage.put('designs', copy);
+        await refreshSavedDesignsUI();
+        showToast('ডিজাইন ডুপ্লিকেট হয়েছে!', 'info');
+      }
+
+      async function deleteDesignRecord(id) {
+        await storage.delete('designs', id);
+        await refreshSavedDesignsUI();
+        showToast('ডিজাইন মুছে ফেলা হয়েছে।', 'info');
+      }
+
+      async function refreshSavedDesignsUI() {
+        savedDesigns = await storage.getAll('designs');
+        savedDesigns.sort(function (a, b) { return (b.savedAt || 0) - (a.savedAt || 0); });
+
+        const badge = document.getElementById('saved-count-badge');
+        const totalLbl = document.getElementById('saved-total-label');
+        if (badge) {
+          badge.textContent = savedDesigns.length;
+          badge.style.display = savedDesigns.length > 0 ? 'inline-flex' : 'none';
+        }
+        if (totalLbl) totalLbl.textContent = toBnDigits(savedDesigns.length) + 'টি';
+
+        const listEl = document.getElementById('saved-designs-list');
+        if (!listEl) return;
+
+        if (!savedDesigns.length) {
+          listEl.innerHTML = '<div class="empty-state">এখনো কোনো ডিজাইন সেভ করা হয়নি।<br/>উপরের <strong>"ডিজাইন সেভ করুন"</strong> বাটনে ক্লিক করে প্রথম ড্রাফট সেভ করুন।</div>';
+          return;
+        }
+
+        listEl.innerHTML = '';
+        savedDesigns.forEach(function (rec) {
+          const card = document.createElement('div');
+          card.className = 'saved-card';
+          card.innerHTML =
+            '<img src="' + (rec.thumbnailDataUrl || '') + '" class="saved-thumb" alt="' + escHtml(rec.title) + '" />' +
+            '<div class="saved-info">' +
+              '<div>' +
+                '<h3 class="saved-title" title="' + escHtml(rec.title) + '">' + escHtml(rec.title) + '</h3>' +
+                '<div class="saved-meta-row">' +
+                  '<span class="saved-tpl-pill">' + escHtml(rec.templateLabel || rec.template) + '</span>' +
+                  '<span class="saved-time">' + escHtml(rec.ratio || '1:1') + ' • ' + escHtml(formatSavedTime(rec.savedAt)) + '</span>' +
+                '</div>' +
+              '</div>' +
+              '<div class="saved-actions">' +
+                '<button type="button" class="btn btn-primary btn-xs" data-act="load">লোড করুন</button>' +
+                '<button type="button" class="btn btn-soft-accent btn-xs" data-act="dup">ডুপ্লিকেট</button>' +
+                '<button type="button" class="btn btn-soft-danger btn-xs" data-act="del">মুছুন</button>' +
+              '</div>' +
+            '</div>';
+
+          card.querySelector('[data-act="load"]').addEventListener('click', function () { loadDesignRecord(rec); });
+          card.querySelector('[data-act="dup"]').addEventListener('click', function () { duplicateDesignRecord(rec); });
+          card.querySelector('[data-act="del"]').addEventListener('click', function () { deleteDesignRecord(rec.id); });
+          listEl.appendChild(card);
+        });
+      }
+
+      async function exportBackupJson() {
+        try {
+          const activeId = await storage.getMeta('activeBrandId');
+          const data = {
+            app: 'BanglaPhotoCardStudio',
+            version: 1,
+            exportedAt: new Date().toISOString(),
+            activeBrandId: activeId,
+            brandProfiles: brandProfiles,
+            designs: savedDesigns
+          };
+          const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'kothachitro-backup-' + new Date().toISOString().slice(0, 10) + '.json';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+          showToast('ব্যাকআপ ফাইল ডাউনলোড হয়েছে!', 'success');
+        } catch (err) {
+          showToast('ব্যাকআপ তৈরি ব্যর্থ হয়েছে: ' + err.message, 'error');
+        }
+      }
+
+      function restoreBackupJson(file) {
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = async function (ev) {
+          try {
+            const parsed = JSON.parse(ev.target.result);
+            if (!parsed || parsed.app !== 'BanglaPhotoCardStudio') {
+              showToast('সঠিক কথাচিত্র ব্যাকআপ ফাইল নির্বাচন করুন।', 'error');
+              return;
+            }
+            if (Array.isArray(parsed.brandProfiles)) {
+              for (let i = 0; i < parsed.brandProfiles.length; i++) {
+                await storage.put('brandProfiles', parsed.brandProfiles[i]);
+              }
+            }
+            if (Array.isArray(parsed.designs)) {
+              for (let i = 0; i < parsed.designs.length; i++) {
+                await storage.put('designs', parsed.designs[i]);
+              }
+            }
+            if (parsed.activeBrandId) {
+              await storage.put('meta', { key: 'activeBrandId', value: parsed.activeBrandId });
+            }
+            await refreshBrandProfilesUI();
+            await refreshSavedDesignsUI();
+            showToast('ব্যাকআপ সফলভাবে রিস্টোর হয়েছে!', 'success');
+          } catch (_) {
+            showToast('ব্যাকআপ ফাইলটি পড়া যায়নি।', 'error');
+          }
+        };
+        reader.readAsText(file);
+      }
+
+      function escHtml(str) {
+        return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      /* -----------------------------------------------------------------------
+       * 9. EXPORTS (PNG, JPG, WebP, CLIPBOARD) & FILE UPLOADS
+       * ----------------------------------------------------------------------- */
+      function downloadCard(format) {
+        try {
+          const canvas = document.getElementById('photocard-canvas');
+          const mime = format === 'jpg' ? 'image/jpeg' : (format === 'webp' ? 'image/webp' : 'image/png');
+          const dataUrl = canvas.toDataURL(mime, format === 'png' ? undefined : 0.94);
+          const a = document.createElement('a');
+          a.href = dataUrl;
+          a.download = 'kothachitro-' + state.template + '-' + state.ratio.replace(':', 'x') + '-' + Date.now() + '.' + format;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          showToast(format.toUpperCase() + ' (HD) ফটোকার্ড ডাউনলোড হয়েছে!', 'success');
+        } catch (err) {
+          showToast('এক্সপোর্ট এরর: ' + err.message, 'error');
+        }
+      }
+
+      function copyCardToClipboard() {
+        const canvas = document.getElementById('photocard-canvas');
+        try {
+          if (!navigator.clipboard || typeof ClipboardItem === 'undefined') {
+            showToast('এই ব্রাউজারে সরাসরি ছবি কপি সাপোর্ট করেনি — PNG (HD) ডাউনলোড করুন।', 'info');
+            return;
+          }
+          canvas.toBlob(function (blob) {
+            if (!blob) return;
+            navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })])
+              .then(function () { showToast('ফটোকার্ড ক্লিপবোর্ডে কপি হয়েছে!', 'success'); })
+              .catch(function () { showToast('ছবি কপি করা যায়নি — PNG (HD) বাটন ব্যবহার করুন।', 'info'); });
+          }, 'image/png');
+        } catch (_) {
+          showToast('ছবি কপি সাপোর্ট করেনি — PNG (HD) ডাউনলোড করুন।', 'info');
+        }
+      }
+
+      function handlePhotoUpload(file) {
+        if (!file || !file.type.startsWith('image/')) return;
+        const reader = new FileReader();
+        reader.onload = function (ev) {
+          const img = new Image();
+          img.onload = function () {
+            state.bgImage = img;
+            state.bgImageName = file.name;
+            // Store reasonably sized DataURL so IndexedDB & JSON backups stay crisp & fast
+            state.bgPhotoDataUrl = resizeImageToDataUrl(img, 1600, 'image/jpeg', 0.88);
+            if (isColorLight(state.bgColor1) && !isColorLight(state.textColor) && state.template !== 'statement-quote') {
+              state.textColor = '#ffffff';
+              state.highlightColor = '#facc15';
+            }
+            document.getElementById('photo-thumb').src = state.bgPhotoDataUrl;
+            document.getElementById('photo-filename').textContent = file.name;
+            document.getElementById('photo-preview-bar').classList.add('visible');
+            syncControlsFromState();
+            scheduleRender();
+            showToast('ছবি যুক্ত হয়েছে!', 'success');
+          };
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      }
+
+      function handleLogoUpload(file) {
+        if (!file || !file.type.startsWith('image/')) return;
+        const reader = new FileReader();
+        reader.onload = function (ev) {
+          const img = new Image();
+          img.onload = function () {
+            state.logoImage = img;
+            state.logoDataUrl = resizeImageToDataUrl(img, 300, 'image/png', 1);
+            document.getElementById('btn-remove-logo').style.display = 'inline-flex';
+            scheduleRender();
+            showToast('পেজ লোগো যুক্ত হয়েছে! স্থায়ী রাখতে "ব্র্যান্ড সেভ করুন" দিন।', 'success');
+          };
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      }
+
+      function handleLocalFontUpload(file) {
+        if (!file || typeof FontFace === 'undefined') return;
+        const clean = file.name.replace(/\.(ttf|otf|woff2?)$/i, '').trim() || 'CustomBangla';
+        const famId = 'LocalBangla_' + Date.now();
+        const reader = new FileReader();
+        reader.onload = function (ev) {
+          try {
+            const ff = new FontFace(famId, ev.target.result);
+            ff.load().then(function (loaded) {
+              document.fonts.add(loaded);
+              const sel = document.getElementById('sel-font');
+              const opt = document.createElement('option');
+              opt.value = "'" + famId + "', 'Noto Sans Bengali', sans-serif";
+              opt.textContent = clean + ' (Custom)';
+              sel.insertBefore(opt, sel.firstChild);
+              sel.value = opt.value;
+              state.fontFamily = opt.value;
+              document.getElementById('custom-font-status').textContent = '✓ লোড হয়েছে: ' + clean;
+              showToast('"' + clean + '" ফন্ট লোড হয়েছে!', 'success');
+              scheduleRender();
+            }).catch(function () {
+              showToast('ফন্ট ফাইলটি লোড করা যায়নি।', 'error');
+            });
+          } catch (_) {
+            showToast('ফন্ট লোডে সমস্যা হয়েছে।', 'error');
+          }
+        };
+        reader.readAsArrayBuffer(file);
+      }
+
+      /* -----------------------------------------------------------------------
+       * 10. UI SYNC, THEME GRID, SAMPLES & EVENT BINDING
+       * ----------------------------------------------------------------------- */
+      function buildThemeGrid() {
+        const grid = document.getElementById('theme-grid');
+        grid.innerHTML = '';
+        THEMES.forEach(function (th) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'theme-swatch' + (state.activeThemeId === th.id ? ' active' : '');
+          btn.setAttribute('data-theme-id', th.id);
+          btn.style.background = 'linear-gradient(135deg, ' + th.c1 + ', ' + th.c2 + ')';
+          btn.innerHTML = '<span>' + th.name + '</span>';
+          btn.addEventListener('click', function () { applyTheme(th.id); });
+          grid.appendChild(btn);
+        });
+      }
+
+      function applyTheme(themeId) {
+        const th = THEMES.find(function (t) { return t.id === themeId; });
+        if (!th) return;
+        state.activeThemeId = th.id;
+        state.bgColor1 = th.c1;
+        state.bgColor2 = th.c2;
+        if (!state.bgImage || state.template === 'statement-quote' || state.template === 'classic-news' || state.template === 'highlights') {
+          state.textColor = th.text;
+          state.highlightColor = th.hl;
+          state.brandColor = th.brand;
+        }
+        syncControlsFromState();
+        scheduleRender();
+      }
+
+      function applySample(key) {
+        const s = SAMPLES[key];
+        if (!s) return;
+        state.template = s.template;
+        state.badge = s.badge;
+        state.headline = s.headline;
+        state.subtext = s.subtext || '';
+        state.cta = s.cta || '';
+        if (s.points) state.points = s.points;
+        if (s.ticker) state.ticker = s.ticker;
+        if (s.options) state.options = s.options.slice();
+        state.align = s.align;
+        state.fontSize = s.fontSize;
+        state.lineHeight = s.lineHeight;
+        state.highlightStyle = s.highlightStyle;
+
+        applyTheme(s.theme);
+        document.querySelectorAll('.sample-chip').forEach(function (c) {
+          c.classList.toggle('active', c.getAttribute('data-sample') === key);
+        });
+        syncControlsFromState();
+        scheduleRender();
+      }
+
+      function syncControlsFromState() {
+        document.getElementById('inp-badge').value = state.badge;
+        document.getElementById('inp-headline').value = state.headline;
+        document.getElementById('inp-points').value = state.points;
+        document.getElementById('inp-subtext').value = state.subtext;
+        document.getElementById('inp-ticker').value = state.ticker;
+        document.getElementById('inp-cta').value = state.cta;
+        document.getElementById('inp-date').value = state.dateText;
+
+        document.getElementById('inp-opt-a').value = state.options[0] || '';
+        document.getElementById('inp-opt-b').value = state.options[1] || '';
+        document.getElementById('inp-opt-c').value = state.options[2] || '';
+        document.getElementById('inp-opt-d').value = state.options[3] || '';
+
+        // Conditional boxes per template
+        document.getElementById('box-highlights').classList.toggle('visible', state.template === 'highlights');
+        document.getElementById('box-quiz').classList.toggle('visible', state.template === 'quiz');
+        document.getElementById('box-ticker').classList.toggle('visible', state.template === 'breaking-news');
+        document.getElementById('box-portrait-shape').classList.toggle('visible', state.template === 'statement-quote');
+
+        // Context-aware label hints
+        const bLbl = document.getElementById('lbl-badge-text');
+        const sLbl = document.getElementById('lbl-subtext-text');
+        if (state.template === 'stat-update') bLbl.textContent = 'প্রধান স্ট্যাট / স্কোর (যেমন: ৯৫% বৃদ্ধি বা ৩-১ জয়)';
+        else bLbl.textContent = 'ক্যাটাগরি / ব্যাজ';
+        if (state.template === 'statement-quote') sLbl.textContent = 'বক্তার নাম ও পদবি';
+        else if (state.template === 'poetry') sLbl.textContent = 'কবি / লেখকের নাম';
+        else sLbl.textContent = 'সাব-হেডলাইন / সূত্র';
+
+        // Active template card & ratio pill
+        document.querySelectorAll('.template-card').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-template') === state.template);
+        });
+        document.querySelectorAll('.ratio-btn').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-ratio') === state.ratio);
+        });
+        document.querySelectorAll('.theme-swatch').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-theme-id') === state.activeThemeId);
+        });
+
+        // Photo & Typography sliders
+        document.getElementById('rng-zoom').value = state.zoom;
+        document.getElementById('val-zoom').textContent = state.zoom + '%';
+        document.getElementById('rng-posx').value = state.posX;
+        document.getElementById('val-posx').textContent = state.posX;
+        document.getElementById('rng-posy').value = state.posY;
+        document.getElementById('val-posy').textContent = state.posY;
+        document.getElementById('rng-overlay').value = state.overlay;
+        document.getElementById('val-overlay').textContent = state.overlay + '%';
+        document.getElementById('rng-blur').value = state.blur;
+        document.getElementById('val-blur').textContent = state.blur + 'px';
+        document.getElementById('rng-fontsize').value = state.fontSize;
+        document.getElementById('val-fontsize').textContent = state.fontSize + 'px';
+        document.getElementById('rng-lineheight').value = Math.round(state.lineHeight * 100);
+        document.getElementById('val-lineheight').textContent = state.lineHeight.toFixed(2);
+        document.getElementById('rng-logosize').value = state.logoSize;
+        document.getElementById('val-logosize').textContent = state.logoSize + 'px';
+
+        // Brand inputs
+        document.getElementById('inp-brand-name').value = state.brandName;
+        document.getElementById('inp-brand-handle').value = state.brandHandle;
+        document.getElementById('chk-date').checked = state.showDate;
+
+        // Segmented groups
+        document.querySelectorAll('#align-group .seg-btn').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-align') === state.align); });
+        document.querySelectorAll('#hlstyle-group .seg-btn').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-hlstyle') === state.highlightStyle); });
+        document.querySelectorAll('#logopos-group .seg-btn').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-logopos') === state.logoPosition); });
+        document.querySelectorAll('#portrait-shape-group .seg-btn').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-pshape') === state.portraitShape); });
+
+        // Colors
+        const cMap = [
+          ['clr-bg1', 'hex-bg1', state.bgColor1],
+          ['clr-bg2', 'hex-bg2', state.bgColor2],
+          ['clr-brand', 'hex-brand', state.brandColor],
+          ['clr-hl', 'hex-hl', state.highlightColor],
+          ['clr-text', 'hex-text', state.textColor]
+        ];
+        cMap.forEach(function (item) {
+          document.getElementById(item[0]).value = item[2];
+          document.getElementById(item[1]).textContent = item[2];
+        });
+        document.querySelectorAll('.swatch-dot').forEach(function (d) {
+          const target = d.getAttribute('data-target');
+          d.classList.toggle('active', String(state[target]).toLowerCase() === String(d.getAttribute('data-color')).toLowerCase());
+        });
+      }
+
+      function applyPreviewZoom() {
+        const c = document.getElementById('photocard-canvas');
+        const btn = document.getElementById('btn-pv-fit');
+        if (state.previewZoom === 1) {
+          c.style.transform = 'none';
+          btn.textContent = 'Fit';
+        } else {
+          c.style.transform = 'scale(' + state.previewZoom + ')';
+          btn.textContent = Math.round(state.previewZoom * 100) + '%';
+        }
+      }
+
+      function openSaveModal() {
+        const modal = document.getElementById('save-modal');
+        const inp = document.getElementById('inp-save-title');
+        const suggested = (TEMPLATE_LABELS[state.template] || '') + ' — ' + state.headline.replace(/\*/g, '').split('\n')[0].slice(0, 28);
+        inp.value = suggested.trim();
+        modal.classList.add('visible');
+        setTimeout(function () { inp.focus(); inp.select(); }, 40);
+      }
+
+      function closeSaveModal() {
+        document.getElementById('save-modal').classList.remove('visible');
+      }
+
+      function bindEvents() {
+        // Brand refresh
+        document.getElementById('brand-refresh').addEventListener('click', function (e) {
+          e.preventDefault();
+          window.location.reload();
+        });
+
+        // Theme toggle (App UI Light/Dark)
+        document.getElementById('btn-theme-toggle').addEventListener('click', function () {
+          const nextDark = document.documentElement.getAttribute('data-theme') !== 'dark';
+          document.documentElement.setAttribute('data-theme', nextDark ? 'dark' : 'light');
+          document.getElementById('icon-sun').style.display = nextDark ? 'block' : 'none';
+          document.getElementById('icon-moon').style.display = nextDark ? 'none' : 'block';
+          document.getElementById('themeColorMeta').setAttribute('content', nextDark ? '#0f172a' : '#4f46e5');
+        });
+
+        // Left sub-tabs
+        document.querySelectorAll('.editor-tab-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const tab = btn.getAttribute('data-etab');
+            document.querySelectorAll('.editor-tab-btn').forEach(function (b) { b.classList.toggle('active', b === btn); });
+            document.querySelectorAll('.editor-panel').forEach(function (p) { p.classList.toggle('active', p.id === 'etab-' + tab); });
+          });
+        });
+
+        // Sample presets
+        document.querySelectorAll('.sample-chip').forEach(function (btn) {
+          btn.addEventListener('click', function () { applySample(btn.getAttribute('data-sample')); });
+        });
+
+        // 8 Templates
+        document.querySelectorAll('.template-card').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.template = btn.getAttribute('data-template');
+            if (state.template === 'poetry') state.align = 'center';
+            syncControlsFromState();
+            scheduleRender();
+          });
+        });
+
+        // Text Inputs
+        [
+          ['inp-badge', 'badge'], ['inp-headline', 'headline'], ['inp-points', 'points'],
+          ['inp-subtext', 'subtext'], ['inp-ticker', 'ticker'], ['inp-cta', 'cta'],
+          ['inp-date', 'dateText'], ['inp-brand-name', 'brandName'], ['inp-brand-handle', 'brandHandle']
+        ].forEach(function (pair) {
+          document.getElementById(pair[0]).addEventListener('input', function (e) {
+            state[pair[1]] = e.target.value;
+            scheduleRender();
+          });
+        });
+
+        ['inp-opt-a', 'inp-opt-b', 'inp-opt-c', 'inp-opt-d'].forEach(function (id, idx) {
+          document.getElementById(id).addEventListener('input', function (e) {
+            state.options[idx] = e.target.value;
+            scheduleRender();
+          });
+        });
+
+        document.getElementById('btn-today-date').addEventListener('click', function () {
+          state.dateText = getTodayBanglaDate();
+          document.getElementById('inp-date').value = state.dateText;
+          scheduleRender();
+        });
+
+        // Photo Upload & Drag-Drop (Panel dropzone + Canvas stage)
+        document.getElementById('inp-bg-photo').addEventListener('change', function (e) {
+          if (e.target.files && e.target.files[0]) handlePhotoUpload(e.target.files[0]);
+          e.target.value = '';
+        });
+
+        const photoDropzone = document.getElementById('photo-dropzone');
+        if (photoDropzone) {
+          photoDropzone.addEventListener('dragover', function (e) {
+            e.preventDefault();
+            photoDropzone.classList.add('dragover');
+          });
+          photoDropzone.addEventListener('dragleave', function () {
+            photoDropzone.classList.remove('dragover');
+          });
+          photoDropzone.addEventListener('drop', function (e) {
+            e.preventDefault();
+            photoDropzone.classList.remove('dragover');
+            if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]) {
+              handlePhotoUpload(e.dataTransfer.files[0]);
+            }
+          });
+        }
+
+        const stageEl = document.getElementById('canvas-stage');
+        const stageOverlay = document.getElementById('stage-drop-overlay');
+        if (stageEl && stageOverlay) {
+          let stageDragCount = 0;
+          stageEl.addEventListener('dragenter', function (e) {
+            e.preventDefault();
+            stageDragCount++;
+            stageOverlay.classList.add('visible');
+          });
+          stageEl.addEventListener('dragover', function (e) {
+            e.preventDefault();
+          });
+          stageEl.addEventListener('dragleave', function () {
+            stageDragCount--;
+            if (stageDragCount <= 0) {
+              stageDragCount = 0;
+              stageOverlay.classList.remove('visible');
+            }
+          });
+          stageEl.addEventListener('drop', function (e) {
+            e.preventDefault();
+            stageDragCount = 0;
+            stageOverlay.classList.remove('visible');
+            if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]) {
+              handlePhotoUpload(e.dataTransfer.files[0]);
+            }
+          });
+        }
+
+        document.getElementById('btn-remove-photo').addEventListener('click', function () {
+          state.bgImage = null;
+          state.bgPhotoDataUrl = '';
+          state.bgImageName = '';
+          document.getElementById('photo-preview-bar').classList.remove('visible');
+          scheduleRender();
+          showToast('ব্যাকগ্রাউন্ড ছবি মুছে ফেলা হয়েছে।', 'info');
+        });
+
+        // Portrait Shape (Statement Quote)
+        document.querySelectorAll('#portrait-shape-group .seg-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.portraitShape = btn.getAttribute('data-pshape');
+            syncControlsFromState();
+            scheduleRender();
+          });
+        });
+
+        // Photo Adjustment Sliders & Reset
+        document.getElementById('btn-reset-photo-adj').addEventListener('click', function () {
+          state.zoom = 100;
+          state.posX = 0;
+          state.posY = 0;
+          state.overlay = 60;
+          state.blur = 0;
+          syncControlsFromState();
+          scheduleRender();
+        });
+
+        [
+          ['rng-zoom', 'zoom', 'val-zoom', '%'],
+          ['rng-posx', 'posX', 'val-posx', ''],
+          ['rng-posy', 'posY', 'val-posy', ''],
+          ['rng-overlay', 'overlay', 'val-overlay', '%'],
+          ['rng-blur', 'blur', 'val-blur', 'px'],
+          ['rng-fontsize', 'fontSize', 'val-fontsize', 'px'],
+          ['rng-logosize', 'logoSize', 'val-logosize', 'px']
+        ].forEach(function (cfg) {
+          document.getElementById(cfg[0]).addEventListener('input', function (e) {
+            const val = Number(e.target.value);
+            state[cfg[1]] = val;
+            document.getElementById(cfg[2]).textContent = val + cfg[3];
+            scheduleRender();
+          });
+        });
+
+        document.getElementById('rng-lineheight').addEventListener('input', function (e) {
+          state.lineHeight = Number(e.target.value) / 100;
+          document.getElementById('val-lineheight').textContent = state.lineHeight.toFixed(2);
+          scheduleRender();
+        });
+
+        // Custom Background Gradient Colors
+        document.getElementById('clr-bg1').addEventListener('input', function (e) {
+          state.bgColor1 = e.target.value;
+          state.activeThemeId = '';
+          document.getElementById('hex-bg1').textContent = e.target.value;
+          syncControlsFromState();
+          scheduleRender();
+        });
+
+        document.getElementById('clr-bg2').addEventListener('input', function (e) {
+          state.bgColor2 = e.target.value;
+          state.activeThemeId = '';
+          document.getElementById('hex-bg2').textContent = e.target.value;
+          syncControlsFromState();
+          scheduleRender();
+        });
+
+        // Brand Logo Upload & Remove
+        document.getElementById('inp-brand-logo').addEventListener('change', function (e) {
+          if (e.target.files && e.target.files[0]) handleLogoUpload(e.target.files[0]);
+          e.target.value = '';
+        });
+
+        document.getElementById('btn-remove-logo').addEventListener('click', function () {
+          state.logoImage = null;
+          state.logoDataUrl = '';
+          document.getElementById('btn-remove-logo').style.display = 'none';
+          scheduleRender();
+          showToast('পেজ লোগো মুছে ফেলা হয়েছে।', 'info');
+        });
+
+        // Logo Position & Date Toggle
+        document.querySelectorAll('#logopos-group .seg-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.logoPosition = btn.getAttribute('data-logopos');
+            syncControlsFromState();
+            scheduleRender();
+          });
+        });
+
+        document.getElementById('chk-date').addEventListener('change', function (e) {
+          state.showDate = e.target.checked;
+          scheduleRender();
+        });
+
+        // Save Brand Kit Buttons
+        document.getElementById('btn-save-brand').addEventListener('click', function () {
+          saveBrandProfile(false);
+        });
+        document.getElementById('btn-new-brand').addEventListener('click', function () {
+          saveBrandProfile(true);
+        });
+
+        // Font Selector & Local Font Uploader
+        document.getElementById('sel-font').addEventListener('change', function (e) {
+          state.fontFamily = e.target.value;
+          scheduleRender();
+        });
+
+        document.getElementById('inp-local-font').addEventListener('change', function (e) {
+          if (e.target.files && e.target.files[0]) handleLocalFontUpload(e.target.files[0]);
+          e.target.value = '';
+        });
+
+        // Alignment & Highlight Style
+        document.querySelectorAll('#align-group .seg-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.align = btn.getAttribute('data-align');
+            syncControlsFromState();
+            scheduleRender();
+          });
+        });
+
+        document.querySelectorAll('#hlstyle-group .seg-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.highlightStyle = btn.getAttribute('data-hlstyle');
+            syncControlsFromState();
+            scheduleRender();
+          });
+        });
+
+        // Brand, Highlight & Text Color Pickers + Swatch Dots
+        [
+          ['clr-brand', 'brandColor', 'hex-brand'],
+          ['clr-hl', 'highlightColor', 'hex-hl'],
+          ['clr-text', 'textColor', 'hex-text']
+        ].forEach(function (cfg) {
+          document.getElementById(cfg[0]).addEventListener('input', function (e) {
+            state[cfg[1]] = e.target.value;
+            document.getElementById(cfg[2]).textContent = e.target.value;
+            syncControlsFromState();
+            scheduleRender();
+          });
+        });
+
+        document.querySelectorAll('.swatch-dot').forEach(function (dot) {
+          dot.addEventListener('click', function () {
+            const target = dot.getAttribute('data-target');
+            const color = dot.getAttribute('data-color');
+            if (target && color) {
+              state[target] = color;
+              syncControlsFromState();
+              scheduleRender();
+            }
+          });
+        });
+
+        // Aspect Ratio Pills
+        document.querySelectorAll('.ratio-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.ratio = btn.getAttribute('data-ratio');
+            state.previewZoom = 1;
+            applyPreviewZoom();
+            syncControlsFromState();
+            scheduleRender();
+          });
+        });
+
+        // Preview Zoom Controls
+        document.getElementById('btn-pv-out').addEventListener('click', function () {
+          state.previewZoom = Math.max(0.5, Number((state.previewZoom - 0.15).toFixed(2)));
+          applyPreviewZoom();
+        });
+        document.getElementById('btn-pv-fit').addEventListener('click', function () {
+          state.previewZoom = 1;
+          applyPreviewZoom();
+        });
+        document.getElementById('btn-pv-in').addEventListener('click', function () {
+          state.previewZoom = Math.min(2.2, Number((state.previewZoom + 0.15).toFixed(2)));
+          applyPreviewZoom();
+        });
+
+        // Export & Clipboard Buttons
+        document.getElementById('btn-export-png').addEventListener('click', function () { downloadCard('png'); });
+        document.getElementById('btn-export-jpg').addEventListener('click', function () { downloadCard('jpg'); });
+        document.getElementById('btn-export-webp').addEventListener('click', function () { downloadCard('webp'); });
+        document.getElementById('btn-copy-img').addEventListener('click', copyCardToClipboard);
+
+        // Save Design Modal & JSON Backup/Restore
+        document.getElementById('btn-open-save-modal').addEventListener('click', openSaveModal);
+        document.getElementById('btn-save-design-tab').addEventListener('click', openSaveModal);
+        document.getElementById('btn-cancel-save').addEventListener('click', closeSaveModal);
+        document.getElementById('btn-confirm-save').addEventListener('click', function () {
+          const title = document.getElementById('inp-save-title').value;
+          closeSaveModal();
+          saveCurrentDesign(title);
+        });
+
+        const saveModal = document.getElementById('save-modal');
+        saveModal.addEventListener('click', function (e) {
+          if (e.target === saveModal) closeSaveModal();
+        });
+
+        document.getElementById('inp-save-title').addEventListener('keydown', function (e) {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            const title = e.target.value;
+            closeSaveModal();
+            saveCurrentDesign(title);
+          } else if (e.key === 'Escape') {
+            closeSaveModal();
+          }
+        });
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && saveModal.classList.contains('visible')) {
+            closeSaveModal();
+          }
+        });
+
+        document.getElementById('btn-backup-json').addEventListener('click', exportBackupJson);
+        document.getElementById('inp-restore-json').addEventListener('change', function (e) {
+          if (e.target.files && e.target.files[0]) restoreBackupJson(e.target.files[0]);
+          e.target.value = '';
+        });
+      }
+
+      /* -----------------------------------------------------------------------
+       * 11. PWA SERVICE WORKER, INSTALL PROMPT & APP INITIALIZATION
+       * ----------------------------------------------------------------------- */
+      function initPWA() {
+        // Register Service Worker for full offline capability on HTTPS / localhost
+        if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+          navigator.serviceWorker.register('./sw.js').catch(function (err) {
+            console.warn('[KothaChitro] Service Worker skipped:', err);
+          });
+        }
+
+        const installBtn = document.getElementById('btn-install-app');
+        const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+        const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+        let deferredPrompt = null;
+
+        if (!installBtn || isStandalone) return;
+
+        // Show install guide button on iOS Safari
+        if (isIOS) {
+          installBtn.style.display = 'inline-flex';
+        }
+
+        // Capture native install prompt on Android Chrome / Edge / Desktop
+        window.addEventListener('beforeinstallprompt', function (e) {
+          e.preventDefault();
+          deferredPrompt = e;
+          installBtn.style.display = 'inline-flex';
+        });
+
+        installBtn.addEventListener('click', function () {
+          if (deferredPrompt) {
+            deferredPrompt.prompt();
+            deferredPrompt.userChoice.then(function (choice) {
+              if (choice.outcome === 'accepted') {
+                installBtn.style.display = 'none';
+                showToast('কথাচিত্র অ্যাপটি ইনস্টল হচ্ছে...', 'success');
+              }
+              deferredPrompt = null;
+            });
+          } else if (isIOS) {
+            showToast('iPhone-এ ইনস্টল করতে Safari-র Share বাটনে ট্যাপ করে "Add to Home Screen" দিন।', 'info');
+          }
+        });
+
+        window.addEventListener('appinstalled', function () {
+          installBtn.style.display = 'none';
+          deferredPrompt = null;
+          showToast('কথাচিত্র অ্যাপ হিসেবে ইনস্টল হয়েছে!', 'success');
+        });
+      }
+
+      async function initApp() {
+        try {
+          await storage.init();
+          buildThemeGrid();
+          bindEvents();
+          await refreshBrandProfilesUI();
+          await refreshSavedDesignsUI();
+
+          // Auto-load saved active Brand Profile if available
+          const activeBrandId = await storage.getMeta('activeBrandId');
+          if (activeBrandId && brandProfiles.length) {
+            const found = brandProfiles.find(function (p) { return p.id === activeBrandId; });
+            if (found) {
+              await applyBrandProfile(found, true);
+            }
+          }
+
+          syncControlsFromState();
+          applyPreviewZoom();
+          renderCard();
+
+          if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(function () { scheduleRender(); });
+          }
+
+          initPWA();
+        } catch (err) {
+          console.error('[Bangla PhotoCard Studio] Init error:', err);
+          showToast('অ্যাপ লোড করতে সমস্যা হয়েছে: ' + (err.message || err), 'error');
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initApp);
+      } else {
+        initApp();
+      }
+    })();
+  </script>
+</body>
+</html>
