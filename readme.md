@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://thmahir.me/kothachitro" target="_blank">
+  <a href="https://thmahir.me/kothaChitro" target="_blank">
     <img src="./logo.svg" alt="KothaChitro Logo" width="96" height="96" />
   </a>
 
@@ -10,7 +10,7 @@
   </p>
 
   <p>
-    <a href="https://thmahir.me/kothachitro" target="_blank">
+    <a href="https://thmahir.me/kothaChitro" target="_blank">
       <img src="https://img.shields.io/badge/Live%20App-kothachitro.thmahir.me-4338ca?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live App" />
     </a>
     <img src="https://img.shields.io/badge/PWA%20Ready-Installable%20Offline%20App-10b981?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA Ready" />
