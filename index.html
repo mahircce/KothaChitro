@@ -1640,29 +1640,62 @@
 
             <!-- Typography & Local Font Uploader -->
             <div class="control-card">
-              <div class="control-card-title"><span>বাংলা ফন্ট ও টাইপোগ্রাফি</span></div>
+              <div class="control-card-title">
+                <span>বাংলা ফন্ট ও টাইপোগ্রাফি</span>
+                <button id="btn-sync-fonts" type="button" class="btn btn-xs btn-soft-accent" title="শিরোনামের ফন্টটি সব লেখায় প্রয়োগ করুন">সব এক ফন্টে</button>
+              </div>
 
               <div class="field-group">
-                <label for="sel-font" class="field-label">ফন্ট স্টাইল</label>
-                <select id="sel-font" class="select-input">
+                <label for="sel-font-headline" class="field-label">১. মূল শিরোনাম / বক্তব্য / কবিতার ফন্ট</label>
+                <select id="sel-font-headline" class="select-input">
                   <option value="'Noto Sans Bengali', 'Nirmala UI', 'Hind Siliguri', system-ui, sans-serif">মডার্ন বাংলা (Noto Sans / Nirmala)</option>
                   <option value="'Kalpurush', 'SolaimanLipi', 'Siyam Rupali', 'Nirmala UI', serif">এডিটোরিয়াল ক্লাসিক (Kalpurush / SolaimanLipi)</option>
                   <option value="'Hind Siliguri', 'Noto Sans Bengali', 'Segoe UI', system-ui, sans-serif">বোল্ড হেডলাইন (Hind Siliguri)</option>
+                  <option value="'SolaimanLipi', 'Kalpurush', 'Noto Sans Bengali', sans-serif">সোলাইমানলিপি (SolaimanLipi)</option>
                   <option value="'Noto Serif Bengali', 'Kalpurush', Georgia, serif">সাহিত্য / কবিতা (Serif Literary)</option>
                 </select>
               </div>
 
               <div class="field-group">
+                <label for="sel-font-subtext" class="field-label">২. সাব-হেডলাইন / পয়েন্টস / অপশন / বিবরণের ফন্ট</label>
+                <select id="sel-font-subtext" class="select-input">
+                  <option value="'Noto Sans Bengali', 'Nirmala UI', 'Hind Siliguri', system-ui, sans-serif">মডার্ন বাংলা (Noto Sans / Nirmala)</option>
+                  <option value="'Kalpurush', 'SolaimanLipi', 'Siyam Rupali', 'Nirmala UI', serif">এডিটোরিয়াল ক্লাসিক (Kalpurush / SolaimanLipi)</option>
+                  <option value="'Hind Siliguri', 'Noto Sans Bengali', 'Segoe UI', system-ui, sans-serif">বোল্ড হেডলাইন (Hind Siliguri)</option>
+                  <option value="'SolaimanLipi', 'Kalpurush', 'Noto Sans Bengali', sans-serif">সোলাইমানলিপি (SolaimanLipi)</option>
+                  <option value="'Noto Serif Bengali', 'Kalpurush', Georgia, serif">সাহিত্য / কবিতা (Serif Literary)</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="sel-font-meta" class="field-label">৩. ক্যাটাগরি ব্যাজ / তারিখ / ফুটার ব্র্যান্ডের ফন্ট</label>
+                <select id="sel-font-meta" class="select-input">
+                  <option value="'Noto Sans Bengali', 'Nirmala UI', 'Hind Siliguri', system-ui, sans-serif">মডার্ন বাংলা (Noto Sans / Nirmala)</option>
+                  <option value="'Kalpurush', 'SolaimanLipi', 'Siyam Rupali', 'Nirmala UI', serif">এডিটোরিয়াল ক্লাসিক (Kalpurush / SolaimanLipi)</option>
+                  <option value="'Hind Siliguri', 'Noto Sans Bengali', 'Segoe UI', system-ui, sans-serif">বোল্ড হেডলাইন (Hind Siliguri)</option>
+                  <option value="'SolaimanLipi', 'Kalpurush', 'Noto Sans Bengali', sans-serif">সোলাইমানলিপি (SolaimanLipi)</option>
+                  <option value="'Noto Serif Bengali', 'Kalpurush', Georgia, serif">সাহিত্য / কবিতা (Serif Literary)</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label">লোকাল বাংলা ফন্ট লোড করুন (কোথায় প্রয়োগ হবে?)</label>
+                <div class="segmented-group" id="font-target-group" style="margin-bottom:6px;">
+                  <button type="button" class="seg-btn active" data-ftarget="headline">শিরোনাম</button>
+                  <button type="button" class="seg-btn" data-ftarget="subtext">সাব-টাইটেল</button>
+                  <button type="button" class="seg-btn" data-ftarget="meta">ব্যাজ/ফুটার</button>
+                  <button type="button" class="seg-btn" data-ftarget="all">সব লেখায়</button>
+                </div>
                 <label for="inp-local-font" class="btn btn-soft-accent btn-sm" style="width:100%;">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                     <polyline points="17 8 12 3 7 8"></polyline>
                     <line x1="12" y1="3" x2="12" y2="15"></line>
                   </svg>
-                  <span>লোকাল বাংলা ফন্ট লোড করুন (.ttf / .otf / .woff2)</span>
+                  <span>ফন্ট ফাইল বেছে নিন (.ttf / .otf / .woff2)</span>
                 </label>
                 <input id="inp-local-font" type="file" accept=".ttf,.otf,.woff,.woff2" style="display:none;" />
-                <p id="custom-font-status" class="field-hint">Kalpurush, SolaimanLipi বা Li Ador Noirrit ফন্ট অফলাইনে সরাসরি ব্যবহার করুন।</p>
+                <p id="custom-font-status" class="field-hint">Kalpurush, SolaimanLipi বা Li Ador Noirrit ফন্ট লোড করলে ওপরের ৩টি মেনুতেই পাওয়া যাবে।</p>
               </div>
 
               <div class="slider-row">
@@ -1757,7 +1790,7 @@
 
           <!-- ==================== TAB 4: সেভ করা ==================== -->
           <div id="etab-saved" class="editor-panel">
-            <!-- Save & JSON Backup/Restore Controls -->
+            <!-- Save & Backup/Restore Controls -->
             <div class="control-card">
               <div class="control-card-title">
                 <span>ডিজাইন সেভ ও ব্যাকআপ (অফলাইন IndexedDB)</span>
@@ -2247,6 +2280,10 @@
 
         // Typography & Colors
         fontFamily: "'Noto Sans Bengali', 'Nirmala UI', 'Hind Siliguri', system-ui, sans-serif",
+        headlineFont: "'Noto Sans Bengali', 'Nirmala UI', 'Hind Siliguri', system-ui, sans-serif",
+        subtextFont: "'Noto Sans Bengali', 'Nirmala UI', 'Hind Siliguri', system-ui, sans-serif",
+        metaFont: "'Noto Sans Bengali', 'Nirmala UI', 'Hind Siliguri', system-ui, sans-serif",
+        uploadFontTarget: 'headline',
         fontSize: 64,
         lineHeight: 1.32,
         align: 'left',
@@ -2580,7 +2617,7 @@
           ctx.fill();
           const ch = (state.brandName.trim() || 'ব').charAt(0);
           ctx.fillStyle = isColorLight(state.brandColor) ? '#0f172a' : '#ffffff';
-          ctx.font = '800 ' + Math.round(size * 0.52) + 'px ' + state.fontFamily;
+          ctx.font = '800 ' + Math.round(size * 0.52) + 'px ' + state.metaFont;
           ctx.textAlign = 'center';
           ctx.textBaseline = 'middle';
           ctx.fillText(ch, x + size / 2, y + size / 2 + 2);
@@ -2592,7 +2629,7 @@
         if (!text || !text.trim()) return 0;
         const fs = Math.round((opts && opts.big ? 30 : 23) * scale);
         ctx.save();
-        ctx.font = '800 ' + fs + 'px ' + state.fontFamily;
+        ctx.font = '800 ' + fs + 'px ' + state.metaFont;
         const tw = ctx.measureText(text.trim()).width;
         const padX = Math.round((opts && opts.big ? 28 : 20) * scale);
         const dotGap = (opts && opts.liveDot) ? Math.round(22 * scale) : 0;
@@ -2682,11 +2719,11 @@
           const tx = lx - Math.round(15 * scale);
           ctx.textAlign = 'right';
           ctx.textBaseline = 'middle';
-          ctx.font = '800 ' + nameFs + 'px ' + state.fontFamily;
+          ctx.font = '800 ' + nameFs + 'px ' + state.metaFont;
           ctx.fillStyle = fgMain;
           ctx.fillText(state.brandName.trim() || 'কথাচিত্র', tx, metaStr ? y + barH * 0.37 : y + barH / 2, W * 0.48);
           if (metaStr) {
-            ctx.font = '600 ' + metaFs + 'px ' + state.fontFamily;
+            ctx.font = '600 ' + metaFs + 'px ' + state.metaFont;
             ctx.fillStyle = fgSub;
             ctx.fillText(metaStr, tx, y + barH * 0.69, W * 0.48);
           }
@@ -2703,11 +2740,11 @@
 
           ctx.textAlign = 'left';
           ctx.textBaseline = 'middle';
-          ctx.font = '800 ' + nameFs + 'px ' + state.fontFamily;
+          ctx.font = '800 ' + nameFs + 'px ' + state.metaFont;
           ctx.fillStyle = fgMain;
           ctx.fillText(state.brandName.trim() || 'কথাচিত্র', tx, metaStr ? y + barH * 0.37 : y + barH / 2, W * 0.5);
           if (metaStr) {
-            ctx.font = '600 ' + metaFs + 'px ' + state.fontFamily;
+            ctx.font = '600 ' + metaFs + 'px ' + state.metaFont;
             ctx.fillStyle = fgSub;
             ctx.fillText(metaStr, tx, y + barH * 0.69, W * 0.5);
           }
@@ -2722,7 +2759,7 @@
 
       function drawCtaPill(ctx, text, anchorX, barY, barH, scale, lightCard, alignRight, W) {
         const fs = Math.round(18 * scale);
-        ctx.font = '700 ' + fs + 'px ' + state.fontFamily;
+        ctx.font = '700 ' + fs + 'px ' + state.metaFont;
         const tw = ctx.measureText(text).width;
         const px = Math.round(16 * scale);
         const pw = Math.min(W * 0.33, tw + px * 2);
@@ -2800,7 +2837,7 @@
           if (state.showDate && state.dateText.trim()) {
             const dFs = Math.round(18 * scale);
             ctx.save();
-            ctx.font = '700 ' + dFs + 'px ' + state.fontFamily;
+            ctx.font = '700 ' + dFs + 'px ' + state.metaFont;
             const dtw = ctx.measureText(state.dateText.trim()).width;
             const dpx = Math.round(14 * scale);
             const dw = dtw + dpx * 2;
@@ -2825,9 +2862,9 @@
           const subMaxH = state.subtext.trim() ? Math.round(availH * 0.25) : 0;
           const headMaxH = Math.max(96, availH - badgeH - subMaxH - Math.round(44 * scale));
 
-          const headFit = fitRichBlock(ctx, state.headline, contentW, headMaxH, baseFS, state.lineHeight, '800', state.fontFamily, state.highlightStyle);
+          const headFit = fitRichBlock(ctx, state.headline, contentW, headMaxH, baseFS, state.lineHeight, '800', state.headlineFont, state.highlightStyle);
           const subFit = state.subtext.trim()
-            ? fitRichBlock(ctx, state.subtext, contentW, Math.max(42, subMaxH), subFS, 1.4, '500', state.fontFamily, 'text')
+            ? fitRichBlock(ctx, state.subtext, contentW, Math.max(42, subMaxH), subFS, 1.4, '500', state.subtextFont, 'text')
             : null;
 
           const blockH = (badgeH ? badgeH + Math.round(20 * scale) : 0) + headFit.totalH + (subFit ? Math.round(18 * scale) + subFit.totalH : 0);
@@ -2905,13 +2942,13 @@
           ctx.fill();
 
           ctx.fillStyle = '#ffffff';
-          ctx.font = '900 ' + Math.round(31 * scale) + 'px ' + state.fontFamily;
+          ctx.font = '900 ' + Math.round(31 * scale) + 'px ' + state.metaFont;
           ctx.textAlign = 'left';
           ctx.textBaseline = 'middle';
           ctx.fillText(state.badge.trim() || 'ব্রেকিং নিউজ', dotX + Math.round(24 * scale), dotY + 2, W * 0.56);
 
           if (state.showDate && state.dateText.trim()) {
-            ctx.font = '700 ' + Math.round(20 * scale) + 'px ' + state.fontFamily;
+            ctx.font = '700 ' + Math.round(20 * scale) + 'px ' + state.metaFont;
             ctx.fillStyle = '#fef08a';
             ctx.textAlign = 'right';
             ctx.fillText(state.dateText.trim(), W - padX, dotY + 1, W * 0.34);
@@ -2930,13 +2967,13 @@
           ctx.fillStyle = '#facc15';
           ctx.fillRect(0, tickerY, tagW, tickerH);
           ctx.fillStyle = '#0f172a';
-          ctx.font = '900 ' + Math.round(19 * scale) + 'px ' + state.fontFamily;
+          ctx.font = '900 ' + Math.round(19 * scale) + 'px ' + state.metaFont;
           ctx.textAlign = 'center';
           ctx.textBaseline = 'middle';
           ctx.fillText('আপডেট', tagW / 2, tickerY + tickerH / 2 + 1);
 
           ctx.fillStyle = '#ffffff';
-          ctx.font = '700 ' + Math.round(20 * scale) + 'px ' + state.fontFamily;
+          ctx.font = '700 ' + Math.round(20 * scale) + 'px ' + state.subtextFont;
           ctx.textAlign = 'left';
           ctx.fillText(state.ticker.trim() || 'বিস্তারিত আসছে... সরাসরি আপডেট পেতে সাথেই থাকুন', tagW + Math.round(18 * scale), tickerY + tickerH / 2 + 1, W - tagW - Math.round(36 * scale));
           ctx.restore();
@@ -2948,9 +2985,9 @@
           const subMaxH = state.subtext.trim() ? Math.round(availH * 0.22) : 0;
           const headMaxH = Math.max(120, availH - subMaxH - Math.round(34 * scale));
 
-          const headFit = fitRichBlock(ctx, state.headline, contentW, headMaxH, Math.round(baseFS * 1.08), state.lineHeight, '900', state.fontFamily, state.highlightStyle);
+          const headFit = fitRichBlock(ctx, state.headline, contentW, headMaxH, Math.round(baseFS * 1.08), state.lineHeight, '900', state.headlineFont, state.highlightStyle);
           const subFit = state.subtext.trim()
-            ? fitRichBlock(ctx, state.subtext, contentW, Math.max(40, subMaxH), subFS, 1.38, '600', state.fontFamily, 'text')
+            ? fitRichBlock(ctx, state.subtext, contentW, Math.max(40, subMaxH), subFS, 1.38, '600', state.subtextFont, 'text')
             : null;
 
           const totalH = headFit.totalH + Math.round(18 * scale) + (subFit ? subFit.totalH + Math.round(16 * scale) : 0);
@@ -3006,12 +3043,28 @@
             ctx.fillRect(0, 0, W, headerH);
           }
 
-          // Header Badge + Main Title
-          let hY = Math.round(28 * scale);
-          const bh = drawBadgeRibbon(ctx, state.badge.trim() || 'মূল হাইলাইটস', padX, hY, scale * 0.92, state.align, contentW, state.brandColor, { pill: true });
-          hY += bh + Math.round(14 * scale);
+          // Header Badge + Main Title + Sub-headline (Vertically balanced inside headerH)
+          const headPadTop = Math.round(24 * scale);
+          const headPadBot = Math.round(16 * scale);
+          const hAvail = Math.max(100, headerH - headPadTop - headPadBot);
+          const badgeEstH = Math.round(44 * scale * 0.92);
+          const hasSub = Boolean(state.subtext && state.subtext.trim());
+          const subReserveH = hasSub ? Math.round(hAvail * 0.28) : 0;
+          const titleGap = Math.round(14 * scale);
+          const subGap = Math.round(10 * scale);
+          const titleMaxH = Math.max(48, hAvail - badgeEstH - titleGap - (hasSub ? subReserveH + subGap : 0));
 
-          const titleFit = fitRichBlock(ctx, state.headline, contentW, Math.max(54, headerH - hY - Math.round(14 * scale)), Math.round(baseFS * 0.84), 1.28, '800', state.fontFamily, state.highlightStyle);
+          const titleFit = fitRichBlock(ctx, state.headline, contentW, titleMaxH, Math.round(baseFS * 0.84), 1.28, '800', state.headlineFont, state.highlightStyle);
+          const subFit = hasSub
+            ? fitRichBlock(ctx, state.subtext, contentW, Math.max(30, subReserveH), Math.round(22 * scale), 1.36, '600', state.subtextFont, 'text')
+            : null;
+
+          const totalHeadH = badgeEstH + titleGap + titleFit.totalH + (subFit ? subGap + subFit.totalH : 0);
+          let hY = headPadTop + Math.max(0, (hAvail - totalHeadH) / 2);
+
+          const bh = drawBadgeRibbon(ctx, state.badge.trim() || 'মূল হাইলাইটস', padX, hY, scale * 0.92, state.align, contentW, state.brandColor, { pill: true });
+          hY += bh + titleGap;
+
           ctx.font = titleFit.fontSpec;
           drawRichLines(ctx, titleFit.lines, padX, hY, contentW, titleFit.size, titleFit.lhPx, state.align, {
             textColor: state.bgImage ? '#ffffff' : state.textColor,
@@ -3019,6 +3072,17 @@
             highlightStyle: state.highlightStyle,
             shadow: state.bgImage || !lightCard
           });
+
+          if (subFit) {
+            ctx.font = subFit.fontSpec;
+            drawRichLines(ctx, subFit.lines, padX, hY + titleFit.totalH + subGap, contentW, subFit.size, subFit.lhPx, state.align, {
+              textColor: state.bgImage ? 'rgba(241, 245, 249, 0.9)' : subCol,
+              highlightColor: state.highlightColor,
+              highlightStyle: 'text',
+              shadow: state.bgImage || !lightCard,
+              shadowBlur: 6
+            });
+          }
 
           // Sleek Body Panel with Numbered/Bulleted Highlight Rows (2 to 5 points)
           const rawPoints = String(state.points || '').split(/\r?\n/).map(function (s) { return s.trim(); }).filter(Boolean).slice(0, 5);
@@ -3057,7 +3121,7 @@
             ctx.shadowColor = 'transparent';
 
             ctx.fillStyle = isColorLight(state.brandColor) ? '#0f172a' : '#ffffff';
-            ctx.font = '800 ' + Math.round(numSz * 0.54) + 'px ' + state.fontFamily;
+            ctx.font = '800 ' + Math.round(numSz * 0.54) + 'px ' + state.metaFont;
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
             ctx.fillText(toBnDigits(idx + 1), nx + numSz / 2, ny + numSz / 2 + 1);
@@ -3065,7 +3129,7 @@
             // Point text with inline *highlight*
             const tx = nx + numSz + Math.round(18 * scale);
             const tw = contentW - (tx - padX) - Math.round(18 * scale);
-            const pFit = fitRichBlock(ctx, pt, tw, rowH - Math.round(14 * scale), Math.round(28 * scale), 1.3, '700', state.fontFamily, state.highlightStyle);
+            const pFit = fitRichBlock(ctx, pt, tw, rowH - Math.round(14 * scale), Math.round(28 * scale), 1.3, '700', state.subtextFont, state.highlightStyle);
             ctx.font = pFit.fontSpec;
             drawRichLines(ctx, pFit.lines, tx, ry + (rowH - pFit.totalH) / 2, tw, pFit.size, pFit.lhPx, 'left', {
               textColor: state.textColor,
@@ -3111,7 +3175,7 @@
               qy += bh + Math.round(14 * scale);
             }
 
-            const qFit = fitRichBlock(ctx, '“' + state.headline + '”', qw, Math.max(90, innerBottom - qy - Math.round(64 * scale)), Math.round(baseFS * 0.9), state.lineHeight, '800', state.fontFamily, state.highlightStyle);
+            const qFit = fitRichBlock(ctx, '“' + state.headline + '”', qw, Math.max(90, innerBottom - qy - Math.round(64 * scale)), Math.round(baseFS * 0.9), state.lineHeight, '800', state.headlineFont, state.highlightStyle);
             ctx.font = qFit.fontSpec;
             drawRichLines(ctx, qFit.lines, qx, qy, qw, qFit.size, qFit.lhPx, state.align, {
               textColor: state.textColor, highlightColor: state.highlightColor, highlightStyle: state.highlightStyle, shadow: !lightCard
@@ -3121,7 +3185,7 @@
               const sy = qy + qFit.totalH + Math.round(18 * scale);
               ctx.fillStyle = state.highlightColor;
               ctx.fillRect(qx, sy, Math.round(64 * scale), 4);
-              const sFit = fitRichBlock(ctx, state.subtext, qw, Math.round(52 * scale), Math.round(23 * scale), 1.35, '700', state.fontFamily, 'text');
+              const sFit = fitRichBlock(ctx, state.subtext, qw, Math.round(52 * scale), Math.round(23 * scale), 1.35, '700', state.subtextFont, 'text');
               ctx.font = sFit.fontSpec;
               drawRichLines(ctx, sFit.lines, qx, sy + Math.round(12 * scale), qw, sFit.size, sFit.lhPx, state.align, {
                 textColor: subCol, highlightColor: state.highlightColor, highlightStyle: 'text', shadow: false
@@ -3153,7 +3217,7 @@
 
             const speakerH = state.subtext.trim() ? Math.round(74 * scale) : 0;
             const headMaxH = Math.max(96, innerBottom - curY - speakerH - Math.round(18 * scale));
-            const qFit = fitRichBlock(ctx, state.headline, innerW, headMaxH, baseFS, state.lineHeight, '800', state.fontFamily, state.highlightStyle);
+            const qFit = fitRichBlock(ctx, state.headline, innerW, headMaxH, baseFS, state.lineHeight, '800', state.headlineFont, state.highlightStyle);
             ctx.font = qFit.fontSpec;
             drawRichLines(ctx, qFit.lines, innerPad, curY, innerW, qFit.size, qFit.lhPx, state.align, {
               textColor: state.textColor, highlightColor: state.highlightColor, highlightStyle: state.highlightStyle, shadow: !lightCard
@@ -3166,7 +3230,7 @@
               drawRoundRect(ctx, W / 2 - barW / 2, curY, barW, 4, 2);
               ctx.fill();
 
-              const sFit = fitRichBlock(ctx, state.subtext, innerW, Math.round(58 * scale), Math.round(26 * scale), 1.35, '700', state.fontFamily, 'text');
+              const sFit = fitRichBlock(ctx, state.subtext, innerW, Math.round(58 * scale), Math.round(26 * scale), 1.35, '700', state.subtextFont, 'text');
               ctx.font = sFit.fontSpec;
               drawRichLines(ctx, sFit.lines, innerPad, curY + Math.round(14 * scale), innerW, sFit.size, sFit.lhPx, 'center', {
                 textColor: subCol, highlightColor: state.highlightColor, highlightStyle: 'text', shadow: false
@@ -3192,7 +3256,7 @@
           const statText = state.badge.trim() || '৯৫% বৃদ্ধি';
           const statFs = Math.round(78 * scale);
           ctx.save();
-          ctx.font = '900 ' + statFs + 'px ' + state.fontFamily;
+          ctx.font = '900 ' + statFs + 'px ' + state.metaFont;
           const stw = ctx.measureText(statText).width;
           const stPadX = Math.round(44 * scale);
           const stBoxW = Math.min(contentW, stw + stPadX * 2);
@@ -3200,9 +3264,9 @@
 
           const subMaxH = state.subtext.trim() ? Math.round(availH * 0.2) : 0;
           const headMaxH = Math.max(100, availH - stBoxH - subMaxH - Math.round(64 * scale));
-          const headFit = fitRichBlock(ctx, state.headline, contentW, headMaxH, baseFS, state.lineHeight, '800', state.fontFamily, state.highlightStyle);
+          const headFit = fitRichBlock(ctx, state.headline, contentW, headMaxH, baseFS, state.lineHeight, '800', state.headlineFont, state.highlightStyle);
           const subFit = state.subtext.trim()
-            ? fitRichBlock(ctx, state.subtext, contentW, Math.max(40, subMaxH), subFS, 1.4, '500', state.fontFamily, 'text')
+            ? fitRichBlock(ctx, state.subtext, contentW, Math.max(40, subMaxH), subFS, 1.4, '500', state.subtextFont, 'text')
             : null;
 
           const blockH = stBoxH + Math.round(32 * scale) + headFit.totalH + (subFit ? Math.round(20 * scale) + subFit.totalH : 0);
@@ -3271,9 +3335,9 @@
           const subMaxH = state.subtext.trim() ? Math.round(availH * 0.26) : 0;
           const headMaxH = Math.max(96, availH - badgeH - subMaxH - Math.round(54 * scale));
 
-          const headFit = fitRichBlock(ctx, state.headline, contentW, headMaxH, baseFS, state.lineHeight, '800', state.fontFamily, state.highlightStyle);
+          const headFit = fitRichBlock(ctx, state.headline, contentW, headMaxH, baseFS, state.lineHeight, '800', state.headlineFont, state.highlightStyle);
           const subFit = state.subtext.trim()
-            ? fitRichBlock(ctx, state.subtext, contentW * 0.94, Math.max(42, subMaxH), subFS, 1.42, '500', state.fontFamily, 'text')
+            ? fitRichBlock(ctx, state.subtext, contentW * 0.94, Math.max(42, subMaxH), subFS, 1.42, '500', state.subtextFont, 'text')
             : null;
 
           const blockH = badgeH + Math.round(22 * scale) + headFit.totalH + Math.round(22 * scale) + (subFit ? subFit.totalH + Math.round(16 * scale) : 0);
@@ -3343,7 +3407,7 @@
           ctx.restore();
 
           const qPad = Math.round(28 * scale);
-          const qFit = fitRichBlock(ctx, state.headline, contentW - qPad * 2, qCardH - Math.round(36 * scale), Math.round(baseFS * 0.9), state.lineHeight, '800', state.fontFamily, state.highlightStyle);
+          const qFit = fitRichBlock(ctx, state.headline, contentW - qPad * 2, qCardH - Math.round(36 * scale), Math.round(baseFS * 0.9), state.lineHeight, '800', state.headlineFont, state.highlightStyle);
           ctx.font = qFit.fontSpec;
           drawRichLines(ctx, qFit.lines, padX + qPad, curY + (qCardH - qFit.totalH) / 2, contentW - qPad * 2, qFit.size, qFit.lhPx, state.align, {
             textColor: state.textColor, highlightColor: state.highlightColor, highlightStyle: state.highlightStyle, shadow: !lightCard || Boolean(state.bgImage), shadowBlur: 8
@@ -3375,14 +3439,14 @@
             ctx.fill();
 
             ctx.fillStyle = isColorLight(state.brandColor) ? '#0f172a' : '#ffffff';
-            ctx.font = '800 ' + Math.round(lSz * 0.56) + 'px ' + state.fontFamily;
+            ctx.font = '800 ' + Math.round(lSz * 0.56) + 'px ' + state.metaFont;
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
             ctx.fillText(letters[i], lx + lSz / 2, ly + lSz / 2 + 2);
 
             const otx = lx + lSz + Math.round(15 * scale);
             const otw = optW - (otx - ox) - Math.round(14 * scale);
-            const oFit = fitRichBlock(ctx, (state.options[i] || '—').trim(), otw, optRowH - Math.round(14 * scale), Math.round(29 * scale), 1.25, '700', state.fontFamily, 'text');
+            const oFit = fitRichBlock(ctx, (state.options[i] || '—').trim(), otw, optRowH - Math.round(14 * scale), Math.round(29 * scale), 1.25, '700', state.subtextFont, 'text');
             ctx.font = oFit.fontSpec;
             drawRichLines(ctx, oFit.lines, otx, oy + (optRowH - oFit.totalH) / 2, otw, oFit.size, oFit.lhPx, 'left', {
               textColor: state.textColor, highlightColor: state.highlightColor, highlightStyle: 'text', shadow: false
@@ -3393,7 +3457,7 @@
           curY += gridH + Math.round(12 * scale);
           if (state.subtext.trim() && curY + Math.round(22 * scale) <= qBottom + 8) {
             ctx.save();
-            ctx.font = '600 ' + Math.round(21 * scale) + 'px ' + state.fontFamily;
+            ctx.font = '600 ' + Math.round(21 * scale) + 'px ' + state.subtextFont;
             ctx.fillStyle = subCol;
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
@@ -3437,7 +3501,7 @@
           const sigH = state.subtext.trim() ? Math.round(64 * scale) : 0;
           const headMaxH = Math.max(100, availH - badgeH - ornH - sigH - Math.round(38 * scale));
 
-          const headFit = fitRichBlock(ctx, state.headline, pW, headMaxH, baseFS, Math.max(1.36, state.lineHeight), '700', state.fontFamily, state.highlightStyle);
+          const headFit = fitRichBlock(ctx, state.headline, pW, headMaxH, baseFS, Math.max(1.36, state.lineHeight), '700', state.headlineFont, state.highlightStyle);
           const totalH = (badgeH ? badgeH + Math.round(18 * scale) : 0) + ornH + headFit.totalH + (sigH ? Math.round(24 * scale) + sigH : 0);
           let curY = pTop + Math.max(0, (availH - totalH) / 2);
 
@@ -3471,7 +3535,7 @@
           curY += headFit.totalH + Math.round(24 * scale);
 
           if (state.subtext.trim()) {
-            const sFit = fitRichBlock(ctx, state.subtext, pW, Math.round(54 * scale), Math.round(28 * scale), 1.35, '700', state.fontFamily, 'text');
+            const sFit = fitRichBlock(ctx, state.subtext, pW, Math.round(54 * scale), Math.round(28 * scale), 1.35, '700', state.subtextFont, 'text');
             ctx.font = sFit.fontSpec;
             drawRichLines(ctx, sFit.lines, pPad, curY, pW, sFit.size, sFit.lhPx, state.align, {
               textColor: subCol, highlightColor: state.highlightColor, highlightStyle: 'text', shadow: false
@@ -3562,7 +3626,10 @@
           bgColor1: state.bgColor1,
           bgColor2: state.bgColor2,
           activeThemeId: state.activeThemeId,
-          fontFamily: state.fontFamily,
+          fontFamily: state.headlineFont,
+          headlineFont: state.headlineFont,
+          subtextFont: state.subtextFont,
+          metaFont: state.metaFont,
           fontSize: state.fontSize,
           lineHeight: state.lineHeight,
           align: state.align,
@@ -3607,6 +3674,9 @@
           logoPosition: state.logoPosition,
           logoSize: state.logoSize,
           showDate: state.showDate,
+          headlineFont: state.headlineFont,
+          subtextFont: state.subtextFont,
+          metaFont: state.metaFont,
           updatedAt: Date.now()
         };
 
@@ -3631,6 +3701,10 @@
         state.logoPosition = profile.logoPosition || 'bottom-left';
         state.logoSize = Number(profile.logoSize) || 64;
         state.showDate = typeof profile.showDate === 'boolean' ? profile.showDate : true;
+        if (profile.headlineFont) state.headlineFont = profile.headlineFont;
+        if (profile.subtextFont) state.subtextFont = profile.subtextFont;
+        if (profile.metaFont) state.metaFont = profile.metaFont;
+        state.fontFamily = state.headlineFont;
         state.logoDataUrl = profile.logoDataUrl || '';
         state.logoImage = await loadImageFromDataUrl(state.logoDataUrl);
 
@@ -3727,6 +3801,12 @@
           if (k === 'options' && Array.isArray(p.options)) state.options = p.options.slice();
           else if (k in state) state[k] = p[k];
         });
+
+        // Backward compatibility for older saved drafts that only stored fontFamily
+        if (!p.headlineFont && p.fontFamily) state.headlineFont = p.fontFamily;
+        if (!p.subtextFont && p.fontFamily) state.subtextFont = p.fontFamily;
+        if (!p.metaFont && p.fontFamily) state.metaFont = p.fontFamily;
+        state.fontFamily = state.headlineFont;
 
         state.bgImage = await loadImageFromDataUrl(state.bgPhotoDataUrl);
         state.logoImage = await loadImageFromDataUrl(state.logoDataUrl);
@@ -3919,7 +3999,6 @@
           img.onload = function () {
             state.bgImage = img;
             state.bgImageName = file.name;
-            // Store reasonably sized DataURL so IndexedDB & JSON backups stay crisp & fast
             state.bgPhotoDataUrl = resizeImageToDataUrl(img, 1600, 'image/jpeg', 0.88);
             if (isColorLight(state.bgColor1) && !isColorLight(state.textColor) && state.template !== 'statement-quote') {
               state.textColor = '#ffffff';
@@ -3958,21 +4037,40 @@
         if (!file || typeof FontFace === 'undefined') return;
         const clean = file.name.replace(/\.(ttf|otf|woff2?)$/i, '').trim() || 'CustomBangla';
         const famId = 'LocalBangla_' + Date.now();
+        const fontVal = "'" + famId + "', 'Noto Sans Bengali', sans-serif";
         const reader = new FileReader();
         reader.onload = function (ev) {
           try {
             const ff = new FontFace(famId, ev.target.result);
             ff.load().then(function (loaded) {
               document.fonts.add(loaded);
-              const sel = document.getElementById('sel-font');
-              const opt = document.createElement('option');
-              opt.value = "'" + famId + "', 'Noto Sans Bengali', sans-serif";
-              opt.textContent = clean + ' (Custom)';
-              sel.insertBefore(opt, sel.firstChild);
-              sel.value = opt.value;
-              state.fontFamily = opt.value;
-              document.getElementById('custom-font-status').textContent = '✓ লোড হয়েছে: ' + clean;
-              showToast('"' + clean + '" ফন্ট লোড হয়েছে!', 'success');
+
+              // Add newly uploaded custom font to all 3 font dropdowns
+              ['sel-font-headline', 'sel-font-subtext', 'sel-font-meta'].forEach(function (selId) {
+                const sel = document.getElementById(selId);
+                if (!sel) return;
+                const opt = document.createElement('option');
+                opt.value = fontVal;
+                opt.textContent = clean + ' (Custom)';
+                sel.insertBefore(opt, sel.firstChild);
+              });
+
+              const target = state.uploadFontTarget || 'headline';
+              if (target === 'headline' || target === 'all') {
+                state.headlineFont = fontVal;
+                state.fontFamily = fontVal;
+              }
+              if (target === 'subtext' || target === 'all') {
+                state.subtextFont = fontVal;
+              }
+              if (target === 'meta' || target === 'all') {
+                state.metaFont = fontVal;
+              }
+
+              const targetLabels = { headline: 'শিরোনামে', subtext: 'সাব-টাইটেলে', meta: 'ব্যাজ ও ফুটারে', all: 'সব লেখায়' };
+              document.getElementById('custom-font-status').textContent = '✓ লোড হয়েছে: ' + clean + ' (' + (targetLabels[target] || 'শিরোনামে') + ' যুক্ত)';
+              syncControlsFromState();
+              showToast('"' + clean + '" ফন্ট ' + (targetLabels[target] || 'শিরোনামে') + ' যুক্ত হয়েছে!', 'success');
               scheduleRender();
             }).catch(function () {
               showToast('ফন্ট ফাইলটি লোড করা যায়নি।', 'error');
@@ -3982,6 +4080,13 @@
           }
         };
         reader.readAsArrayBuffer(file);
+      }
+
+      function syncFontSelect(selId, fontVal) {
+        const sel = document.getElementById(selId);
+        if (!sel) return;
+        const exists = Array.from(sel.options).some(function (o) { return o.value === fontVal; });
+        if (exists) sel.value = fontVal;
       }
 
       /* -----------------------------------------------------------------------
@@ -4103,6 +4208,14 @@
         document.getElementById('inp-brand-name').value = state.brandName;
         document.getElementById('inp-brand-handle').value = state.brandHandle;
         document.getElementById('chk-date').checked = state.showDate;
+
+        // Separate Font Dropdowns
+        syncFontSelect('sel-font-headline', state.headlineFont);
+        syncFontSelect('sel-font-subtext', state.subtextFont);
+        syncFontSelect('sel-font-meta', state.metaFont);
+        document.querySelectorAll('#font-target-group .seg-btn').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-ftarget') === state.uploadFontTarget);
+        });
 
         // Segmented groups
         document.querySelectorAll('#align-group .seg-btn').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-align') === state.align); });
@@ -4300,6 +4413,7 @@
           scheduleRender();
         });
 
+        // Photo, Typography & Logo Sliders
         [
           ['rng-zoom', 'zoom', 'val-zoom', '%'],
           ['rng-posx', 'posX', 'val-posx', ''],
@@ -4309,10 +4423,12 @@
           ['rng-fontsize', 'fontSize', 'val-fontsize', 'px'],
           ['rng-logosize', 'logoSize', 'val-logosize', 'px']
         ].forEach(function (cfg) {
-          document.getElementById(cfg[0]).addEventListener('input', function (e) {
-            const val = Number(e.target.value);
-            state[cfg[1]] = val;
-            document.getElementById(cfg[2]).textContent = val + cfg[3];
+          const inp = document.getElementById(cfg[0]);
+          if (!inp) return;
+          inp.addEventListener('input', function (e) {
+            state[cfg[1]] = Number(e.target.value);
+            const valEl = document.getElementById(cfg[2]);
+            if (valEl) valEl.textContent = state[cfg[1]] + cfg[3];
             scheduleRender();
           });
         });
@@ -4323,24 +4439,7 @@
           scheduleRender();
         });
 
-        // Custom Background Gradient Colors
-        document.getElementById('clr-bg1').addEventListener('input', function (e) {
-          state.bgColor1 = e.target.value;
-          state.activeThemeId = '';
-          document.getElementById('hex-bg1').textContent = e.target.value;
-          syncControlsFromState();
-          scheduleRender();
-        });
-
-        document.getElementById('clr-bg2').addEventListener('input', function (e) {
-          state.bgColor2 = e.target.value;
-          state.activeThemeId = '';
-          document.getElementById('hex-bg2').textContent = e.target.value;
-          syncControlsFromState();
-          scheduleRender();
-        });
-
-        // Brand Logo Upload & Remove
+        // Brand Logo Upload & Removal
         document.getElementById('inp-brand-logo').addEventListener('change', function (e) {
           if (e.target.files && e.target.files[0]) handleLogoUpload(e.target.files[0]);
           e.target.value = '';
@@ -4354,7 +4453,7 @@
           showToast('পেজ লোগো মুছে ফেলা হয়েছে।', 'info');
         });
 
-        // Logo Position & Date Toggle
+        // Logo Position & Show Date Toggle
         document.querySelectorAll('#logopos-group .seg-btn').forEach(function (btn) {
           btn.addEventListener('click', function () {
             state.logoPosition = btn.getAttribute('data-logopos');
@@ -4364,11 +4463,11 @@
         });
 
         document.getElementById('chk-date').addEventListener('change', function (e) {
-          state.showDate = e.target.checked;
+          state.showDate = Boolean(e.target.checked);
           scheduleRender();
         });
 
-        // Save Brand Kit Buttons
+        // Save / New Brand Profile Buttons
         document.getElementById('btn-save-brand').addEventListener('click', function () {
           saveBrandProfile(false);
         });
@@ -4376,10 +4475,37 @@
           saveBrandProfile(true);
         });
 
-        // Font Selector & Local Font Uploader
-        document.getElementById('sel-font').addEventListener('change', function (e) {
+        // Separate Font Selectors (Headline, Subtext/Points/Options, Meta/Badge/Footer)
+        document.getElementById('sel-font-headline').addEventListener('change', function (e) {
+          state.headlineFont = e.target.value;
           state.fontFamily = e.target.value;
           scheduleRender();
+        });
+        document.getElementById('sel-font-subtext').addEventListener('change', function (e) {
+          state.subtextFont = e.target.value;
+          scheduleRender();
+        });
+        document.getElementById('sel-font-meta').addEventListener('change', function (e) {
+          state.metaFont = e.target.value;
+          scheduleRender();
+        });
+
+        // Sync All Fonts to Headline Font
+        document.getElementById('btn-sync-fonts').addEventListener('click', function () {
+          state.subtextFont = state.headlineFont;
+          state.metaFont = state.headlineFont;
+          state.fontFamily = state.headlineFont;
+          syncControlsFromState();
+          scheduleRender();
+          showToast('শিরোনামের ফন্টটি সব লেখায় প্রয়োগ করা হয়েছে!', 'info');
+        });
+
+        // Custom Local Font Target Selector & File Upload
+        document.querySelectorAll('#font-target-group .seg-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.uploadFontTarget = btn.getAttribute('data-ftarget');
+            syncControlsFromState();
+          });
         });
 
         document.getElementById('inp-local-font').addEventListener('change', function (e) {
@@ -4387,7 +4513,7 @@
           e.target.value = '';
         });
 
-        // Alignment & Highlight Style
+        // Text Alignment & Inline Highlight Style
         document.querySelectorAll('#align-group .seg-btn').forEach(function (btn) {
           btn.addEventListener('click', function () {
             state.align = btn.getAttribute('data-align');
@@ -4404,16 +4530,29 @@
           });
         });
 
-        // Brand, Highlight & Text Color Pickers + Swatch Dots
+        // Color Pickers (Background Gradient + Brand / Highlight / Text Colors)
         [
-          ['clr-brand', 'brandColor', 'hex-brand'],
-          ['clr-hl', 'highlightColor', 'hex-hl'],
-          ['clr-text', 'textColor', 'hex-text']
+          ['clr-bg1', 'bgColor1', 'hex-bg1', true],
+          ['clr-bg2', 'bgColor2', 'hex-bg2', true],
+          ['clr-brand', 'brandColor', 'hex-brand', false],
+          ['clr-hl', 'highlightColor', 'hex-hl', false],
+          ['clr-text', 'textColor', 'hex-text', false]
         ].forEach(function (cfg) {
-          document.getElementById(cfg[0]).addEventListener('input', function (e) {
+          const inp = document.getElementById(cfg[0]);
+          if (!inp) return;
+          inp.addEventListener('input', function (e) {
             state[cfg[1]] = e.target.value;
-            document.getElementById(cfg[2]).textContent = e.target.value;
-            syncControlsFromState();
+            if (cfg[3]) state.activeThemeId = '';
+            const hexEl = document.getElementById(cfg[2]);
+            if (hexEl) hexEl.textContent = e.target.value;
+            if (cfg[3]) {
+              document.querySelectorAll('.theme-swatch').forEach(function (b) { b.classList.remove('active'); });
+            } else {
+              document.querySelectorAll('.swatch-dot').forEach(function (d) {
+                const target = d.getAttribute('data-target');
+                d.classList.toggle('active', String(state[target]).toLowerCase() === String(d.getAttribute('data-color')).toLowerCase());
+              });
+            }
             scheduleRender();
           });
         });
@@ -4422,7 +4561,7 @@
           dot.addEventListener('click', function () {
             const target = dot.getAttribute('data-target');
             const color = dot.getAttribute('data-color');
-            if (target && color) {
+            if (target && color && target in state) {
               state[target] = color;
               syncControlsFromState();
               scheduleRender();
@@ -4430,7 +4569,7 @@
           });
         });
 
-        // Aspect Ratio Pills
+        // Aspect Ratio Buttons
         document.querySelectorAll('.ratio-btn').forEach(function (btn) {
           btn.addEventListener('click', function () {
             state.ratio = btn.getAttribute('data-ratio');
@@ -4455,25 +4594,21 @@
           applyPreviewZoom();
         });
 
-        // Export & Clipboard Buttons
+        // Export & Clipboard Copy Buttons
+        document.getElementById('btn-copy-img').addEventListener('click', copyCardToClipboard);
         document.getElementById('btn-export-png').addEventListener('click', function () { downloadCard('png'); });
         document.getElementById('btn-export-jpg').addEventListener('click', function () { downloadCard('jpg'); });
         document.getElementById('btn-export-webp').addEventListener('click', function () { downloadCard('webp'); });
-        document.getElementById('btn-copy-img').addEventListener('click', copyCardToClipboard);
 
-        // Save Design Modal & JSON Backup/Restore
+        // Save Design Modal & Backup / Restore Buttons
         document.getElementById('btn-open-save-modal').addEventListener('click', openSaveModal);
         document.getElementById('btn-save-design-tab').addEventListener('click', openSaveModal);
         document.getElementById('btn-cancel-save').addEventListener('click', closeSaveModal);
+
         document.getElementById('btn-confirm-save').addEventListener('click', function () {
           const title = document.getElementById('inp-save-title').value;
           closeSaveModal();
           saveCurrentDesign(title);
-        });
-
-        const saveModal = document.getElementById('save-modal');
-        saveModal.addEventListener('click', function (e) {
-          if (e.target === saveModal) closeSaveModal();
         });
 
         document.getElementById('inp-save-title').addEventListener('keydown', function (e) {
@@ -4487,10 +4622,8 @@
           }
         });
 
-        document.addEventListener('keydown', function (e) {
-          if (e.key === 'Escape' && saveModal.classList.contains('visible')) {
-            closeSaveModal();
-          }
+        document.getElementById('save-modal').addEventListener('click', function (e) {
+          if (e.target === e.currentTarget) closeSaveModal();
         });
 
         document.getElementById('btn-backup-json').addEventListener('click', exportBackupJson);
@@ -4501,72 +4634,74 @@
       }
 
       /* -----------------------------------------------------------------------
-       * 11. PWA SERVICE WORKER, INSTALL PROMPT & APP INITIALIZATION
+       * 11. PWA SERVICE WORKER & INSTALL APP PROMPT
        * ----------------------------------------------------------------------- */
       function initPWA() {
-        // Register Service Worker for full offline capability on HTTPS / localhost
-        if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-          navigator.serviceWorker.register('./sw.js').catch(function (err) {
-            console.warn('[KothaChitro] Service Worker skipped:', err);
-          });
-        }
-
-        const installBtn = document.getElementById('btn-install-app');
-        const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
-        const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
-        let deferredPrompt = null;
-
-        if (!installBtn || isStandalone) return;
-
-        // Show install guide button on iOS Safari
-        if (isIOS) {
-          installBtn.style.display = 'inline-flex';
-        }
-
-        // Capture native install prompt on Android Chrome / Edge / Desktop
-        window.addEventListener('beforeinstallprompt', function (e) {
-          e.preventDefault();
-          deferredPrompt = e;
-          installBtn.style.display = 'inline-flex';
-        });
-
-        installBtn.addEventListener('click', function () {
-          if (deferredPrompt) {
-            deferredPrompt.prompt();
-            deferredPrompt.userChoice.then(function (choice) {
-              if (choice.outcome === 'accepted') {
-                installBtn.style.display = 'none';
-                showToast('কথাচিত্র অ্যাপটি ইনস্টল হচ্ছে...', 'success');
-              }
-              deferredPrompt = null;
+        try {
+          if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+            navigator.serviceWorker.register('./sw.js').catch(function (err) {
+              console.warn('Service Worker registration skipped:', err);
             });
-          } else if (isIOS) {
-            showToast('iPhone-এ ইনস্টল করতে Safari-র Share বাটনে ট্যাপ করে "Add to Home Screen" দিন।', 'info');
           }
-        });
 
-        window.addEventListener('appinstalled', function () {
-          installBtn.style.display = 'none';
-          deferredPrompt = null;
-          showToast('কথাচিত্র অ্যাপ হিসেবে ইনস্টল হয়েছে!', 'success');
-        });
+          const installBtn = document.getElementById('btn-install-app');
+          const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+          const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+          let deferredPrompt = null;
+
+          if (installBtn && !isStandalone) {
+            if (isIOS) installBtn.style.display = 'inline-flex';
+
+            window.addEventListener('beforeinstallprompt', function (e) {
+              e.preventDefault();
+              deferredPrompt = e;
+              installBtn.style.display = 'inline-flex';
+            });
+
+            installBtn.addEventListener('click', function () {
+              if (deferredPrompt) {
+                deferredPrompt.prompt();
+                deferredPrompt.userChoice.then(function (choice) {
+                  if (choice.outcome === 'accepted') {
+                    installBtn.style.display = 'none';
+                    showToast('কথাচিত্র অ্যাপটি ডিভাইসে ইনস্টল হচ্ছে...', 'success');
+                  }
+                  deferredPrompt = null;
+                });
+              } else if (isIOS) {
+                showToast('iPhone-এ ইনস্টল করতে Safari-র Share বাটনে ট্যাপ করে "Add to Home Screen" নির্বাচন করুন।', 'info');
+              }
+            });
+
+            window.addEventListener('appinstalled', function () {
+              installBtn.style.display = 'none';
+              deferredPrompt = null;
+              showToast('কথাচিত্র সফলভাবে অ্যাপ হিসেবে ইনস্টল হয়েছে!', 'success');
+            });
+          }
+        } catch (err) {
+          console.warn('PWA init warning:', err);
+        }
       }
 
+      /* -----------------------------------------------------------------------
+       * 12. APP BOOTSTRAPPER
+       * ----------------------------------------------------------------------- */
       async function initApp() {
         try {
-          await storage.init();
           buildThemeGrid();
           bindEvents();
+          initPWA();
+
+          await storage.init();
           await refreshBrandProfilesUI();
           await refreshSavedDesignsUI();
 
-          // Auto-load saved active Brand Profile if available
+          // Auto-load previously active Brand Profile if present
           const activeBrandId = await storage.getMeta('activeBrandId');
           if (activeBrandId && brandProfiles.length) {
             const found = brandProfiles.find(function (p) { return p.id === activeBrandId; });
-            if (found) {
-              await applyBrandProfile(found, true);
-            }
+            if (found) await applyBrandProfile(found, true);
           }
 
           syncControlsFromState();
@@ -4574,13 +4709,11 @@
           renderCard();
 
           if (document.fonts && document.fonts.ready) {
-            document.fonts.ready.then(function () { scheduleRender(); });
+            document.fonts.ready.then(scheduleRender).catch(function () {});
           }
-
-          initPWA();
         } catch (err) {
-          console.error('[Bangla PhotoCard Studio] Init error:', err);
-          showToast('অ্যাপ লোড করতে সমস্যা হয়েছে: ' + (err.message || err), 'error');
+          console.error('[KothaChitro] Initialization error:', err);
+          showToast('অ্যাপ লোডে সাময়িক সমস্যা হয়েছে।', 'error');
         }
       }
 
