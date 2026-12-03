@@ -905,7 +905,7 @@
       position: relative;
       flex: 1;
       min-height: 0;
-      padding: 18px;
+      padding: 18px 18px 42px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1158,8 +1158,20 @@
       .pane-preview { order: -1; }
       .pane { height: auto; min-width: 0; width: 100%; max-width: 100%; overflow: hidden; }
       .editor-body { overflow-y: visible; }
-      .canvas-stage { min-height: 290px; max-height: 440px; padding: 12px; }
+      .canvas-stage {
+        min-height: 290px;
+        max-height: none;
+        padding: 12px 12px 10px;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .canvas-frame { height: auto; }
       #photocard-canvas { max-height: 390px; }
+      .stage-meta-badge {
+        position: static;
+        align-self: flex-end;
+        font-size: 10.5px;
+      }
       .app-footer { padding: 12px 14px; }
     }
 
